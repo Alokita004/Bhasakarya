@@ -1,0 +1,30 @@
+{
+  "input": "Synthetic PCM sent through Edge or the authenticated Gemini gateway, with isolated Firestore",
+  "series_ms": {
+    "browser_qualifying_frame_to_stop_command_ms": [80, 80, 80],
+    "browser_detection_to_stop_command_rounded_ms": [0, 0, 0],
+    "sensor_corrected_input_to_context_ms": [125],
+    "sensor_corrected_input_to_recommendation_ms": [2750],
+    "sensor_confirmation_to_committed_response_ms": [78]
+  },
+  "sensor_browser_case": {
+    "old_proposal": "act-056ce6a2e17351ba5e788eba815a6976",
+    "old_equipment": "a-c-07",
+    "replacement_equipment": "a-c-08",
+    "context_version": 1,
+    "receipt_and_timeline_rendered": true
+  },
+  "sensor_gateway_case": {
+    "old_proposal": "act-5ca54d6d6ba669957bb74b4935abebee",
+    "old_equipment": "a-c-07",
+    "old_part": "sp-001",
+    "old_record_created": false,
+    "replacement_receipt": "record-act-e0f01ec6f5dce67e44160c0caa65ea67",
+    "equipment": "a-c-08",
+    "part": "sp-006",
+    "warehouse": "wh-a-01",
+    "quantity": 2,
+    "previous_version": 0,
+    "replacement_version": 1
+  }
+}

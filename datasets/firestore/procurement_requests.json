@@ -1,0 +1,206 @@
+{
+  "collection": "procurement_requests",
+  "documents": [
+    {
+      "data": {
+        "action_id": "action-pr-1001",
+        "code": "PR-1001",
+        "created_at": "2026-10-17T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-011",
+        "plant_id": "plant-a",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "status": "requested",
+        "supplier_id": "sup-001",
+        "updated_at": "2026-10-17T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "pr-1001"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1002",
+        "code": "PR-1002",
+        "created_at": "2026-10-18T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-012",
+        "plant_id": "plant-b",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "status": "ordered",
+        "supplier_id": "sup-002",
+        "updated_at": "2026-10-18T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "pr-1002"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1003",
+        "code": "PR-1003",
+        "created_at": "2026-10-19T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-013",
+        "plant_id": "plant-c",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "status": "received",
+        "supplier_id": "sup-003",
+        "updated_at": "2026-10-19T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "pr-1003"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1004",
+        "code": "PR-1004",
+        "created_at": "2026-10-20T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-014",
+        "plant_id": "plant-a",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "status": "cancelled",
+        "supplier_id": "sup-004",
+        "updated_at": "2026-10-20T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "pr-1004"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1005",
+        "code": "PR-1005",
+        "created_at": "2026-10-21T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-015",
+        "plant_id": "plant-b",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "status": "requested",
+        "supplier_id": "sup-005",
+        "updated_at": "2026-10-21T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "pr-1005"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1006",
+        "code": "PR-1006",
+        "created_at": "2026-10-22T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-016",
+        "plant_id": "plant-c",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "status": "ordered",
+        "supplier_id": "sup-006",
+        "updated_at": "2026-10-22T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "pr-1006"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1007",
+        "code": "PR-1007",
+        "created_at": "2026-10-23T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-017",
+        "plant_id": "plant-a",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "status": "received",
+        "supplier_id": "sup-007",
+        "updated_at": "2026-10-23T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "pr-1007"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1008",
+        "code": "PR-1008",
+        "created_at": "2026-10-24T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-018",
+        "plant_id": "plant-b",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "status": "cancelled",
+        "supplier_id": "sup-008",
+        "updated_at": "2026-10-24T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "pr-1008"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1009",
+        "code": "PR-1009",
+        "created_at": "2026-10-25T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-019",
+        "plant_id": "plant-c",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "status": "requested",
+        "supplier_id": "sup-009",
+        "updated_at": "2026-10-25T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "pr-1009"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1010",
+        "code": "PR-1010",
+        "created_at": "2026-10-26T10:15:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-020",
+        "plant_id": "plant-a",
+        "quantity": 3,
+        "reason": "Historical replenishment review",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "status": "ordered",
+        "supplier_id": "sup-010",
+        "updated_at": "2026-10-26T10:15:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "pr-1010"
+    }
+  ],
+  "schema_version": 1
+}

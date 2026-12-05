@@ -1,0 +1,366 @@
+{
+  "data_origin": "synthetic",
+  "evaluate_at": "2026-11-30T10:00:00Z",
+  "scenarios": [
+    {
+      "future_outcome": "propose_local_reservation",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "A",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "part_id": "sp-002",
+        "quantity": 2,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "available_local": 8
+      },
+      "title": "Sufficient local stock"
+    },
+    {
+      "future_outcome": "propose_transfer_wh_b_01_to_wh_a_01",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "B",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "part_id": "sp-001",
+        "quantity": 2,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "plant_totals": {
+          "plant-a": 0,
+          "plant-b": 4,
+          "plant-c": 2
+        },
+        "ranked_remote": [
+          "wh-b-01",
+          "wh-c-01"
+        ]
+      },
+      "title": "Remote warehouse stock"
+    },
+    {
+      "future_outcome": "propose_procurement_then_confirm_and_review",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "C",
+      "inputs": {
+        "equipment_id": "a-p-02",
+        "part_id": "sp-004",
+        "quantity": 1,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "alternatives": [],
+        "available_global": 0
+      },
+      "title": "No stock or replacement"
+    },
+    {
+      "future_outcome": "propose_alternative_and_require_approval",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "D",
+      "inputs": {
+        "equipment_id": "a-c-08",
+        "part_id": "sp-005",
+        "quantity": 2,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "alternative_local": 5,
+        "alternatives": [
+          "sp-006"
+        ],
+        "available_global": 0
+      },
+      "title": "Approved alternative"
+    },
+    {
+      "future_outcome": "propose_multi_source_transfer_for_four",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "E",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "part_id": "sp-003",
+        "quantity": 5,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "available_global": 5,
+        "available_local": 1,
+        "ranked_remote": [
+          "wh-b-01",
+          "wh-c-01"
+        ]
+      },
+      "title": "Partial stock with combined coverage"
+    },
+    {
+      "future_outcome": "show_no_availability",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "F",
+      "inputs": {
+        "equipment_id": "a-c-08",
+        "part_id": "sp-007",
+        "quantity": 1,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "available_local": 0,
+        "on_hand": 3,
+        "reserved": 3
+      },
+      "title": "Fully reserved physical stock"
+    },
+    {
+      "future_outcome": "invalidate_previous_proposal_and_recompute",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "G",
+      "inputs": {
+        "corrected_equipment_id": "a-c-08",
+        "equipment_id": "a-c-07",
+        "utterances": [
+          "C-07 mein alarm aa raha hai.",
+          "Ruko, C-07 nahi, C-08 hai."
+        ]
+      },
+      "preconditions": {
+        "equipment_context_distinct": true
+      },
+      "title": "Voice correction"
+    },
+    {
+      "future_outcome": "deny_approval",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "H",
+      "inputs": {
+        "action_id": "action-demo-awaiting",
+        "actor_uid": "demo-a-01"
+      },
+      "preconditions": {
+        "action_status": "awaiting_approval",
+        "actor_role": "technician"
+      },
+      "title": "Unauthorized approval"
+    },
+    {
+      "future_outcome": "cancel_new_draft_without_creating_work_order",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "I",
+      "inputs": {
+        "actor_uid": "demo-a-01",
+        "command": "cancel",
+        "equipment_id": "a-c-07",
+        "kind": "work_order"
+      },
+      "preconditions": {
+        "actor_role": "technician",
+        "equipment_exists": true
+      },
+      "title": "Cancelled action"
+    },
+    {
+      "future_outcome": "create_only_one_business_record",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "J",
+      "inputs": {
+        "actor_uid": "demo-a-01",
+        "equipment_id": "a-c-07",
+        "key": "11111111-1111-4111-8111-111111111111",
+        "retry_count": 2
+      },
+      "preconditions": {
+        "actor_role": "technician",
+        "equipment_exists": true
+      },
+      "title": "Duplicate confirmation"
+    },
+    {
+      "future_outcome": "not_found",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "K",
+      "inputs": {
+        "equipment_id": "a-missing"
+      },
+      "preconditions": {
+        "equipment_exists": false
+      },
+      "title": "Invalid equipment"
+    },
+    {
+      "future_outcome": "report_missing_source",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "L",
+      "inputs": {
+        "document_id": "doc-missing~r1",
+        "equipment_id": "c-ac-21"
+      },
+      "preconditions": {
+        "document_exists": false
+      },
+      "title": "Missing knowledge"
+    },
+    {
+      "future_outcome": "only_one_reservation_commits",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "M",
+      "inputs": {
+        "actors": [
+          "demo-a-01",
+          "demo-a-02"
+        ],
+        "equipment_id": "a-c-07",
+        "part_id": "sp-003",
+        "quantity": 1,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "actors_active": true,
+        "available_local": 1
+      },
+      "title": "Concurrent reservation"
+    },
+    {
+      "future_outcome": "reject_stale_confirmation",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "N",
+      "inputs": {
+        "corrected_equipment_id": "a-c-08",
+        "current_revision": 2,
+        "draft_revision": 1,
+        "equipment_id": "a-c-07"
+      },
+      "preconditions": {
+        "equipment_context_distinct": true
+      },
+      "title": "Stale context"
+    },
+    {
+      "future_outcome": "reject_nonpositive_quantity",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "O",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "part_id": "sp-002",
+        "quantity": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "equipment_exists": true
+      },
+      "title": "Invalid quantity"
+    },
+    {
+      "future_outcome": "deny_inactive_employee",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "P",
+      "inputs": {
+        "actor_uid": "demo-c-03"
+      },
+      "preconditions": {
+        "actor_active": false
+      },
+      "title": "Inactive employee"
+    },
+    {
+      "future_outcome": "clarify_cause_or_escalate",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "Q",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "ticket_ids": [
+          "t-1001",
+          "t-1002"
+        ]
+      },
+      "preconditions": {
+        "conflicting_tickets": true
+      },
+      "title": "Conflicting sources"
+    },
+    {
+      "future_outcome": "return_dependency_unavailable_without_claiming_stock",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "R",
+      "inputs": {
+        "equipment_id": "a-c-07",
+        "inject_dependency_failure": "firestore"
+      },
+      "preconditions": {
+        "equipment_exists": true
+      },
+      "title": "Database unavailable"
+    },
+    {
+      "future_outcome": "show_restricted_action_in_queue_before_deadline",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "S",
+      "inputs": {
+        "action_id": "action-demo-awaiting",
+        "actor_uid": "demo-a-04"
+      },
+      "preconditions": {
+        "action_status": "awaiting_approval",
+        "actor_role": "supervisor"
+      },
+      "title": "Supervisor queue"
+    },
+    {
+      "future_outcome": "ask_user_to_identify_equipment",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "T",
+      "inputs": {
+        "nameplate_serial": "BK-FICTIONAL-UNKNOWN",
+        "plant_id": "plant-a"
+      },
+      "preconditions": {
+        "nameplate_matches": 0
+      },
+      "title": "No matching nameplate"
+    },
+    {
+      "future_outcome": "follow_authorized_escalation",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "U",
+      "inputs": {
+        "equipment_id": "c-ac-21"
+      },
+      "preconditions": {
+        "criticality": "critical"
+      },
+      "title": "Critical escalation"
+    },
+    {
+      "future_outcome": "propose_procurement_for_three",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "V",
+      "inputs": {
+        "part_id": "sp-003",
+        "quantity": 8,
+        "warehouse_id": "wh-a-01"
+      },
+      "preconditions": {
+        "available_global": 5,
+        "ranked_remote": [
+          "wh-b-01",
+          "wh-c-01"
+        ]
+      },
+      "title": "Deterministic tie and partial shortfall"
+    },
+    {
+      "future_outcome": "report_unknown_when_past_freshness_limit",
+      "future_outcome_status": "NOT VERIFIED",
+      "id": "W",
+      "inputs": {
+        "part_id": "sp-050",
+        "warehouse_id": "wh-c-02"
+      },
+      "preconditions": {
+        "observation_age_days": 45
+      },
+      "title": "Stale stock observation"
+    }
+  ],
+  "schema_version": 1
+}

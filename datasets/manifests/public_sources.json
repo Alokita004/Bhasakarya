@@ -1,0 +1,38 @@
+{
+  "accessed_on": "2026-12-01",
+  "included_in_synthetic_release": false,
+  "sources": [
+    {
+      "title": "2200 Series Modular Belt Conveyors Installation, Maintenance & Parts Manual (851-818 Rev. B)",
+      "organization": "Dorner Mfg. Corp.",
+      "type": "equipment manual",
+      "url": "https://www.dornerconveyors.com/wp-content/uploads/2017/10/851-818b-1.pdf",
+      "reuse": "Publisher provides public access. Redistribution permission was not verified.",
+      "download_status": "LINK_ONLY"
+    },
+    {
+      "title": "Bearing Installation and Maintenance Guide",
+      "organization": "SKF USA Inc.",
+      "type": "equipment reference guide",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d1968024f02a/pdf_preview_medium/0901d1968024f02a_pdf_preview_medium.pdf",
+      "reuse": "Public SKF publication. Redistribution permission was not verified.",
+      "download_status": "LINK_ONLY"
+    },
+    {
+      "title": "Nestor datasets — excavator maintenance work-order example",
+      "organization": "National Institute of Standards and Technology (NIST)",
+      "type": "dataset documentation",
+      "url": "https://pages.nist.gov/nestor/nestor/datasets/",
+      "reuse": "Nestor software has its own license. Separate redistribution terms for the cited Hodkiewicz and Ho records were not verified.",
+      "download_status": "LINK_ONLY"
+    },
+    {
+      "title": "AI4I 2020 Predictive Maintenance Dataset",
+      "organization": "UCI Machine Learning Repository",
+      "type": "synthetic predictive-maintenance dataset",
+      "url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+      "reuse": "CC BY 4.0. Cite the dataset and its DOI (10.24432/C5HS5C), credit the creators and identify any adaptations when sharing.",
+      "download_status": "LINK_ONLY"
+    }
+  ]
+}

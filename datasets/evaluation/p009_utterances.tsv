@@ -1,0 +1,31 @@
+id	locale	scenario	utterance
+en01	en-IN	equipment	What equipment is tagged C-07, and what kind of conveyor is it?
+en02	en-IN	part	Find the temperature sensor SP-001 on C-07 and check its availability.
+en03	en-IN	quantity	I need two of SP-002 for C-07 from WH-A-01. Check whether that quantity is available.
+en04	en-IN	knowledge	Find the approved guidance for a conveyor overheating alarm on C-07 and cite the source.
+en05	en-IN	inventory	Can WH-A-01 supply one SP-001 for C-07, or should it come from another warehouse?
+en06	en-IN	work_order	Draft a routine work order for the overheating alarm on C-07. Leave it ready for me to confirm.
+en07	en-IN	transfer	Prepare a stock transfer request for one temperature sensor SP-001 for C-07 into WH-A-01.
+en08	en-IN	procurement	Draft a purchase request for two SP-004 for P-02 at WH-A-01 because the maintenance team needs replacements.
+en09	en-IN	cancel	Stop a moment. Cancel the existing draft request.
+en10	en-IN	correction	Wait, correction. It is C-08, not C-07. Check the roller conveyor procedure and prepare to reserve two SP-006 units at WH-A-01.
+hi01	hi-IN	equipment	सी-07 किस प्रकार की मशीन है? इस उपकरण की जानकारी दिखाइए।
+hi02	hi-IN	part	सी-07 के तापमान सेंसर एसपी-001 का भंडार देखिए।
+hi03	hi-IN	quantity	सी-07 के लिए एसपी-002 के दो नग चाहिए। डब्ल्यूएच-ए-01 में मात्रा जाँचिए।
+hi04	hi-IN	knowledge	सी-07 में अधिक तापमान का अलार्म आने पर कौन सी अनुमोदित प्रक्रिया अपनानी चाहिए? स्रोत दिखाइए।
+hi05	hi-IN	inventory	सी-07 का एक एसपी-001 डब्ल्यूएच-ए-01 में मिलेगा या दूसरे गोदाम से लाना होगा?
+hi06	hi-IN	work_order	सी-07 के अधिक तापमान वाले अलार्म की जाँच के लिए एक सामान्य कार्य आदेश का मसौदा बनाइए।
+hi07	hi-IN	transfer	सी-07 के लिए एक तापमान सेंसर एसपी-001 डब्ल्यूएच-ए-01 मँगवाने का स्थानांतरण मसौदा तैयार कीजिए।
+hi08	hi-IN	procurement	रखरखाव के लिए पी-02 पर दो एसपी-004 चाहिए। डब्ल्यूएच-ए-01 के लिए खरीद अनुरोध का मसौदा बनाइए।
+hi09	hi-IN	cancel	रुकिए। अभी वाला मसौदा रद्द कर दीजिए।
+hi10	hi-IN	correction	रुकिए, सुधार है। सी-07 नहीं, सी-08 है। रोलर कन्वेयर की प्रक्रिया देखिए और डब्ल्यूएच-ए-01 में दो एसपी-006 आरक्षित करने का मसौदा बनाइए।
+mix01	hinglish	equipment	C-07 का asset detail खोलो, ये कौन से type का conveyor है?
+mix02	hinglish	part	C-07 के लिए temperature sensor SP-001 का stock check कर दो।
+mix03	hinglish	quantity	C-07 के लिए SP-002 के दो pieces चाहिए, WH-A-01 में quantity verify करो।
+mix04	hinglish	knowledge	C-07 का overheating alarm आया है। Approved SOP ढूँढो और source दिखाओ।
+mix05	hinglish	inventory	C-07 के लिए एक SP-001 चाहिए, WH-A-01 में मिल जाएगा या remote warehouse check करना पड़ेगा?
+mix06	hinglish	work_order	C-07 overheating के लिए routine work order draft कर दो। Confirm मैं करूँगा।
+mix07	hinglish	transfer	C-07 के लिए एक SP-001 का stock transfer draft बनाओ, destination WH-A-01 है।
+mix08	hinglish	procurement	Maintenance के लिए P-02 पर दो SP-004 चाहिए। WH-A-01 के लिए procurement draft बनाओ।
+mix09	hinglish	cancel	रुको, अभी वाला request draft cancel कर दो।
+mix10	hinglish	correction	रुको, correction है। C-07 नहीं, C-08 है। Roller conveyor की SOP check करो और WH-A-01 में दो SP-006 reserve करने का draft तैयार करो।

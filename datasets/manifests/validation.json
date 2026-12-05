@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "audit_logs": 50,
+    "compatible_parts": 15,
+    "employees": 15,
+    "equipment": 20,
+    "equipment_parts": 60,
+    "inventory": 300,
+    "knowledge_documents": 120,
+    "maintenance_tickets": 100,
+    "parts": 50,
+    "pending_actions": 55,
+    "plants": 3,
+    "procurement_requests": 10,
+    "stock_reservations": 4,
+    "supplier_parts": 100,
+    "suppliers": 10,
+    "transfer_requests": 10,
+    "warehouses": 6,
+    "work_orders": 30
+  },
+  "data_origin": "synthetic",
+  "fixture_reference_time": "2026-11-30T10:00:00Z",
+  "future_business_behavior": "NOT VERIFIED",
+  "knowledge": {
+    "manual": 5,
+    "pdf": 20,
+    "policy": 5,
+    "sop": 10,
+    "ticket": 100
+  },
+  "schema_version": 1,
+  "status": "PASS",
+  "verified_scenario_preconditions": 23
+}

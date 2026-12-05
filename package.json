@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "devDependencies": {
+    "firebase-tools": "15.36.0"
+  }
+}

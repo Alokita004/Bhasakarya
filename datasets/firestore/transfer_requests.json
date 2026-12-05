@@ -1,0 +1,246 @@
+{
+  "collection": "transfer_requests",
+  "documents": [
+    {
+      "data": {
+        "action_id": "action-tr-1001",
+        "code": "TR-1001",
+        "created_at": "2026-10-17T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-a-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-b-01"
+          }
+        ],
+        "part_id": "sp-011",
+        "plant_id": "plant-a",
+        "quantity": 2,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "requested",
+        "updated_at": "2026-10-17T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1001"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1002",
+        "code": "TR-1002",
+        "created_at": "2026-10-18T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-b-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-c-01"
+          }
+        ],
+        "part_id": "sp-012",
+        "plant_id": "plant-b",
+        "quantity": 2,
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "status": "in_transit",
+        "updated_at": "2026-10-18T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1002"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1003",
+        "code": "TR-1003",
+        "created_at": "2026-10-19T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-c-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-a-01"
+          }
+        ],
+        "part_id": "sp-013",
+        "plant_id": "plant-c",
+        "quantity": 2,
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "status": "completed",
+        "updated_at": "2026-10-19T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1003"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1004",
+        "code": "TR-1004",
+        "created_at": "2026-10-20T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-a-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-b-01"
+          }
+        ],
+        "part_id": "sp-014",
+        "plant_id": "plant-a",
+        "quantity": 2,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "cancelled",
+        "updated_at": "2026-10-20T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1004"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1005",
+        "code": "TR-1005",
+        "created_at": "2026-10-21T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-b-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-c-01"
+          }
+        ],
+        "part_id": "sp-015",
+        "plant_id": "plant-b",
+        "quantity": 2,
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "status": "requested",
+        "updated_at": "2026-10-21T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1005"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1006",
+        "code": "TR-1006",
+        "created_at": "2026-10-22T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-c-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-a-01"
+          }
+        ],
+        "part_id": "sp-016",
+        "plant_id": "plant-c",
+        "quantity": 2,
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "status": "in_transit",
+        "updated_at": "2026-10-22T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1006"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1007",
+        "code": "TR-1007",
+        "created_at": "2026-10-23T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-a-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-b-01"
+          }
+        ],
+        "part_id": "sp-017",
+        "plant_id": "plant-a",
+        "quantity": 2,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "completed",
+        "updated_at": "2026-10-23T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1007"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1008",
+        "code": "TR-1008",
+        "created_at": "2026-10-24T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-b-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-c-01"
+          }
+        ],
+        "part_id": "sp-018",
+        "plant_id": "plant-b",
+        "quantity": 2,
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "status": "cancelled",
+        "updated_at": "2026-10-24T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1008"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1009",
+        "code": "TR-1009",
+        "created_at": "2026-10-25T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-c-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-a-01"
+          }
+        ],
+        "part_id": "sp-019",
+        "plant_id": "plant-c",
+        "quantity": 2,
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "status": "requested",
+        "updated_at": "2026-10-25T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1009"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1010",
+        "code": "TR-1010",
+        "created_at": "2026-10-26T10:15:00Z",
+        "data_origin": "synthetic",
+        "destination_warehouse_id": "wh-a-01",
+        "lines": [
+          {
+            "quantity": 2,
+            "source_warehouse_id": "wh-b-01"
+          }
+        ],
+        "part_id": "sp-020",
+        "plant_id": "plant-a",
+        "quantity": 2,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "in_transit",
+        "updated_at": "2026-10-26T10:15:00Z",
+        "version": 0
+      },
+      "id": "tr-1010"
+    }
+  ],
+  "schema_version": 1
+}

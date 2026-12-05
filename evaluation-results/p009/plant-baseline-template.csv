@@ -1,0 +1,1 @@
+study_id,participant_alias,consent_confirmed,task_id,workflow,order,condition,start_utc,end_utc,duration_ms,manual_steps,applications_used,approval_wait_ms,equipment_correct,part_correct,quantity_correct,decision_correct,success,errors,feedback

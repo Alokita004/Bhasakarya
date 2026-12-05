@@ -1,0 +1,28 @@
+{
+  "default_ids_match": true,
+  "default_record_count": 958,
+  "default_collections": 18,
+  "isolated_business_changes": {
+    "work_orders": {
+      "new": 0,
+      "missing": 0
+    },
+    "stock_reservations": {
+      "new": 0,
+      "missing": 0
+    },
+    "transfer_requests": {
+      "new": 0,
+      "missing": 0
+    },
+    "procurement_requests": {
+      "new": 0,
+      "missing": 0
+    }
+  },
+  "fixture_availability": {
+    "wh-a-01~sp-001": 0,
+    "wh-b-01~sp-001": 4,
+    "wh-a-01~sp-006": 5
+  }
+}

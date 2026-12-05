@@ -1,0 +1,1575 @@
+{
+  "$defs": {
+    "audit_logs": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "actor_role": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "actor_uid": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "details": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "mode": {
+              "const": "historical_fixture"
+            }
+          },
+          "required": [
+            "kind",
+            "mode"
+          ],
+          "type": "object"
+        },
+        "event_type": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "occurred_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "outcome": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "record_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "occurred_at",
+        "actor_uid",
+        "actor_role",
+        "plant_id",
+        "action_id",
+        "record_id",
+        "event_type",
+        "outcome",
+        "request_id",
+        "details"
+      ],
+      "type": "object"
+    },
+    "compatible_parts": {
+      "additionalProperties": false,
+      "properties": {
+        "alternative_part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "approved_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "approved_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "constraints": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "equipment_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "primary_part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "withdrawn"
+          ]
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "equipment_id",
+        "primary_part_id",
+        "alternative_part_id",
+        "status",
+        "approved_by",
+        "approved_at",
+        "constraints"
+      ],
+      "type": "object"
+    },
+    "employees": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "auth_uid": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "display_name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "email": {
+          "format": "email",
+          "pattern": "^[a-z0-9-]+@bhashakarya\\.example$",
+          "type": "string"
+        },
+        "employee_code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "plant_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "preferred_language": {
+          "enum": [
+            "hi-IN",
+            "en-IN",
+            "hinglish"
+          ]
+        },
+        "role": {
+          "enum": [
+            "technician",
+            "supervisor",
+            "administrator"
+          ]
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "employee_code",
+        "auth_uid",
+        "display_name",
+        "email",
+        "role",
+        "plant_ids",
+        "preferred_language",
+        "active"
+      ],
+      "type": "object"
+    },
+    "equipment": {
+      "additionalProperties": false,
+      "properties": {
+        "aliases": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "asset_code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "assigned_technician_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "criticality": {
+          "enum": [
+            "standard",
+            "critical"
+          ]
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "description": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "knowledge_document_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "last_maintenance_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "location": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "maintenance_status": {
+          "enum": [
+            "scheduled",
+            "review_due"
+          ]
+        },
+        "manufacturer": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "model": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "nameplate": {
+          "additionalProperties": false,
+          "properties": {
+            "asset_code": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "model": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "plant_code": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "serial_number": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "asset_code",
+            "model",
+            "serial_number",
+            "plant_code"
+          ],
+          "type": "object"
+        },
+        "next_maintenance_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "part_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "serial_number": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "active",
+            "out_of_service",
+            "retired"
+          ]
+        },
+        "type": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "plant_id",
+        "asset_code",
+        "aliases",
+        "type",
+        "name",
+        "description",
+        "location",
+        "manufacturer",
+        "model",
+        "serial_number",
+        "nameplate",
+        "criticality",
+        "status",
+        "maintenance_status",
+        "last_maintenance_at",
+        "next_maintenance_at",
+        "assigned_technician_id",
+        "part_ids",
+        "knowledge_document_ids"
+      ],
+      "type": "object"
+    },
+    "equipment_parts": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "equipment_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "purpose": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "equipment_id",
+        "part_id",
+        "purpose",
+        "active"
+      ],
+      "type": "object"
+    },
+    "inventory": {
+      "additionalProperties": false,
+      "properties": {
+        "available_quantity": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "minimum_stock": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "observed_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "on_hand": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "reorder_quantity": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "reserved": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "source": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "warehouse_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "warehouse_id",
+        "plant_id",
+        "part_id",
+        "on_hand",
+        "reserved",
+        "available_quantity",
+        "minimum_stock",
+        "reorder_quantity",
+        "observed_at",
+        "source"
+      ],
+      "type": "object"
+    },
+    "knowledge_documents": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_roles": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "checksum": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "department": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "document_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "effective_date": {
+          "format": "date",
+          "type": "string"
+        },
+        "equipment_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "kind": {
+          "enum": [
+            "manual",
+            "sop",
+            "policy",
+            "ticket"
+          ]
+        },
+        "locator_index": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "page": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "section": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "section"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "part_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "plant_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "policy_document_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "revision": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "published",
+            "withdrawn"
+          ]
+        },
+        "storage_key": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "document_id",
+        "revision",
+        "title",
+        "kind",
+        "plant_ids",
+        "allowed_roles",
+        "equipment_ids",
+        "part_ids",
+        "storage_key",
+        "checksum",
+        "status",
+        "locator_index",
+        "department",
+        "effective_date",
+        "policy_document_ids"
+      ],
+      "type": "object"
+    },
+    "maintenance_tickets": {
+      "additionalProperties": false,
+      "properties": {
+        "assigned_technician_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "description": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "document_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "equipment_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "fault_category": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "opened_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "part_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "routine",
+            "high",
+            "critical"
+          ]
+        },
+        "related_document_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "reported_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "reported_symptoms": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "resolution": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "resolved_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "open",
+            "resolved",
+            "closed"
+          ]
+        },
+        "summary": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "ticket_code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "plant_id",
+        "equipment_id",
+        "ticket_code",
+        "fault_category",
+        "reported_symptoms",
+        "description",
+        "summary",
+        "reported_by",
+        "assigned_technician_id",
+        "priority",
+        "status",
+        "opened_at",
+        "part_ids",
+        "document_id",
+        "related_document_ids"
+      ],
+      "type": "object"
+    },
+    "parts": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "sku": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "supplier_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "unit": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "sku",
+        "name",
+        "unit",
+        "active",
+        "supplier_ids"
+      ],
+      "type": "object"
+    },
+    "pending_actions": {
+      "additionalProperties": false,
+      "properties": {
+        "approval_required": {
+          "type": "boolean"
+        },
+        "confirmed_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "context_version": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "expires_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "failure_code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "work_order",
+            "stock_reservation",
+            "stock_transfer",
+            "procurement"
+          ]
+        },
+        "owner_uid": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "payload": {
+          "minProperties": 1,
+          "type": "object"
+        },
+        "payload_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "record_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "review_reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "reviewed_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "reviewed_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "session_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "awaiting_approval",
+            "succeeded",
+            "rejected",
+            "cancelled",
+            "expired",
+            "invalidated",
+            "failed",
+            "executing"
+          ]
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "owner_uid",
+        "plant_id",
+        "kind",
+        "payload",
+        "payload_hash",
+        "context_version",
+        "approval_required",
+        "expires_at",
+        "status"
+      ],
+      "type": "object"
+    },
+    "plants": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "organization": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "name",
+        "organization",
+        "active"
+      ],
+      "type": "object"
+    },
+    "procurement_requests": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "quantity": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "requested_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "requested",
+            "ordered",
+            "received",
+            "cancelled"
+          ]
+        },
+        "supplier_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "warehouse_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "action_id",
+        "plant_id",
+        "warehouse_id",
+        "part_id",
+        "quantity",
+        "reason",
+        "status",
+        "requested_by"
+      ],
+      "type": "object"
+    },
+    "stock_reservations": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "quantity": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "requested_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "active",
+            "released",
+            "consumed"
+          ]
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "warehouse_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "work_order_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "action_id",
+        "plant_id",
+        "warehouse_id",
+        "part_id",
+        "quantity",
+        "status",
+        "requested_by"
+      ],
+      "type": "object"
+    },
+    "supplier_parts": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "supplier_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "supplier_id",
+        "part_id",
+        "active"
+      ],
+      "type": "object"
+    },
+    "suppliers": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "lead_time_days": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "supplied_part_ids": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "name",
+        "active",
+        "supplied_part_ids",
+        "lead_time_days"
+      ],
+      "type": "object"
+    },
+    "transfer_requests": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "destination_warehouse_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "quantity": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "source_warehouse_id": {
+                "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source_warehouse_id",
+              "quantity"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "part_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "quantity": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "requested_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "enum": [
+            "requested",
+            "in_transit",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "action_id",
+        "plant_id",
+        "destination_warehouse_id",
+        "part_id",
+        "quantity",
+        "lines",
+        "status",
+        "requested_by"
+      ],
+      "type": "object"
+    },
+    "warehouses": {
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "plant_id",
+        "code",
+        "name",
+        "active"
+      ],
+      "type": "object"
+    },
+    "work_orders": {
+      "additionalProperties": false,
+      "properties": {
+        "action_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "code": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "created_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "data_origin": {
+          "const": "synthetic"
+        },
+        "equipment_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "issue": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "plant_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "routine",
+            "high",
+            "critical"
+          ]
+        },
+        "requested_by": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "source_ticket_id": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*(~[a-z0-9][a-z0-9_-]*)*$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "open",
+            "in_progress",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "updated_at": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "data_origin",
+        "schema_version",
+        "created_at",
+        "updated_at",
+        "version",
+        "code",
+        "action_id",
+        "plant_id",
+        "equipment_id",
+        "issue",
+        "priority",
+        "status",
+        "requested_by"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

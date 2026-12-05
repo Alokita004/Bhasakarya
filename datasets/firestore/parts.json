@@ -1,0 +1,906 @@
+{
+  "collection": "parts",
+  "documents": [
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Temperature Sensor",
+        "schema_version": 1,
+        "sku": "SP-001",
+        "supplier_ids": [
+          "sup-001",
+          "sup-004"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Conveyor Belt",
+        "schema_version": 1,
+        "sku": "SP-002",
+        "supplier_ids": [
+          "sup-002",
+          "sup-005"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-002"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Idler Assembly",
+        "schema_version": 1,
+        "sku": "SP-003",
+        "supplier_ids": [
+          "sup-003",
+          "sup-006"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-003"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Hydraulic Filter",
+        "schema_version": 1,
+        "sku": "SP-004",
+        "supplier_ids": [
+          "sup-004",
+          "sup-007"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-004"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Roller Guide",
+        "schema_version": 1,
+        "sku": "SP-005",
+        "supplier_ids": [
+          "sup-005",
+          "sup-008"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-005"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Approved Roller Guide B",
+        "schema_version": 1,
+        "sku": "SP-006",
+        "supplier_ids": [
+          "sup-006",
+          "sup-009"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-006"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Roller Coupling",
+        "schema_version": 1,
+        "sku": "SP-007",
+        "supplier_ids": [
+          "sup-007",
+          "sup-010"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-007"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Terminal Cover",
+        "schema_version": 1,
+        "sku": "SP-008",
+        "supplier_ids": [
+          "sup-008",
+          "sup-001"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Fan Guard",
+        "schema_version": 1,
+        "sku": "SP-009",
+        "supplier_ids": [
+          "sup-009",
+          "sup-002"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-009"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Cooling Fan",
+        "schema_version": 1,
+        "sku": "SP-010",
+        "supplier_ids": [
+          "sup-010",
+          "sup-003"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-010"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Terminal Gasket",
+        "schema_version": 1,
+        "sku": "SP-011",
+        "supplier_ids": [
+          "sup-001",
+          "sup-004"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-011"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Hydraulic Seal Set",
+        "schema_version": 1,
+        "sku": "SP-012",
+        "supplier_ids": [
+          "sup-002",
+          "sup-005"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-012"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Hydraulic Strainer",
+        "schema_version": 1,
+        "sku": "SP-013",
+        "supplier_ids": [
+          "sup-003",
+          "sup-006"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-013"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Bearing Cartridge",
+        "schema_version": 1,
+        "sku": "SP-014",
+        "supplier_ids": [
+          "sup-004",
+          "sup-007"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-014"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Bearing Cap",
+        "schema_version": 1,
+        "sku": "SP-015",
+        "supplier_ids": [
+          "sup-005",
+          "sup-008"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-015"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Retainer Ring",
+        "schema_version": 1,
+        "sku": "SP-016",
+        "supplier_ids": [
+          "sup-006",
+          "sup-009"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-016"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Gearbox Seal",
+        "schema_version": 1,
+        "sku": "SP-017",
+        "supplier_ids": [
+          "sup-007",
+          "sup-010"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-017"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Gearbox Breather",
+        "schema_version": 1,
+        "sku": "SP-018",
+        "supplier_ids": [
+          "sup-008",
+          "sup-001"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-018"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Inspection Port Cover",
+        "schema_version": 1,
+        "sku": "SP-019",
+        "supplier_ids": [
+          "sup-009",
+          "sup-002"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-019"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Compressor Intake Filter",
+        "schema_version": 1,
+        "sku": "SP-020",
+        "supplier_ids": [
+          "sup-010",
+          "sup-003"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-020"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Compressor Service Gasket",
+        "schema_version": 1,
+        "sku": "SP-021",
+        "supplier_ids": [
+          "sup-001",
+          "sup-004"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-021"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Drain Assembly",
+        "schema_version": 1,
+        "sku": "SP-022",
+        "supplier_ids": [
+          "sup-002",
+          "sup-005"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-022"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Conveyor Tension Indicator",
+        "schema_version": 1,
+        "sku": "SP-023",
+        "supplier_ids": [
+          "sup-003",
+          "sup-006"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-023"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Roller End Cap",
+        "schema_version": 1,
+        "sku": "SP-024",
+        "supplier_ids": [
+          "sup-004",
+          "sup-007"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-024"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Pump Seal Cartridge",
+        "schema_version": 1,
+        "sku": "SP-025",
+        "supplier_ids": [
+          "sup-005",
+          "sup-008"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-025"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Pump Coupling Guard",
+        "schema_version": 1,
+        "sku": "SP-026",
+        "supplier_ids": [
+          "sup-006",
+          "sup-009"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-026"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Pump Sight Glass",
+        "schema_version": 1,
+        "sku": "SP-027",
+        "supplier_ids": [
+          "sup-007",
+          "sup-010"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-027"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Mount Bracket",
+        "schema_version": 1,
+        "sku": "SP-028",
+        "supplier_ids": [
+          "sup-008",
+          "sup-001"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-028"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Encoder Cover",
+        "schema_version": 1,
+        "sku": "SP-029",
+        "supplier_ids": [
+          "sup-009",
+          "sup-002"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-029"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Bearing Housing Shim",
+        "schema_version": 1,
+        "sku": "SP-030",
+        "supplier_ids": [
+          "sup-010",
+          "sup-003"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-030"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Locking Collar",
+        "schema_version": 1,
+        "sku": "SP-031",
+        "supplier_ids": [
+          "sup-001",
+          "sup-004"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-031"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Coolant Flow Indicator",
+        "schema_version": 1,
+        "sku": "SP-032",
+        "supplier_ids": [
+          "sup-002",
+          "sup-005"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-032"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Coolant Filter",
+        "schema_version": 1,
+        "sku": "SP-033",
+        "supplier_ids": [
+          "sup-003",
+          "sup-006"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-033"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Coolant Hose Kit",
+        "schema_version": 1,
+        "sku": "SP-034",
+        "supplier_ids": [
+          "sup-004",
+          "sup-007"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-034"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Display Panel",
+        "schema_version": 1,
+        "sku": "SP-035",
+        "supplier_ids": [
+          "sup-005",
+          "sup-008"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-035"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Sensor Bracket",
+        "schema_version": 1,
+        "sku": "SP-036",
+        "supplier_ids": [
+          "sup-006",
+          "sup-009"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-036"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Belt Edge Guide",
+        "schema_version": 1,
+        "sku": "SP-037",
+        "supplier_ids": [
+          "sup-007",
+          "sup-010"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-037"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Belt Scraper",
+        "schema_version": 1,
+        "sku": "SP-038",
+        "supplier_ids": [
+          "sup-008",
+          "sup-001"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-038"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Pump Housing Gasket",
+        "schema_version": 1,
+        "sku": "SP-039",
+        "supplier_ids": [
+          "sup-009",
+          "sup-002"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-039"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Suction Screen",
+        "schema_version": 1,
+        "sku": "SP-040",
+        "supplier_ids": [
+          "sup-010",
+          "sup-003"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-040"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Encoder",
+        "schema_version": 1,
+        "sku": "SP-041",
+        "supplier_ids": [
+          "sup-001",
+          "sup-004"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-041"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Motor Vibration Probe",
+        "schema_version": 1,
+        "sku": "SP-042",
+        "supplier_ids": [
+          "sup-002",
+          "sup-005"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-042"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Gearbox Sight Glass",
+        "schema_version": 1,
+        "sku": "SP-043",
+        "supplier_ids": [
+          "sup-003",
+          "sup-006"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-043"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Gearbox Cover Gasket",
+        "schema_version": 1,
+        "sku": "SP-044",
+        "supplier_ids": [
+          "sup-004",
+          "sup-007"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-044"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Compressor Separator",
+        "schema_version": 1,
+        "sku": "SP-045",
+        "supplier_ids": [
+          "sup-005",
+          "sup-008"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-045"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Compressor Panel Seal",
+        "schema_version": 1,
+        "sku": "SP-046",
+        "supplier_ids": [
+          "sup-006",
+          "sup-009"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-046"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Coolant Reservoir Cap",
+        "schema_version": 1,
+        "sku": "SP-047",
+        "supplier_ids": [
+          "sup-007",
+          "sup-010"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-047"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Coolant Level Switch",
+        "schema_version": 1,
+        "sku": "SP-048",
+        "supplier_ids": [
+          "sup-008",
+          "sup-001"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-048"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Conduit Gland",
+        "schema_version": 1,
+        "sku": "SP-049",
+        "supplier_ids": [
+          "sup-009",
+          "sup-002"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-049"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "name": "Universal Mounting Bracket",
+        "schema_version": 1,
+        "sku": "SP-050",
+        "supplier_ids": [
+          "sup-010",
+          "sup-003"
+        ],
+        "unit": "each",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sp-050"
+    }
+  ],
+  "schema_version": 1
+}

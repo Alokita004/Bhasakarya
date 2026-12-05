@@ -1,0 +1,78 @@
+{
+  "collection": "stock_reservations",
+  "documents": [
+    {
+      "data": {
+        "action_id": "action-sr-1001",
+        "code": "SR-1001",
+        "created_at": "2026-11-27T10:06:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-007",
+        "plant_id": "plant-a",
+        "quantity": 3,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "active",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "sr-1001"
+    },
+    {
+      "data": {
+        "action_id": "action-sr-1002",
+        "code": "SR-1002",
+        "created_at": "2026-11-27T10:06:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-013",
+        "plant_id": "plant-b",
+        "quantity": 2,
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "status": "active",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "sr-1002"
+    },
+    {
+      "data": {
+        "action_id": "action-sr-1003",
+        "code": "SR-1003",
+        "created_at": "2026-11-27T10:06:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-016",
+        "plant_id": "plant-a",
+        "quantity": 2,
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "status": "released",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "sr-1003"
+    },
+    {
+      "data": {
+        "action_id": "action-sr-1004",
+        "code": "SR-1004",
+        "created_at": "2026-11-27T10:06:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-021",
+        "plant_id": "plant-c",
+        "quantity": 1,
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "status": "consumed",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "sr-1004"
+    }
+  ],
+  "schema_version": 1
+}

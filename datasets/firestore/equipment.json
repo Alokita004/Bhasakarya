@@ -1,0 +1,933 @@
+{
+  "collection": "equipment",
+  "documents": [
+    {
+      "data": {
+        "aliases": [
+          "AC01"
+        ],
+        "asset_code": "AC-01",
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Air Compressor assigned to Plant A, bay 07.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-11T10:00:00Z",
+        "location": "Bay 07",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-AIR-07",
+        "name": "Air Compressor",
+        "nameplate": {
+          "asset_code": "AC-01",
+          "model": "BM-AIR-07",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0007"
+        },
+        "next_maintenance_at": "2026-12-28T10:00:00Z",
+        "part_ids": [
+          "sp-020",
+          "sp-021",
+          "sp-022"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0007",
+        "status": "active",
+        "type": "air-compressor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-ac-01"
+    },
+    {
+      "data": {
+        "aliases": [
+          "B01"
+        ],
+        "asset_code": "B-01",
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Bearing Assembly assigned to Plant A, bay 05.",
+        "knowledge_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "last_maintenance_at": "2026-11-13T10:00:00Z",
+        "location": "Bay 05",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-BEA-05",
+        "name": "Bearing Assembly",
+        "nameplate": {
+          "asset_code": "B-01",
+          "model": "BM-BEA-05",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0005"
+        },
+        "next_maintenance_at": "2026-12-30T10:00:00Z",
+        "part_ids": [
+          "sp-014",
+          "sp-015",
+          "sp-016"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0005",
+        "status": "active",
+        "type": "bearing-assembly",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-b-01"
+    },
+    {
+      "data": {
+        "aliases": [
+          "C07"
+        ],
+        "asset_code": "C-07",
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Belt Conveyor assigned to Plant A, bay 01.",
+        "knowledge_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "last_maintenance_at": "2026-11-17T10:00:00Z",
+        "location": "Bay 01",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-BEL-01",
+        "name": "Belt Conveyor",
+        "nameplate": {
+          "asset_code": "C-07",
+          "model": "BM-BEL-01",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0001"
+        },
+        "next_maintenance_at": "2027-01-03T10:00:00Z",
+        "part_ids": [
+          "sp-001",
+          "sp-002",
+          "sp-003"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0001",
+        "status": "active",
+        "type": "belt-conveyor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-07"
+    },
+    {
+      "data": {
+        "aliases": [
+          "C08"
+        ],
+        "asset_code": "C-08",
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Roller Conveyor assigned to Plant A, bay 02.",
+        "knowledge_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-16T10:00:00Z",
+        "location": "Bay 02",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-ROL-02",
+        "name": "Roller Conveyor",
+        "nameplate": {
+          "asset_code": "C-08",
+          "model": "BM-ROL-02",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0002"
+        },
+        "next_maintenance_at": "2027-01-02T10:00:00Z",
+        "part_ids": [
+          "sp-005",
+          "sp-006",
+          "sp-007"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0002",
+        "status": "active",
+        "type": "roller-conveyor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-08"
+    },
+    {
+      "data": {
+        "aliases": [
+          "G01"
+        ],
+        "asset_code": "G-01",
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Gearbox assigned to Plant A, bay 06.",
+        "knowledge_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-12T10:00:00Z",
+        "location": "Bay 06",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-GEA-06",
+        "name": "Gearbox",
+        "nameplate": {
+          "asset_code": "G-01",
+          "model": "BM-GEA-06",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0006"
+        },
+        "next_maintenance_at": "2026-12-29T10:00:00Z",
+        "part_ids": [
+          "sp-017",
+          "sp-018",
+          "sp-019"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0006",
+        "status": "active",
+        "type": "gearbox",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-g-01"
+    },
+    {
+      "data": {
+        "aliases": [
+          "M01"
+        ],
+        "asset_code": "M-01",
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Electric Motor assigned to Plant A, bay 04.",
+        "knowledge_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "last_maintenance_at": "2026-11-14T10:00:00Z",
+        "location": "Bay 04",
+        "maintenance_status": "review_due",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-ELE-04",
+        "name": "Electric Motor",
+        "nameplate": {
+          "asset_code": "M-01",
+          "model": "BM-ELE-04",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0004"
+        },
+        "next_maintenance_at": "2026-12-31T10:00:00Z",
+        "part_ids": [
+          "sp-008",
+          "sp-009",
+          "sp-010"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0004",
+        "status": "active",
+        "type": "electric-motor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-m-01"
+    },
+    {
+      "data": {
+        "aliases": [
+          "P02"
+        ],
+        "asset_code": "P-02",
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Hydraulic Pump assigned to Plant A, bay 03.",
+        "knowledge_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "last_maintenance_at": "2026-11-15T10:00:00Z",
+        "location": "Bay 03",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-HYD-03",
+        "name": "Hydraulic Pump",
+        "nameplate": {
+          "asset_code": "P-02",
+          "model": "BM-HYD-03",
+          "plant_code": "PLANT-A",
+          "serial_number": "BK-FICTIONAL-0003"
+        },
+        "next_maintenance_at": "2027-01-01T10:00:00Z",
+        "part_ids": [
+          "sp-004",
+          "sp-012",
+          "sp-013"
+        ],
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0003",
+        "status": "active",
+        "type": "hydraulic-pump",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-p-02"
+    },
+    {
+      "data": {
+        "aliases": [
+          "B11"
+        ],
+        "asset_code": "B-11",
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Bearing Assembly assigned to Plant B, bay 12.",
+        "knowledge_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "last_maintenance_at": "2026-11-06T10:00:00Z",
+        "location": "Bay 12",
+        "maintenance_status": "review_due",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-BEA-12",
+        "name": "Bearing Assembly",
+        "nameplate": {
+          "asset_code": "B-11",
+          "model": "BM-BEA-12",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0012"
+        },
+        "next_maintenance_at": "2026-12-23T10:00:00Z",
+        "part_ids": [
+          "sp-014",
+          "sp-030",
+          "sp-031"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0012",
+        "status": "active",
+        "type": "bearing-assembly",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-b-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "C11"
+        ],
+        "asset_code": "C-11",
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Belt Conveyor assigned to Plant B, bay 08.",
+        "knowledge_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "last_maintenance_at": "2026-11-10T10:00:00Z",
+        "location": "Bay 08",
+        "maintenance_status": "review_due",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-BEL-08",
+        "name": "Belt Conveyor",
+        "nameplate": {
+          "asset_code": "C-11",
+          "model": "BM-BEL-08",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0008"
+        },
+        "next_maintenance_at": "2026-12-27T10:00:00Z",
+        "part_ids": [
+          "sp-001",
+          "sp-002",
+          "sp-023"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0008",
+        "status": "active",
+        "type": "belt-conveyor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "C12"
+        ],
+        "asset_code": "C-12",
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Roller Conveyor assigned to Plant B, bay 09.",
+        "knowledge_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-09T10:00:00Z",
+        "location": "Bay 09",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-ROL-09",
+        "name": "Roller Conveyor",
+        "nameplate": {
+          "asset_code": "C-12",
+          "model": "BM-ROL-09",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0009"
+        },
+        "next_maintenance_at": "2026-12-26T10:00:00Z",
+        "part_ids": [
+          "sp-005",
+          "sp-006",
+          "sp-024"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0009",
+        "status": "active",
+        "type": "roller-conveyor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-12"
+    },
+    {
+      "data": {
+        "aliases": [
+          "CS11"
+        ],
+        "asset_code": "CS-11",
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Cooling System assigned to Plant B, bay 13.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "last_maintenance_at": "2026-11-05T10:00:00Z",
+        "location": "Bay 13",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-COO-13",
+        "name": "Cooling System",
+        "nameplate": {
+          "asset_code": "CS-11",
+          "model": "BM-COO-13",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0013"
+        },
+        "next_maintenance_at": "2026-12-22T10:00:00Z",
+        "part_ids": [
+          "sp-032",
+          "sp-033",
+          "sp-034"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0013",
+        "status": "active",
+        "type": "cooling-system",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-cs-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "M11"
+        ],
+        "asset_code": "M-11",
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Electric Motor assigned to Plant B, bay 11.",
+        "knowledge_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "last_maintenance_at": "2026-11-07T10:00:00Z",
+        "location": "Bay 11",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-ELE-11",
+        "name": "Electric Motor",
+        "nameplate": {
+          "asset_code": "M-11",
+          "model": "BM-ELE-11",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0011"
+        },
+        "next_maintenance_at": "2026-12-24T10:00:00Z",
+        "part_ids": [
+          "sp-008",
+          "sp-028",
+          "sp-029"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0011",
+        "status": "active",
+        "type": "electric-motor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-m-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "P11"
+        ],
+        "asset_code": "P-11",
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Centrifugal Pump assigned to Plant B, bay 10.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-08T10:00:00Z",
+        "location": "Bay 10",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-CEN-10",
+        "name": "Centrifugal Pump",
+        "nameplate": {
+          "asset_code": "P-11",
+          "model": "BM-CEN-10",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0010"
+        },
+        "next_maintenance_at": "2026-12-25T10:00:00Z",
+        "part_ids": [
+          "sp-025",
+          "sp-026",
+          "sp-027"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0010",
+        "status": "active",
+        "type": "centrifugal-pump",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-p-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "TM11"
+        ],
+        "asset_code": "TM-11",
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Temperature Monitor assigned to Plant B, bay 14.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-04T10:00:00Z",
+        "location": "Bay 14",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-TEM-14",
+        "name": "Temperature Monitor",
+        "nameplate": {
+          "asset_code": "TM-11",
+          "model": "BM-TEM-14",
+          "plant_code": "PLANT-B",
+          "serial_number": "BK-FICTIONAL-0014"
+        },
+        "next_maintenance_at": "2026-12-21T10:00:00Z",
+        "part_ids": [
+          "sp-001",
+          "sp-035",
+          "sp-036"
+        ],
+        "plant_id": "plant-b",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0014",
+        "status": "out_of_service",
+        "type": "temperature-monitor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-tm-11"
+    },
+    {
+      "data": {
+        "aliases": [
+          "AC21"
+        ],
+        "asset_code": "AC-21",
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "critical",
+        "data_origin": "synthetic",
+        "description": "Air Compressor assigned to Plant C, bay 19.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-10-30T10:00:00Z",
+        "location": "Bay 19",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-AIR-19",
+        "name": "Air Compressor",
+        "nameplate": {
+          "asset_code": "AC-21",
+          "model": "BM-AIR-19",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0019"
+        },
+        "next_maintenance_at": "2026-12-16T10:00:00Z",
+        "part_ids": [
+          "sp-020",
+          "sp-045",
+          "sp-046"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0019",
+        "status": "active",
+        "type": "air-compressor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-ac-21"
+    },
+    {
+      "data": {
+        "aliases": [
+          "C21"
+        ],
+        "asset_code": "C-21",
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Belt Conveyor assigned to Plant C, bay 15.",
+        "knowledge_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "last_maintenance_at": "2026-11-03T10:00:00Z",
+        "location": "Bay 15",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-BEL-15",
+        "name": "Belt Conveyor",
+        "nameplate": {
+          "asset_code": "C-21",
+          "model": "BM-BEL-15",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0015"
+        },
+        "next_maintenance_at": "2026-12-20T10:00:00Z",
+        "part_ids": [
+          "sp-001",
+          "sp-037",
+          "sp-038"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0015",
+        "status": "active",
+        "type": "belt-conveyor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-c-21"
+    },
+    {
+      "data": {
+        "aliases": [
+          "CS21"
+        ],
+        "asset_code": "CS-21",
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Cooling System assigned to Plant C, bay 20.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "last_maintenance_at": "2026-10-29T10:00:00Z",
+        "location": "Bay 20",
+        "maintenance_status": "review_due",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-COO-20",
+        "name": "Cooling System",
+        "nameplate": {
+          "asset_code": "CS-21",
+          "model": "BM-COO-20",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0020"
+        },
+        "next_maintenance_at": "2026-12-15T10:00:00Z",
+        "part_ids": [
+          "sp-032",
+          "sp-047",
+          "sp-048"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0020",
+        "status": "active",
+        "type": "cooling-system",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-cs-21"
+    },
+    {
+      "data": {
+        "aliases": [
+          "G21"
+        ],
+        "asset_code": "G-21",
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Gearbox assigned to Plant C, bay 18.",
+        "knowledge_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-10-31T10:00:00Z",
+        "location": "Bay 18",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-GEA-18",
+        "name": "Gearbox",
+        "nameplate": {
+          "asset_code": "G-21",
+          "model": "BM-GEA-18",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0018"
+        },
+        "next_maintenance_at": "2026-12-17T10:00:00Z",
+        "part_ids": [
+          "sp-017",
+          "sp-043",
+          "sp-044"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0018",
+        "status": "active",
+        "type": "gearbox",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-g-21"
+    },
+    {
+      "data": {
+        "aliases": [
+          "M21"
+        ],
+        "asset_code": "M-21",
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Electric Motor assigned to Plant C, bay 17.",
+        "knowledge_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "last_maintenance_at": "2026-11-01T10:00:00Z",
+        "location": "Bay 17",
+        "maintenance_status": "scheduled",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-ELE-17",
+        "name": "Electric Motor",
+        "nameplate": {
+          "asset_code": "M-21",
+          "model": "BM-ELE-17",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0017"
+        },
+        "next_maintenance_at": "2026-12-18T10:00:00Z",
+        "part_ids": [
+          "sp-008",
+          "sp-041",
+          "sp-042"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0017",
+        "status": "active",
+        "type": "electric-motor",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-m-21"
+    },
+    {
+      "data": {
+        "aliases": [
+          "P21"
+        ],
+        "asset_code": "P-21",
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "criticality": "standard",
+        "data_origin": "synthetic",
+        "description": "Centrifugal Pump assigned to Plant C, bay 16.",
+        "knowledge_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "last_maintenance_at": "2026-11-02T10:00:00Z",
+        "location": "Bay 16",
+        "maintenance_status": "review_due",
+        "manufacturer": "Bhasha Demo Equipment Works",
+        "model": "BM-CEN-16",
+        "name": "Centrifugal Pump",
+        "nameplate": {
+          "asset_code": "P-21",
+          "model": "BM-CEN-16",
+          "plant_code": "PLANT-C",
+          "serial_number": "BK-FICTIONAL-0016"
+        },
+        "next_maintenance_at": "2026-12-19T10:00:00Z",
+        "part_ids": [
+          "sp-025",
+          "sp-039",
+          "sp-040"
+        ],
+        "plant_id": "plant-c",
+        "schema_version": 1,
+        "serial_number": "BK-FICTIONAL-0016",
+        "status": "active",
+        "type": "centrifugal-pump",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-p-21"
+    }
+  ],
+  "schema_version": 1
+}

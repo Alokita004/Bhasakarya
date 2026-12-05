@@ -1,0 +1,3503 @@
+{
+  "documents": [
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "31856af9769ad2d92aa98f54d8bd08042b94a80d3526aaaf1130b2bece82022f",
+      "document_id": "doc-001",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-c-07",
+        "a-c-08",
+        "b-c-11",
+        "b-c-12",
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-001-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-005",
+        "sp-006",
+        "sp-007",
+        "sp-023",
+        "sp-024",
+        "sp-037",
+        "sp-038"
+      ],
+      "pdf_checksum": "f68670269aa92d478de8a2ab50b7e279b31f69345618173f96832e0f8272ab3e",
+      "pdf_path": "knowledge/sops/doc-001-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Conveyor Overheating Response SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3ec9994be9899889a962a5a2d0f8a5788f4b54d72de9c7107615c950ba524e37",
+      "document_id": "doc-002",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-c-07",
+        "b-c-11",
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-002-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-023",
+        "sp-037",
+        "sp-038"
+      ],
+      "pdf_checksum": "d9aad7709a8b05a619a294b4ccd98ef3503df769a2e1059ab4f9fdbe63b1bfc8",
+      "pdf_path": "knowledge/sops/doc-002-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Conveyor Belt Inspection SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0a551daef484b5dfdce6841e62e263eb338b1c51ed5e08f81d3ae866c532e529",
+      "document_id": "doc-003",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-m-01",
+        "b-m-11",
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-003-r1.md",
+      "part_ids": [
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-028",
+        "sp-029",
+        "sp-041",
+        "sp-042"
+      ],
+      "pdf_checksum": "4cab0d61f6dd1c3612156f9df3ada91a2a1944f220c53b6dd0e20011f5335751",
+      "pdf_path": "knowledge/sops/doc-003-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Electric Motor Maintenance SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3deeb0e3916b0d23c3ae711773fb0b4a95cc29b4b306e61800fb9c9c0aa84485",
+      "document_id": "doc-004",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-004-r1.md",
+      "part_ids": [
+        "sp-004",
+        "sp-012",
+        "sp-013"
+      ],
+      "pdf_checksum": "c03dcf58e08172dfb935a19f499b8c4927faa138c701bd3cae46203a42faaaad",
+      "pdf_path": "knowledge/sops/doc-004-r1.pdf",
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Hydraulic Pump Inspection SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "d76624716eededed5c3209028b7d5662c17454d6ad1d3c71307994789527c0ff",
+      "document_id": "doc-005",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-b-01",
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-005-r1.md",
+      "part_ids": [
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-030",
+        "sp-031"
+      ],
+      "pdf_checksum": "85057843b24298c9654b014213f83f33089ae15fbb4089f1d400cb64424053ef",
+      "pdf_path": "knowledge/sops/doc-005-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Bearing Vibration Reporting SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6d049f79b2008272cfbeb2f90565c79321320e0ec5b594f350a6fabb10f3380f",
+      "document_id": "doc-006",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-g-01",
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-006-r1.md",
+      "part_ids": [
+        "sp-017",
+        "sp-018",
+        "sp-019",
+        "sp-043",
+        "sp-044"
+      ],
+      "pdf_checksum": "8d8c211a5a27e9064fe601cc580dc61d12b4905f400c6e2e7daec6dbb4089b54",
+      "pdf_path": "knowledge/sops/doc-006-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Gearbox Maintenance Reporting SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "9d9928d44258c870f794016791589734f0fbfe4435578e5c3bad399c5bf35209",
+      "document_id": "doc-007",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-ac-01",
+        "a-b-01",
+        "a-c-07",
+        "a-c-08",
+        "a-g-01",
+        "a-m-01",
+        "a-p-02",
+        "b-b-11",
+        "b-c-11",
+        "b-c-12",
+        "b-cs-11",
+        "b-m-11",
+        "b-p-11",
+        "b-tm-11",
+        "c-ac-21",
+        "c-c-21",
+        "c-cs-21",
+        "c-g-21",
+        "c-m-21",
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-007-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-004",
+        "sp-005",
+        "sp-006",
+        "sp-007",
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-012",
+        "sp-013",
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-017",
+        "sp-018",
+        "sp-019",
+        "sp-020",
+        "sp-021",
+        "sp-022",
+        "sp-023",
+        "sp-024",
+        "sp-025",
+        "sp-026",
+        "sp-027",
+        "sp-028",
+        "sp-029",
+        "sp-030",
+        "sp-031",
+        "sp-032",
+        "sp-033",
+        "sp-034",
+        "sp-035",
+        "sp-036",
+        "sp-037",
+        "sp-038",
+        "sp-039",
+        "sp-040",
+        "sp-041",
+        "sp-042",
+        "sp-043",
+        "sp-044",
+        "sp-045",
+        "sp-046",
+        "sp-047",
+        "sp-048"
+      ],
+      "pdf_checksum": "eb638390e1516d6e4180d708a638894f14051f7bec725265fa6f48c9a587a26d",
+      "pdf_path": "knowledge/sops/doc-007-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Equipment Fault Reporting SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "9b8e28fab60898be69ce8281afcc2c35de8baee7ce34b552fd13006a83a5d4ab",
+      "document_id": "doc-008",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-ac-01",
+        "a-b-01",
+        "a-c-07",
+        "a-c-08",
+        "a-g-01",
+        "a-m-01",
+        "a-p-02",
+        "b-b-11",
+        "b-c-11",
+        "b-c-12",
+        "b-cs-11",
+        "b-m-11",
+        "b-p-11",
+        "b-tm-11",
+        "c-ac-21",
+        "c-c-21",
+        "c-cs-21",
+        "c-g-21",
+        "c-m-21",
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-008-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-004",
+        "sp-005",
+        "sp-006",
+        "sp-007",
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-012",
+        "sp-013",
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-017",
+        "sp-018",
+        "sp-019",
+        "sp-020",
+        "sp-021",
+        "sp-022",
+        "sp-023",
+        "sp-024",
+        "sp-025",
+        "sp-026",
+        "sp-027",
+        "sp-028",
+        "sp-029",
+        "sp-030",
+        "sp-031",
+        "sp-032",
+        "sp-033",
+        "sp-034",
+        "sp-035",
+        "sp-036",
+        "sp-037",
+        "sp-038",
+        "sp-039",
+        "sp-040",
+        "sp-041",
+        "sp-042",
+        "sp-043",
+        "sp-044",
+        "sp-045",
+        "sp-046",
+        "sp-047",
+        "sp-048"
+      ],
+      "pdf_checksum": "60fd6d66d30d41516d4019e6e0b2efb6d3adef042912ed985a8fba5ba50596be",
+      "pdf_path": "knowledge/sops/doc-008-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Spare Parts Request SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3d98f415340ac5e187d4d54a13fe821362a908c853aac72a27b3ab3a1ca4eaab",
+      "document_id": "doc-009",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-ac-01",
+        "a-b-01",
+        "a-c-07",
+        "a-c-08",
+        "a-g-01",
+        "a-m-01",
+        "a-p-02",
+        "b-b-11",
+        "b-c-11",
+        "b-c-12",
+        "b-cs-11",
+        "b-m-11",
+        "b-p-11",
+        "b-tm-11",
+        "c-ac-21",
+        "c-c-21",
+        "c-cs-21",
+        "c-g-21",
+        "c-m-21",
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-009-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-004",
+        "sp-005",
+        "sp-006",
+        "sp-007",
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-012",
+        "sp-013",
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-017",
+        "sp-018",
+        "sp-019",
+        "sp-020",
+        "sp-021",
+        "sp-022",
+        "sp-023",
+        "sp-024",
+        "sp-025",
+        "sp-026",
+        "sp-027",
+        "sp-028",
+        "sp-029",
+        "sp-030",
+        "sp-031",
+        "sp-032",
+        "sp-033",
+        "sp-034",
+        "sp-035",
+        "sp-036",
+        "sp-037",
+        "sp-038",
+        "sp-039",
+        "sp-040",
+        "sp-041",
+        "sp-042",
+        "sp-043",
+        "sp-044",
+        "sp-045",
+        "sp-046",
+        "sp-047",
+        "sp-048"
+      ],
+      "pdf_checksum": "72f7ddbdbedc5d61f41fd28ae0c3994f64e3aace21b469c4441bfe353e52b95c",
+      "pdf_path": "knowledge/sops/doc-009-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Work Order Management SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "42c53c69192033c14e576894536c6a066ffc5cd69df92103b4119ca1f0b5fcff",
+      "document_id": "doc-010",
+      "document_type": "sop",
+      "equipment_ids": [
+        "a-ac-01",
+        "a-b-01",
+        "a-c-07",
+        "a-c-08",
+        "a-g-01",
+        "a-m-01",
+        "a-p-02",
+        "b-b-11",
+        "b-c-11",
+        "b-c-12",
+        "b-cs-11",
+        "b-m-11",
+        "b-p-11",
+        "b-tm-11",
+        "c-ac-21",
+        "c-c-21",
+        "c-cs-21",
+        "c-g-21",
+        "c-m-21",
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/sops/doc-010-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-004",
+        "sp-005",
+        "sp-006",
+        "sp-007",
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-012",
+        "sp-013",
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-017",
+        "sp-018",
+        "sp-019",
+        "sp-020",
+        "sp-021",
+        "sp-022",
+        "sp-023",
+        "sp-024",
+        "sp-025",
+        "sp-026",
+        "sp-027",
+        "sp-028",
+        "sp-029",
+        "sp-030",
+        "sp-031",
+        "sp-032",
+        "sp-033",
+        "sp-034",
+        "sp-035",
+        "sp-036",
+        "sp-037",
+        "sp-038",
+        "sp-039",
+        "sp-040",
+        "sp-041",
+        "sp-042",
+        "sp-043",
+        "sp-044",
+        "sp-045",
+        "sp-046",
+        "sp-047",
+        "sp-048"
+      ],
+      "pdf_checksum": "b0b0c2e608510c58cad9a8247a06076c971e5e852a833509766bbf089e0d6ad9",
+      "pdf_path": "knowledge/sops/doc-010-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Preventive Maintenance SOP",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "e0f9431658f5f55de7e2ebd91be2c1570413e5f17bc683060fff22ee2377056b",
+      "document_id": "doc-011",
+      "document_type": "policy",
+      "equipment_ids": [],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/policies/doc-011-r1.md",
+      "part_ids": [],
+      "pdf_checksum": "00719d3ba004a5e3ffe9ac2603a6a2377ab913f36992c8b655bbc3ddb223ccd8",
+      "pdf_path": "knowledge/policies/doc-011-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Maintenance Authorization Policy",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "fe46d5b2f3376ae79553944c4cc8cfaad9331cc12e4176709ec36d7f9874ebbe",
+      "document_id": "doc-012",
+      "document_type": "policy",
+      "equipment_ids": [],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/policies/doc-012-r1.md",
+      "part_ids": [],
+      "pdf_checksum": "b09a1b5875f5a685a65176a8ed8626a3e762c28e86180bdc43fcdf2f88713901",
+      "pdf_path": "knowledge/policies/doc-012-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Inventory Reservation Policy",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4f51de394f23b40c80d74a98b1897cdddcaf207f666ac48ca670e9b43127f2bf",
+      "document_id": "doc-013",
+      "document_type": "policy",
+      "equipment_ids": [],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/policies/doc-013-r1.md",
+      "part_ids": [],
+      "pdf_checksum": "0d158ea10f6ea561e389b76e55d0e62dab1b168202bf8fe6a9a08684d4dc9e7e",
+      "pdf_path": "knowledge/policies/doc-013-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Inter-Warehouse Stock Transfer Policy",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "46eea1d82488ba932865c1ef48ae48b41024f5499183d794c4eeddd7287473e5",
+      "document_id": "doc-014",
+      "document_type": "policy",
+      "equipment_ids": [],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/policies/doc-014-r1.md",
+      "part_ids": [],
+      "pdf_checksum": "d71283506b8b0a9096d41058a06f093b4db4cc06bb749587bc8a515942293245",
+      "pdf_path": "knowledge/policies/doc-014-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Procurement and Approval Policy",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "ad3caffee2deb905cb4aeb837bcacd44ad7c39266e575a59ca51e63d47ac8c73",
+      "document_id": "doc-015",
+      "document_type": "policy",
+      "equipment_ids": [],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/policies/doc-015-r1.md",
+      "part_ids": [],
+      "pdf_checksum": "38126e9591c352f6237e6a4e5e7715dfda9856d66e0295e204908619c049739e",
+      "pdf_path": "knowledge/policies/doc-015-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Workplace Safety and Escalation Policy",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "49c4b859560b32b06aa439abb89980cfa40a844976dbcf315adbd5167e88b54e",
+      "document_id": "doc-016",
+      "document_type": "manual",
+      "equipment_ids": [
+        "a-c-07",
+        "b-c-11",
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/manuals/doc-016-r1.md",
+      "part_ids": [
+        "sp-001",
+        "sp-002",
+        "sp-003",
+        "sp-023",
+        "sp-037",
+        "sp-038"
+      ],
+      "pdf_checksum": "ad596a05d7f446fdb0630a61b05b99fe6e3d8fbbc5382ddd288426ab8df450d1",
+      "pdf_path": "knowledge/manuals/doc-016-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Belt Conveyor Reference Manual",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "41ca1aad744ef573ea043aa5768e4f76b74634de64789350850d734b0ac18ea2",
+      "document_id": "doc-017",
+      "document_type": "manual",
+      "equipment_ids": [
+        "a-m-01",
+        "b-m-11",
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/manuals/doc-017-r1.md",
+      "part_ids": [
+        "sp-008",
+        "sp-009",
+        "sp-010",
+        "sp-028",
+        "sp-029",
+        "sp-041",
+        "sp-042"
+      ],
+      "pdf_checksum": "dde71321a373385474f6e4bb0ffa7cb121c2a08961d3a635c9ea6f9b9db155bc",
+      "pdf_path": "knowledge/manuals/doc-017-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Electric Motor Reference Manual",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "ca98bc212529624b0b2a65925401cbc30f978cb09c112d7380ed54d87978ddda",
+      "document_id": "doc-018",
+      "document_type": "manual",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/manuals/doc-018-r1.md",
+      "part_ids": [
+        "sp-004",
+        "sp-012",
+        "sp-013"
+      ],
+      "pdf_checksum": "0fa971b1bf5615fcc89b019804b08e00c346fbc94a314b4dd05c68263620f5c5",
+      "pdf_path": "knowledge/manuals/doc-018-r1.pdf",
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Hydraulic Pump Reference Manual",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4ef0737819efcafe0669874af27c1b30d0d7ab1a609a83f227f0d84922231985",
+      "document_id": "doc-019",
+      "document_type": "manual",
+      "equipment_ids": [
+        "a-b-01",
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/manuals/doc-019-r1.md",
+      "part_ids": [
+        "sp-014",
+        "sp-015",
+        "sp-016",
+        "sp-030",
+        "sp-031"
+      ],
+      "pdf_checksum": "cd9ca5602ab501bf8addc6e74b9578ae7f1359594cdac7d46ced8506af2565e0",
+      "pdf_path": "knowledge/manuals/doc-019-r1.pdf",
+      "plant_ids": [
+        "plant-a",
+        "plant-b"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Bearing Assembly Reference Manual",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "919e400c2c84ba44bb7bd181adf1f8331c23284203180e4c8a2eb91ac51a4a95",
+      "document_id": "doc-020",
+      "document_type": "manual",
+      "equipment_ids": [
+        "b-cs-11",
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/manuals/doc-020-r1.md",
+      "part_ids": [
+        "sp-032",
+        "sp-033",
+        "sp-034",
+        "sp-047",
+        "sp-048"
+      ],
+      "pdf_checksum": "7191b0a545a9a84b3319460fa59e7e6dba912e4b8c7121c42a58e21020cb3b8e",
+      "pdf_path": "knowledge/manuals/doc-020-r1.pdf",
+      "plant_ids": [
+        "plant-b",
+        "plant-c"
+      ],
+      "source_type": "synthetic_authored",
+      "source_url": null,
+      "synthetic": true,
+      "title": "Industrial Cooling System Reference Manual",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0c5800e576901ced17e4ed62c88cdba8a816d1e0f0677efac8a23f298b7114be",
+      "document_id": "doc-1001",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-07"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1001-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1001 maintenance ticket for C-07",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "d71d80fc44787e53b8c0fc589663e214ef584efcb28dd6cf6e69f684567eab91",
+      "document_id": "doc-1002",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-07"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1002-r1.md",
+      "part_ids": [
+        "sp-002"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1002 maintenance ticket for C-07",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "71cdfbbfac0a6a4ca86803f86d408f0c9b239f5380fb3c86afde9b8bcd21e9ae",
+      "document_id": "doc-1003",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-07"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1003-r1.md",
+      "part_ids": [
+        "sp-003"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1003 maintenance ticket for C-07",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "85c032a0f5035101975d37d3d87c22e31e3548172a08d5d10e78fd7d0b2fd635",
+      "document_id": "doc-1004",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-07"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1004-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1004 maintenance ticket for C-07",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "7ad67f3511ba4d84bfe966b6e07498853831a3411617fd88321be43a80d610e0",
+      "document_id": "doc-1005",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-07"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1005-r1.md",
+      "part_ids": [
+        "sp-002"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1005 maintenance ticket for C-07",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "d70a090f07e7cd9ea63b0514f250941e1e81de187a3c5bbaa96366a6738128ad",
+      "document_id": "doc-1006",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-ac-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1006-r1.md",
+      "part_ids": [
+        "sp-020"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1006 maintenance ticket for AC-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "debf027fa10e55547bbdd443034d5bc83f6cd069a1a204fabba705e8fb301191",
+      "document_id": "doc-1007",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-ac-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1007-r1.md",
+      "part_ids": [
+        "sp-021"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1007 maintenance ticket for AC-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0e04db2d3016e5ba87bb32b6d64ee7bc364350ef67f3b48973fe57fa51d1fc79",
+      "document_id": "doc-1008",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-ac-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1008-r1.md",
+      "part_ids": [
+        "sp-022"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1008 maintenance ticket for AC-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a4ede823501edc0845b42a3076f2c12f0cdbce5608c827ea4134cb94a2059912",
+      "document_id": "doc-1009",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-ac-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1009-r1.md",
+      "part_ids": [
+        "sp-020"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1009 maintenance ticket for AC-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a31634bef68c5dbab0025fffc69163d5d1968a0d885b636edb30a9bf6499b312",
+      "document_id": "doc-1010",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-ac-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1010-r1.md",
+      "part_ids": [
+        "sp-021"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1010 maintenance ticket for AC-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "e56b82e1517f0375541ab73ae8937752d38498f7b299396fe792c2f4d1fea62e",
+      "document_id": "doc-1011",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-b-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1011-r1.md",
+      "part_ids": [
+        "sp-014"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1011 maintenance ticket for B-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "ac5617a699371e7e13d27d0ab23b3bc116e27b1ff25cfc03f5f1446833e7c6d8",
+      "document_id": "doc-1012",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-b-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1012-r1.md",
+      "part_ids": [
+        "sp-015"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1012 maintenance ticket for B-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a49d45be0ecce1b5e29d31cb20c877986d51c080e9e916c06b11b9989fb4483b",
+      "document_id": "doc-1013",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-b-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1013-r1.md",
+      "part_ids": [
+        "sp-016"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1013 maintenance ticket for B-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "eb58a70465a97804a1d63b78fc2f48d9ff93dfe36fd0e5d0171d504be92db950",
+      "document_id": "doc-1014",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-b-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1014-r1.md",
+      "part_ids": [
+        "sp-014"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1014 maintenance ticket for B-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3f94c4b4bf2b7459e3a8adf8efdff83ee9759f52e3e9bdffeeac7b4d9f981dd6",
+      "document_id": "doc-1015",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-b-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1015-r1.md",
+      "part_ids": [
+        "sp-015"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1015 maintenance ticket for B-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6a420eb2978d7557381a96894b595de14cdf9e05fbe57a07320936cccc45653e",
+      "document_id": "doc-1016",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-08"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1016-r1.md",
+      "part_ids": [
+        "sp-005"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1016 maintenance ticket for C-08",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "faf12dcdaed255c5a799a24a1f58d1649a68c1da07cc625ad2a6a0e4c6bad886",
+      "document_id": "doc-1017",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-08"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1017-r1.md",
+      "part_ids": [
+        "sp-006"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1017 maintenance ticket for C-08",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "e05f87fc7a8a04683bc57188132023ae67c0c511e40372fb6719a002a0b0e45b",
+      "document_id": "doc-1018",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-08"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1018-r1.md",
+      "part_ids": [
+        "sp-007"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1018 maintenance ticket for C-08",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4860b2bffe405b14b5eb9b357d87cebc32dfd57b1a3d00fa527d646397eb1409",
+      "document_id": "doc-1019",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-08"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1019-r1.md",
+      "part_ids": [
+        "sp-005"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1019 maintenance ticket for C-08",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "2e6e57a0f9eb8b9c6efe7fb1b2678a9c48b2600064655fe77d86494ba55b09e8",
+      "document_id": "doc-1020",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-c-08"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1020-r1.md",
+      "part_ids": [
+        "sp-006"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1020 maintenance ticket for C-08",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "345a5056f3edef2d267b8d03c29e9b6c2082868a5b7f92631d04da6c1da0a871",
+      "document_id": "doc-1021",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-g-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1021-r1.md",
+      "part_ids": [
+        "sp-017"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1021 maintenance ticket for G-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "f161520d076eff57696067f27c851bbc8817bb4cfac2931174512da09c3114a8",
+      "document_id": "doc-1022",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-g-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1022-r1.md",
+      "part_ids": [
+        "sp-018"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1022 maintenance ticket for G-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0ccfb6352359bb5e188c5d85f332bf9084c89c34629ca17f8b74ddba6497ba88",
+      "document_id": "doc-1023",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-g-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1023-r1.md",
+      "part_ids": [
+        "sp-019"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1023 maintenance ticket for G-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "dd2016e394f8dfeadf086e202b81fd7efb7840c0865ccf861571cb49b18b25d5",
+      "document_id": "doc-1024",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-g-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1024-r1.md",
+      "part_ids": [
+        "sp-017"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1024 maintenance ticket for G-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a55cc9cd69d88743f73aa21605fd8664af80709d965a46b35b383bc7ba04de0c",
+      "document_id": "doc-1025",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-g-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1025-r1.md",
+      "part_ids": [
+        "sp-018"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1025 maintenance ticket for G-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "fdb25cf20e44d6182f771feaa3fd78c8612ae71ed827c5233f061f6cff00ca3f",
+      "document_id": "doc-1026",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-m-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1026-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1026 maintenance ticket for M-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "f8b2fe5f70b7f42515947e5286fcdfe8c0af1e94fcb58e59fa4e751aa9c2c76f",
+      "document_id": "doc-1027",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-m-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1027-r1.md",
+      "part_ids": [
+        "sp-009"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1027 maintenance ticket for M-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "dac2448b19b4cc549d072c32ae7c7d5f024432bb315832f814eb0cda4f14a4c0",
+      "document_id": "doc-1028",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-m-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1028-r1.md",
+      "part_ids": [
+        "sp-010"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1028 maintenance ticket for M-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0a3e36d412a96c53b3ac5b34010aa8ea9ff5a59392ea9a166dde05f9c1982284",
+      "document_id": "doc-1029",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-m-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1029-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1029 maintenance ticket for M-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a81b4871f5f2f6578eb249a88e4e5cacd992fa89bdaf3dff882f08de8843424f",
+      "document_id": "doc-1030",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-m-01"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1030-r1.md",
+      "part_ids": [
+        "sp-009"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1030 maintenance ticket for M-01",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "2a5c78c0a6fe43bd15cb019f74d9e7815bf615f67ba307bce8c53077c63e0eec",
+      "document_id": "doc-1031",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1031-r1.md",
+      "part_ids": [
+        "sp-004"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1031 maintenance ticket for P-02",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4db7765c46f45cd46d3ef1807e953ba26c5ba2739ed446a0862b64a6d11b4396",
+      "document_id": "doc-1032",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1032-r1.md",
+      "part_ids": [
+        "sp-012"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1032 maintenance ticket for P-02",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6ac17641a7a940763c06da5c3cd1eb365550e65739c1c35fbe63a64a6484ca02",
+      "document_id": "doc-1033",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1033-r1.md",
+      "part_ids": [
+        "sp-013"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1033 maintenance ticket for P-02",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "b6a55c42df50bf0e1ebba0c047e2d89e0846e1571050b40d38b78297c013a512",
+      "document_id": "doc-1034",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1034-r1.md",
+      "part_ids": [
+        "sp-004"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1034 maintenance ticket for P-02",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "307c45184e567d074f37b4aacdcee0b4ab0cabfb4e31693d8804cbbcc615e62b",
+      "document_id": "doc-1035",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "a-p-02"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1035-r1.md",
+      "part_ids": [
+        "sp-012"
+      ],
+      "plant_ids": [
+        "plant-a"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1035 maintenance ticket for P-02",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "c97e2bfb2da1e2406619e76e0e26a69d64f526e8a53ea9a6816d59e17dcaa2a0",
+      "document_id": "doc-1036",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1036-r1.md",
+      "part_ids": [
+        "sp-014"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1036 maintenance ticket for B-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "1dd8bdc9a737d483f15c22f536e35a641848a048c7f68639f404cde3d7561743",
+      "document_id": "doc-1037",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1037-r1.md",
+      "part_ids": [
+        "sp-030"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1037 maintenance ticket for B-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "5bbe22de317221f5b323c0075d7795994a2fd2849d486700f2b0080daf7d7941",
+      "document_id": "doc-1038",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1038-r1.md",
+      "part_ids": [
+        "sp-031"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1038 maintenance ticket for B-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "49686bc941903e666988389d53592c83d19f44cfe3a84debc8090f2352e0e6fe",
+      "document_id": "doc-1039",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1039-r1.md",
+      "part_ids": [
+        "sp-014"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1039 maintenance ticket for B-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "1937a91448344585a1061a9e62eef22f7798fd4ff91109dd7c78236eafd49ddb",
+      "document_id": "doc-1040",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-b-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1040-r1.md",
+      "part_ids": [
+        "sp-030"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1040 maintenance ticket for B-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "775fd1f4f2df2d0b37b95c783d945cb3666d4f8145c7d74cefc1a5935ea808e8",
+      "document_id": "doc-1041",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1041-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1041 maintenance ticket for C-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "5158e732068516de37c764ed63eabb0e25c1b60500bac177f13fa8b67d828d95",
+      "document_id": "doc-1042",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1042-r1.md",
+      "part_ids": [
+        "sp-002"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1042 maintenance ticket for C-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "94677485c24d72515b01d6ef0814b17eaa89fc952ed176e75dfa79ff93be951e",
+      "document_id": "doc-1043",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1043-r1.md",
+      "part_ids": [
+        "sp-023"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1043 maintenance ticket for C-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "d30fd1afe9efe75539944606ed8ed9008ff982cea9a6d6193ce385aa63d8cb3b",
+      "document_id": "doc-1044",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1044-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1044 maintenance ticket for C-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "1e0e9e82db3d130c7cc2e6ba76bc83114a644e0785f2d8b2d3788f1ecd553e5f",
+      "document_id": "doc-1045",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1045-r1.md",
+      "part_ids": [
+        "sp-002"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1045 maintenance ticket for C-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3ba394cf27310c3556dc03be7814b0f0ffb253b2d930bf795e3dc4ca57eb0e49",
+      "document_id": "doc-1046",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-12"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1046-r1.md",
+      "part_ids": [
+        "sp-005"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1046 maintenance ticket for C-12",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6f7681f91f2bd03596769264cb6ab9178149379c4cfd96ceab1115d2f6af95d5",
+      "document_id": "doc-1047",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-12"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1047-r1.md",
+      "part_ids": [
+        "sp-006"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1047 maintenance ticket for C-12",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "16935b4dcf4bc0ba0d86d8ea850409654cca3814bf2b36563e38800a22101b61",
+      "document_id": "doc-1048",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-12"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1048-r1.md",
+      "part_ids": [
+        "sp-024"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1048 maintenance ticket for C-12",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "b55dd45c959e699c0b5054ecfefdea39e28519426ef1beeae80e1560d49c2f10",
+      "document_id": "doc-1049",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-12"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1049-r1.md",
+      "part_ids": [
+        "sp-005"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1049 maintenance ticket for C-12",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "cdd8f4b4fc2317a42e37316491448535a02e216c11083b2e90eefc5b4e368e3a",
+      "document_id": "doc-1050",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-c-12"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1050-r1.md",
+      "part_ids": [
+        "sp-006"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1050 maintenance ticket for C-12",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "fb4eb792483086ad0b0b7fc21dacc0b6a558892d30cc06a4b418a5333dca9ebc",
+      "document_id": "doc-1051",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-cs-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1051-r1.md",
+      "part_ids": [
+        "sp-032"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1051 maintenance ticket for CS-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "2cc13a10706c62a4272c981e97592e99e0ee3fff8958e274e38570110485d03d",
+      "document_id": "doc-1052",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-cs-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1052-r1.md",
+      "part_ids": [
+        "sp-033"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1052 maintenance ticket for CS-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "49fbc19e7299e34ae1a13fb338ccb2064c63bddc92aedaafe3da38dd68ab05be",
+      "document_id": "doc-1053",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-cs-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1053-r1.md",
+      "part_ids": [
+        "sp-034"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1053 maintenance ticket for CS-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "60a8cd283604ec240c9666fa15c925849de60e61043409e83c9186ddd50ee8e0",
+      "document_id": "doc-1054",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-cs-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1054-r1.md",
+      "part_ids": [
+        "sp-032"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1054 maintenance ticket for CS-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "5847ab6c4d30fe1384af010d52fdd1f2dd6ca2c6ef5bad7279ec175ff76b701b",
+      "document_id": "doc-1055",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-cs-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1055-r1.md",
+      "part_ids": [
+        "sp-033"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1055 maintenance ticket for CS-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "959894a9e2bef6de48abace7a3cb54bf0818f99bcfd23e23b01559239dcf201b",
+      "document_id": "doc-1056",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-m-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1056-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1056 maintenance ticket for M-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "713631c6d830b5e2fe3663e6675dc88bc18e01dad5dd691511481a0b3ff720e3",
+      "document_id": "doc-1057",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-m-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1057-r1.md",
+      "part_ids": [
+        "sp-028"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1057 maintenance ticket for M-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "950d28739a8674709c4b4bc256bfef4a1730bcf0476682364b015cdb51cfcb91",
+      "document_id": "doc-1058",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-m-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1058-r1.md",
+      "part_ids": [
+        "sp-029"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1058 maintenance ticket for M-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "dd8d1aefc0b048d8740b1882d38d6732231004526b0b189923d13c0925a4ed42",
+      "document_id": "doc-1059",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-m-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1059-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1059 maintenance ticket for M-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "2d0264d4cfc8b96165f1f807ee28d39522cde983e77afe90332b09608326286c",
+      "document_id": "doc-1060",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-m-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1060-r1.md",
+      "part_ids": [
+        "sp-028"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1060 maintenance ticket for M-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "bbb4eab1c832bb4d8f87ccbd33de1f7b351da4834c7613c4ad8c1ac72734c654",
+      "document_id": "doc-1061",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-p-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1061-r1.md",
+      "part_ids": [
+        "sp-025"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1061 maintenance ticket for P-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "88d6af539693a29512aca59e912651e2ec47fcbcc20c4b9e7ddc733236d4e42b",
+      "document_id": "doc-1062",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-p-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1062-r1.md",
+      "part_ids": [
+        "sp-026"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1062 maintenance ticket for P-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6918ffb6653a75f6c110698ef66ad56841d9c0c6445abf949a4091b09ab5208d",
+      "document_id": "doc-1063",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-p-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1063-r1.md",
+      "part_ids": [
+        "sp-027"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1063 maintenance ticket for P-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "1b5f86a50acb8883cd37ebd1f41cf9391d1a1a5a4d88669501d664922ee92c13",
+      "document_id": "doc-1064",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-p-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1064-r1.md",
+      "part_ids": [
+        "sp-025"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1064 maintenance ticket for P-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4e552e3bfcffd085ac8280196485f601f768d51c288ec19234b2d29bb9a26061",
+      "document_id": "doc-1065",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-p-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1065-r1.md",
+      "part_ids": [
+        "sp-026"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1065 maintenance ticket for P-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "5a24d9343e4957a718edd16755e84eac0f88b783d784ce71254fbac1f9bf03de",
+      "document_id": "doc-1066",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-tm-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1066-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1066 maintenance ticket for TM-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3952cd22e5d956eb3a6a96c4b849714992f6b5c9e47d1f3552ff289ee6b6ef74",
+      "document_id": "doc-1067",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-tm-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1067-r1.md",
+      "part_ids": [
+        "sp-035"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1067 maintenance ticket for TM-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "ac56ff15738a90a8495ea95d10923885cd3d0b5503dfa78c717d3ca9d020bc82",
+      "document_id": "doc-1068",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-tm-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1068-r1.md",
+      "part_ids": [
+        "sp-036"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1068 maintenance ticket for TM-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "cda017c4083d2bb006f0fef8c03bc41077b043a9ec21780b31433f5a92911f6a",
+      "document_id": "doc-1069",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-tm-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1069-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1069 maintenance ticket for TM-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "81e4332c884ad04da60f9816fc0dc53799cbe2d0a539cb6ad6ba5ca120c9e447",
+      "document_id": "doc-1070",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "b-tm-11"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1070-r1.md",
+      "part_ids": [
+        "sp-035"
+      ],
+      "plant_ids": [
+        "plant-b"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1070 maintenance ticket for TM-11",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "87d027f1ddcef7f14a2c9560215d2d95cb0d1f6b65be5611a4bdd99f762fba3e",
+      "document_id": "doc-1071",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-ac-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1071-r1.md",
+      "part_ids": [
+        "sp-020"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1071 maintenance ticket for AC-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a60366a52a93f73117046e885f8ec4015689a5d3bfc7abc329d729b626082c72",
+      "document_id": "doc-1072",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-ac-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1072-r1.md",
+      "part_ids": [
+        "sp-045"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1072 maintenance ticket for AC-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "75bbef7b5d313205dcc4122eeee891020c1f645272b70bc3798d9a45888f53f7",
+      "document_id": "doc-1073",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-ac-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1073-r1.md",
+      "part_ids": [
+        "sp-046"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1073 maintenance ticket for AC-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "938201603d9de207434c94f3be7236a34b08f0a3de7a49c35b782fee3b0b6fd9",
+      "document_id": "doc-1074",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-ac-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1074-r1.md",
+      "part_ids": [
+        "sp-020"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1074 maintenance ticket for AC-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "dbb25bf8b4934db77fa9e8652b2bd2ed3d95d30a5239eb975fce6b6e5ab3599c",
+      "document_id": "doc-1075",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-ac-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1075-r1.md",
+      "part_ids": [
+        "sp-045"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1075 maintenance ticket for AC-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "0110c2ab984d2def2935e1d0b280c9d7d4b367f9af37fae72e12611211057b0e",
+      "document_id": "doc-1076",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1076-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1076 maintenance ticket for C-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "23956fcb02aaee94b269989de058207d25b4e48c179e34d8d5564a92915ca489",
+      "document_id": "doc-1077",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1077-r1.md",
+      "part_ids": [
+        "sp-037"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1077 maintenance ticket for C-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "a5335a80d804247b98188e5c8727ba88e45644f630320a9b167f08b2fbb938dd",
+      "document_id": "doc-1078",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1078-r1.md",
+      "part_ids": [
+        "sp-038"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1078 maintenance ticket for C-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "92b54100940c5ad2f47c225e4d55f4bf5b0029622562438e33335c5d100a3f6e",
+      "document_id": "doc-1079",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1079-r1.md",
+      "part_ids": [
+        "sp-001"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1079 maintenance ticket for C-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "f2c50e72dbb9888ef75a3ddecc8d9314719efbed71937198b7ed521b43416dc6",
+      "document_id": "doc-1080",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-c-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1080-r1.md",
+      "part_ids": [
+        "sp-037"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1080 maintenance ticket for C-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "f25712c57b59ad600db5c14a47eb875d07fc9cf4ff2762fdece97da0ff176683",
+      "document_id": "doc-1081",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1081-r1.md",
+      "part_ids": [
+        "sp-032"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1081 maintenance ticket for CS-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "e1fae4ef8dc968a19e8f80ff1447fc895264c9584307bfe3237692f2905f9d2c",
+      "document_id": "doc-1082",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1082-r1.md",
+      "part_ids": [
+        "sp-047"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1082 maintenance ticket for CS-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "6d6cd89ce83a0e2833598942be7bb41e11937a6ea988503a75a51458dd183cab",
+      "document_id": "doc-1083",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1083-r1.md",
+      "part_ids": [
+        "sp-048"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1083 maintenance ticket for CS-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "8b76d23f567a9e55b300ea2086bf59de4b80b35f6d4e1fd4e0d70ed98b84d3a4",
+      "document_id": "doc-1084",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1084-r1.md",
+      "part_ids": [
+        "sp-032"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1084 maintenance ticket for CS-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "f35193b8a641993f45a4f685774dc36031dd5f3e89794bbb557591ddafa124ae",
+      "document_id": "doc-1085",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-cs-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1085-r1.md",
+      "part_ids": [
+        "sp-047"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1085 maintenance ticket for CS-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "7059184cf3a39fc37fa232aa2e76995956660a7fb6bf53a0bd3561d60b5dff6b",
+      "document_id": "doc-1086",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1086-r1.md",
+      "part_ids": [
+        "sp-017"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1086 maintenance ticket for G-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "ce85e37ff0a146f257f9bbc529f9407c241043677861b0c860b979cb115f04fa",
+      "document_id": "doc-1087",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1087-r1.md",
+      "part_ids": [
+        "sp-043"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1087 maintenance ticket for G-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "43aa11a9d73800f9526166f8ed2acbdd877575d83c64d9069eb15920f89dc4b8",
+      "document_id": "doc-1088",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1088-r1.md",
+      "part_ids": [
+        "sp-044"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1088 maintenance ticket for G-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "15b6f22e77f99cbeb5df726dada00d13e7accda01cd3c884393674810d3275d8",
+      "document_id": "doc-1089",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1089-r1.md",
+      "part_ids": [
+        "sp-017"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1089 maintenance ticket for G-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "7b345b0d0caef9b134ae0af0658a2189dcf4aa8003da19118d2180a0db48e3e8",
+      "document_id": "doc-1090",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-g-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1090-r1.md",
+      "part_ids": [
+        "sp-043"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1090 maintenance ticket for G-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "4873123c32869f2368476218615e8ed9d9daae38ba39ad6b6fbe2ac76df58616",
+      "document_id": "doc-1091",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1091-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1091 maintenance ticket for M-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "bdb653c5b1f1e968909a6df67c52899542b02d00317ecfd9e7582a5660fb7b94",
+      "document_id": "doc-1092",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1092-r1.md",
+      "part_ids": [
+        "sp-041"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1092 maintenance ticket for M-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "2e34736c9dd8a11477d14747a8e76c45f4744ffc07b3ad0d4aa463e224cc8aae",
+      "document_id": "doc-1093",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1093-r1.md",
+      "part_ids": [
+        "sp-042"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1093 maintenance ticket for M-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "82ee70c110b57cad604cf8e68a4156690914b24df36273d4f7bd26308cb9ae69",
+      "document_id": "doc-1094",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1094-r1.md",
+      "part_ids": [
+        "sp-008"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1094 maintenance ticket for M-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "dfcecea4df3fe0239838654cd877af4358d628edb9b678b6269cd7bf128c8af0",
+      "document_id": "doc-1095",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-m-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1095-r1.md",
+      "part_ids": [
+        "sp-041"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1095 maintenance ticket for M-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "624292b81740a756fa232396e79f63da8c29d49d7733ffb34f2ed7c83b1e3611",
+      "document_id": "doc-1096",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1096-r1.md",
+      "part_ids": [
+        "sp-025"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1096 maintenance ticket for P-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "cf685900911dda60e6cd35b0f59c40fe708b718629d5e5092f4fecac5ddb5bdb",
+      "document_id": "doc-1097",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1097-r1.md",
+      "part_ids": [
+        "sp-039"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1097 maintenance ticket for P-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "506f41faeaf034b3e48904a22acc0d8d00ec59cb734837b005437885b2c34685",
+      "document_id": "doc-1098",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1098-r1.md",
+      "part_ids": [
+        "sp-040"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1098 maintenance ticket for P-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "3c94b45e50cd94ccb24ccaa6e3c968b69e579416b7dd28cf76bd526ce5bb315d",
+      "document_id": "doc-1099",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1099-r1.md",
+      "part_ids": [
+        "sp-025"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1099 maintenance ticket for P-21",
+      "version": "r1"
+    },
+    {
+      "access_roles": [
+        "technician",
+        "supervisor",
+        "administrator"
+      ],
+      "checksum": "124d299b257d802fea54592c5da5ee73465881ec225587d33a39e18a412a7680",
+      "document_id": "doc-1100",
+      "document_type": "ticket",
+      "equipment_ids": [
+        "c-p-21"
+      ],
+      "indexing_status": "LOCAL_AVAILABLE",
+      "local_path": "knowledge/tickets/doc-1100-r1.md",
+      "part_ids": [
+        "sp-039"
+      ],
+      "plant_ids": [
+        "plant-c"
+      ],
+      "source_type": "synthetic_ticket",
+      "source_url": null,
+      "synthetic": true,
+      "title": "T-1100 maintenance ticket for P-21",
+      "version": "r1"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,1 @@
+run_id,participant_alias,consent_confirmed,locale,browser,microphone,speaker_or_headphones,noise_description,permission,capture,gateway_audio,audible_reply,digital_stop_ms,acoustic_stop_ms,echo_observation,repeated_turn_count,cleanup_verified,context_revision,obsolete_action_status,replacement_receipt_alias,notes

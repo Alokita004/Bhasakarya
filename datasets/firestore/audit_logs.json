@@ -1,0 +1,1006 @@
+{
+  "collection": "audit_logs",
+  "documents": [
+    {
+      "data": {
+        "action_id": "action-wo-1001",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-31T10:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1001",
+        "request_id": "demo-history-0001",
+        "schema_version": 1
+      },
+      "id": "audit-0001"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1002",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-31T09:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1002",
+        "request_id": "demo-history-0002",
+        "schema_version": 1
+      },
+      "id": "audit-0002"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1003",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-01T08:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1003",
+        "request_id": "demo-history-0003",
+        "schema_version": 1
+      },
+      "id": "audit-0003"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1004",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-01T07:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1004",
+        "request_id": "demo-history-0004",
+        "schema_version": 1
+      },
+      "id": "audit-0004"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1005",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-02T06:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1005",
+        "request_id": "demo-history-0005",
+        "schema_version": 1
+      },
+      "id": "audit-0005"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1006",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-02T05:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1006",
+        "request_id": "demo-history-0006",
+        "schema_version": 1
+      },
+      "id": "audit-0006"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1007",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-03T04:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1007",
+        "request_id": "demo-history-0007",
+        "schema_version": 1
+      },
+      "id": "audit-0007"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1008",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-03T03:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1008",
+        "request_id": "demo-history-0008",
+        "schema_version": 1
+      },
+      "id": "audit-0008"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1009",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-04T02:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1009",
+        "request_id": "demo-history-0009",
+        "schema_version": 1
+      },
+      "id": "audit-0009"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1010",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-04T01:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1010",
+        "request_id": "demo-history-0010",
+        "schema_version": 1
+      },
+      "id": "audit-0010"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1011",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-05T00:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1011",
+        "request_id": "demo-history-0011",
+        "schema_version": 1
+      },
+      "id": "audit-0011"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1012",
+        "actor_role": "technician",
+        "actor_uid": "demo-a-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-04T23:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "wo-1012",
+        "request_id": "demo-history-0012",
+        "schema_version": 1
+      },
+      "id": "audit-0012"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1013",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-05T22:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1013",
+        "request_id": "demo-history-0013",
+        "schema_version": 1
+      },
+      "id": "audit-0013"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1014",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-05T21:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1014",
+        "request_id": "demo-history-0014",
+        "schema_version": 1
+      },
+      "id": "audit-0014"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1015",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-06T20:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1015",
+        "request_id": "demo-history-0015",
+        "schema_version": 1
+      },
+      "id": "audit-0015"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1016",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-06T19:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1016",
+        "request_id": "demo-history-0016",
+        "schema_version": 1
+      },
+      "id": "audit-0016"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1017",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-07T18:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1017",
+        "request_id": "demo-history-0017",
+        "schema_version": 1
+      },
+      "id": "audit-0017"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1018",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-07T17:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1018",
+        "request_id": "demo-history-0018",
+        "schema_version": 1
+      },
+      "id": "audit-0018"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1019",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-08T16:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1019",
+        "request_id": "demo-history-0019",
+        "schema_version": 1
+      },
+      "id": "audit-0019"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1020",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-08T15:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1020",
+        "request_id": "demo-history-0020",
+        "schema_version": 1
+      },
+      "id": "audit-0020"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1021",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-09T14:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1021",
+        "request_id": "demo-history-0021",
+        "schema_version": 1
+      },
+      "id": "audit-0021"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1022",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-09T13:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1022",
+        "request_id": "demo-history-0022",
+        "schema_version": 1
+      },
+      "id": "audit-0022"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1023",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-10T12:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1023",
+        "request_id": "demo-history-0023",
+        "schema_version": 1
+      },
+      "id": "audit-0023"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1024",
+        "actor_role": "technician",
+        "actor_uid": "demo-b-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-10T11:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "wo-1024",
+        "request_id": "demo-history-0024",
+        "schema_version": 1
+      },
+      "id": "audit-0024"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1025",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-11T10:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1025",
+        "request_id": "demo-history-0025",
+        "schema_version": 1
+      },
+      "id": "audit-0025"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1026",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-11T09:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1026",
+        "request_id": "demo-history-0026",
+        "schema_version": 1
+      },
+      "id": "audit-0026"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1027",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-02",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-12T08:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1027",
+        "request_id": "demo-history-0027",
+        "schema_version": 1
+      },
+      "id": "audit-0027"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1028",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-12T07:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1028",
+        "request_id": "demo-history-0028",
+        "schema_version": 1
+      },
+      "id": "audit-0028"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1029",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-13T06:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1029",
+        "request_id": "demo-history-0029",
+        "schema_version": 1
+      },
+      "id": "audit-0029"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1030",
+        "actor_role": "technician",
+        "actor_uid": "demo-c-01",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "work_order",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-11-13T05:06:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "wo-1030",
+        "request_id": "demo-history-0030",
+        "schema_version": 1
+      },
+      "id": "audit-0030"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1001",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-17T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "tr-1001",
+        "request_id": "demo-history-0031",
+        "schema_version": 1
+      },
+      "id": "audit-0031"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1001",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-17T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "pr-1001",
+        "request_id": "demo-history-0032",
+        "schema_version": 1
+      },
+      "id": "audit-0032"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1002",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-18T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "tr-1002",
+        "request_id": "demo-history-0033",
+        "schema_version": 1
+      },
+      "id": "audit-0033"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1002",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-18T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "pr-1002",
+        "request_id": "demo-history-0034",
+        "schema_version": 1
+      },
+      "id": "audit-0034"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1003",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-19T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "tr-1003",
+        "request_id": "demo-history-0035",
+        "schema_version": 1
+      },
+      "id": "audit-0035"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1003",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-19T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "pr-1003",
+        "request_id": "demo-history-0036",
+        "schema_version": 1
+      },
+      "id": "audit-0036"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1004",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-20T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "tr-1004",
+        "request_id": "demo-history-0037",
+        "schema_version": 1
+      },
+      "id": "audit-0037"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1004",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-20T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "pr-1004",
+        "request_id": "demo-history-0038",
+        "schema_version": 1
+      },
+      "id": "audit-0038"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1005",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-21T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "tr-1005",
+        "request_id": "demo-history-0039",
+        "schema_version": 1
+      },
+      "id": "audit-0039"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1005",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-21T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "pr-1005",
+        "request_id": "demo-history-0040",
+        "schema_version": 1
+      },
+      "id": "audit-0040"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1006",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-22T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "tr-1006",
+        "request_id": "demo-history-0041",
+        "schema_version": 1
+      },
+      "id": "audit-0041"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1006",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-22T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "pr-1006",
+        "request_id": "demo-history-0042",
+        "schema_version": 1
+      },
+      "id": "audit-0042"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1007",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-23T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "tr-1007",
+        "request_id": "demo-history-0043",
+        "schema_version": 1
+      },
+      "id": "audit-0043"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1007",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-23T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "pr-1007",
+        "request_id": "demo-history-0044",
+        "schema_version": 1
+      },
+      "id": "audit-0044"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1008",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-24T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "tr-1008",
+        "request_id": "demo-history-0045",
+        "schema_version": 1
+      },
+      "id": "audit-0045"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1008",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-b-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-24T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-b",
+        "record_id": "pr-1008",
+        "request_id": "demo-history-0046",
+        "schema_version": 1
+      },
+      "id": "audit-0046"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1009",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-25T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "tr-1009",
+        "request_id": "demo-history-0047",
+        "schema_version": 1
+      },
+      "id": "audit-0047"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1009",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-c-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-25T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-c",
+        "record_id": "pr-1009",
+        "request_id": "demo-history-0048",
+        "schema_version": 1
+      },
+      "id": "audit-0048"
+    },
+    {
+      "data": {
+        "action_id": "action-tr-1010",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "stock_transfer",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-26T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "tr-1010",
+        "request_id": "demo-history-0049",
+        "schema_version": 1
+      },
+      "id": "audit-0049"
+    },
+    {
+      "data": {
+        "action_id": "action-pr-1010",
+        "actor_role": "supervisor",
+        "actor_uid": "demo-a-04",
+        "data_origin": "synthetic",
+        "details": {
+          "kind": "procurement",
+          "mode": "historical_fixture"
+        },
+        "event_type": "action_executed",
+        "occurred_at": "2026-10-26T10:15:00Z",
+        "outcome": "success",
+        "plant_id": "plant-a",
+        "record_id": "pr-1010",
+        "request_id": "demo-history-0050",
+        "schema_version": 1
+      },
+      "id": "audit-0050"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,1551 @@
+{
+  "collection": "pending_actions",
+  "documents": [
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-11-30T10:00:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-12-01T10:00:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "part_id": "sp-004",
+          "quantity": 1,
+          "reason": "Filter demand",
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "7083974d61c9f298b0439ae4968baf25849b09ae1c4f9df53fa020bbc8566f2b",
+        "plant_id": "plant-a",
+        "schema_version": 1,
+        "status": "awaiting_approval",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "action-demo-awaiting"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-17T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-17T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-18T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "part_id": "sp-011",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-001",
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "862a6c739dfe4bd0807149ee3a0acb42e29fe0c01cf45e47052599f46b75e98b",
+        "plant_id": "plant-a",
+        "record_id": "pr-1001",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-17T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-17T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1001"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-18T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-18T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-19T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "part_id": "sp-012",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-002",
+          "warehouse_id": "wh-b-01"
+        },
+        "payload_hash": "b0b0e61de1b35c44d4ca88210c6e31fbe83720c8abd8bed61a05de77f53bc58f",
+        "plant_id": "plant-b",
+        "record_id": "pr-1002",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-18T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-18T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1002"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-19T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-19T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-20T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "part_id": "sp-013",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-003",
+          "warehouse_id": "wh-c-01"
+        },
+        "payload_hash": "a26f58b5db9a851f164e25a5fa9e266e0d5d400ad8ee645c7c47c76d1b81ca77",
+        "plant_id": "plant-c",
+        "record_id": "pr-1003",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-19T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-19T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1003"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-20T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-20T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-21T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "part_id": "sp-014",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-004",
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "817e424c2352ea2360725dc2d60dee15dee35aebbf0b2280afb7431ac9af4272",
+        "plant_id": "plant-a",
+        "record_id": "pr-1004",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-20T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-20T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1004"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-21T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-21T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-22T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "part_id": "sp-015",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-005",
+          "warehouse_id": "wh-b-01"
+        },
+        "payload_hash": "29a933a9c927fe7e24c3b5b2f5d054392d897929194bfc057d5d57f31db7e038",
+        "plant_id": "plant-b",
+        "record_id": "pr-1005",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-21T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-21T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1005"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-22T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-22T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-23T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "part_id": "sp-016",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-006",
+          "warehouse_id": "wh-c-01"
+        },
+        "payload_hash": "c94289ed93bd9f03d609c5b1d0fde8621d5946b273587d8f0975312fc5fa8072",
+        "plant_id": "plant-c",
+        "record_id": "pr-1006",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-22T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-22T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1006"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-23T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-23T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-24T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "part_id": "sp-017",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-007",
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "f026a4c90f88bcd628039df1034ae75b9002a1d8afee79c9f0fbe5ab4d3801e4",
+        "plant_id": "plant-a",
+        "record_id": "pr-1007",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-23T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-23T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1007"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-24T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-24T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-25T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "part_id": "sp-018",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-008",
+          "warehouse_id": "wh-b-01"
+        },
+        "payload_hash": "d13ee4ca02dc8a1f5068a3d889511321aa49ae3393470819ab48666a114df5d6",
+        "plant_id": "plant-b",
+        "record_id": "pr-1008",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-24T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-24T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1008"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-25T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-25T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-26T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "part_id": "sp-019",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-009",
+          "warehouse_id": "wh-c-01"
+        },
+        "payload_hash": "c2ecf3ffd9c1fb87559b840f1a91783ab63166bd281a47404f45371497b2e3bb",
+        "plant_id": "plant-c",
+        "record_id": "pr-1009",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-25T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-25T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1009"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-26T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-26T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-27T10:06:00Z",
+        "kind": "procurement",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "part_id": "sp-020",
+          "quantity": 3,
+          "reason": "Historical replenishment review",
+          "supplier_id": "sup-010",
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "06011b57caf094379ac79649c985d88df4cf62c2938e0f76cd02a55423d7e610",
+        "plant_id": "plant-a",
+        "record_id": "pr-1010",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-26T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-26T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-pr-1010"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-27T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-27T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-27T10:10:00Z",
+        "kind": "stock_reservation",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "part_id": "sp-007",
+          "quantity": 3,
+          "warehouse_id": "wh-a-01"
+        },
+        "payload_hash": "f60f33008ae52073a8ab7cbb30094feefd351e2bc00aefe3b8409a7731cf8812",
+        "plant_id": "plant-a",
+        "record_id": "sr-1001",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-sr-1001"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-27T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-27T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-27T10:10:00Z",
+        "kind": "stock_reservation",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "part_id": "sp-013",
+          "quantity": 2,
+          "warehouse_id": "wh-b-01"
+        },
+        "payload_hash": "bd20d7990bbdf0bb641dee032a2ee847740dfc9a69c3452895ec1fcb740cb481",
+        "plant_id": "plant-b",
+        "record_id": "sr-1002",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-sr-1002"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-27T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-27T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-27T10:10:00Z",
+        "kind": "stock_reservation",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "part_id": "sp-016",
+          "quantity": 2,
+          "warehouse_id": "wh-a-02"
+        },
+        "payload_hash": "2470dec2504c0843d4300af4ac7caa1bb06d8624f768de535699fd7014bff6cd",
+        "plant_id": "plant-a",
+        "record_id": "sr-1003",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-sr-1003"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-27T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-27T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-27T10:10:00Z",
+        "kind": "stock_reservation",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "part_id": "sp-021",
+          "quantity": 1,
+          "warehouse_id": "wh-c-01"
+        },
+        "payload_hash": "aea8cd2875f2f0fcde1187f610ac1f1b1b00b9e5357380e886d254d3b18707bb",
+        "plant_id": "plant-c",
+        "record_id": "sr-1004",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-27T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-sr-1004"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-17T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-17T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-18T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "destination_warehouse_id": "wh-a-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-b-01"
+            }
+          ],
+          "part_id": "sp-011",
+          "quantity": 2
+        },
+        "payload_hash": "8803cdc1fcbba39ec93930ad7900959af81a21c5949d2e230f2f1a7929261ee3",
+        "plant_id": "plant-a",
+        "record_id": "tr-1001",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-17T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-17T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1001"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-18T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-18T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-19T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "destination_warehouse_id": "wh-b-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-c-01"
+            }
+          ],
+          "part_id": "sp-012",
+          "quantity": 2
+        },
+        "payload_hash": "452fa6182e8b1278e24e511b81463aacd39d9ec7a829e3c0fb95c858b2dc465a",
+        "plant_id": "plant-b",
+        "record_id": "tr-1002",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-18T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-18T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1002"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-19T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-19T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-20T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "destination_warehouse_id": "wh-c-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-a-01"
+            }
+          ],
+          "part_id": "sp-013",
+          "quantity": 2
+        },
+        "payload_hash": "ab6fb3f9026ba71c252622395705f8de34bb39cbb8a9468201a4536820ed177a",
+        "plant_id": "plant-c",
+        "record_id": "tr-1003",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-19T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-19T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1003"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-20T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-20T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-21T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "destination_warehouse_id": "wh-a-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-b-01"
+            }
+          ],
+          "part_id": "sp-014",
+          "quantity": 2
+        },
+        "payload_hash": "869ba943f4a6ed62d33faec8c6d4bbcae099bf03fbd62ede00151ca014f4a199",
+        "plant_id": "plant-a",
+        "record_id": "tr-1004",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-20T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-20T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1004"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-21T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-21T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-22T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "destination_warehouse_id": "wh-b-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-c-01"
+            }
+          ],
+          "part_id": "sp-015",
+          "quantity": 2
+        },
+        "payload_hash": "3ef46e461ee18f57dadec34c1a233ac024e2507bd706bad583e3ed1481c179be",
+        "plant_id": "plant-b",
+        "record_id": "tr-1005",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-21T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-21T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1005"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-22T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-22T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-23T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "destination_warehouse_id": "wh-c-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-a-01"
+            }
+          ],
+          "part_id": "sp-016",
+          "quantity": 2
+        },
+        "payload_hash": "5ed089963c9b88e9e6f26cd8655d6c0f33ceb03c1d878bbcbef0eb74d6c642bb",
+        "plant_id": "plant-c",
+        "record_id": "tr-1006",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-22T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-22T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1006"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-23T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-23T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-24T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "destination_warehouse_id": "wh-a-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-b-01"
+            }
+          ],
+          "part_id": "sp-017",
+          "quantity": 2
+        },
+        "payload_hash": "f2e3a8ce38a2f1ecad9926b4167ee9ca1c169577cd9e13d95429782aad5d81b5",
+        "plant_id": "plant-a",
+        "record_id": "tr-1007",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-23T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-23T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1007"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-24T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-24T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-25T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "destination_warehouse_id": "wh-b-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-c-01"
+            }
+          ],
+          "part_id": "sp-018",
+          "quantity": 2
+        },
+        "payload_hash": "23d88c04d8cb887b89902f7abbc805dbc5948d8eecdfcaf498cb5b014f63f1d5",
+        "plant_id": "plant-b",
+        "record_id": "tr-1008",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-24T10:15:00Z",
+        "reviewed_by": "demo-b-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-24T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1008"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-25T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-25T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-26T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "destination_warehouse_id": "wh-c-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-a-01"
+            }
+          ],
+          "part_id": "sp-019",
+          "quantity": 2
+        },
+        "payload_hash": "275e5db283e756fa2c5f73a1eed20d623e36170a19109c3043dd5e4ad2178d68",
+        "plant_id": "plant-c",
+        "record_id": "tr-1009",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-25T10:15:00Z",
+        "reviewed_by": "demo-c-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-25T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1009"
+    },
+    {
+      "data": {
+        "approval_required": true,
+        "confirmed_at": "2026-10-26T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-26T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-27T10:06:00Z",
+        "kind": "stock_transfer",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "destination_warehouse_id": "wh-a-01",
+          "lines": [
+            {
+              "quantity": 2,
+              "source_warehouse_id": "wh-b-01"
+            }
+          ],
+          "part_id": "sp-020",
+          "quantity": 2
+        },
+        "payload_hash": "c1a7599ebe126ff5a4d0497332bb348a19c9c6be2135b8b15ddf7208d0604b5c",
+        "plant_id": "plant-a",
+        "record_id": "tr-1010",
+        "review_reason": "Authorized synthetic historical request",
+        "reviewed_at": "2026-10-26T10:15:00Z",
+        "reviewed_by": "demo-a-04",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-26T10:15:00Z",
+        "version": 0
+      },
+      "id": "action-tr-1010"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-10-31T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-31T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-31T10:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-c-07",
+          "issue": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during start-up handover. An initial shift note attributed the alarm to actual thermal buildup near the conveyor drive.",
+          "priority": "routine",
+          "source_ticket_id": "t-1001"
+        },
+        "payload_hash": "f9c0a08e6623bdc63bdd9dd326debfcdf7ca68ecc31a077b533f6686693de15b",
+        "plant_id": "plant-a",
+        "record_id": "wo-1001",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-31T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1001"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-10-31T09:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-10-31T09:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-10-31T09:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-c-07",
+          "issue": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1004"
+        },
+        "payload_hash": "ca570abfb318e0312d4e1bc2204f7612f01c6b6aef7a46d6d12b03604f608d6f",
+        "plant_id": "plant-a",
+        "record_id": "wo-1002",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-10-31T09:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1002"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-01T08:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-01T08:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-01T08:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-ac-01",
+          "issue": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1007"
+        },
+        "payload_hash": "78e615b9ce790f7ed672329c9e3b80e34c590b0a7e8d06a9d73187eb454d098e",
+        "plant_id": "plant-a",
+        "record_id": "wo-1003",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-01T08:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1003"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-01T07:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-01T07:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-01T07:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-ac-01",
+          "issue": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1010"
+        },
+        "payload_hash": "36e53312c30604b15329b4d1e1213a1b34d6f3f3d764543395b323c246239c14",
+        "plant_id": "plant-a",
+        "record_id": "wo-1004",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-01T07:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1004"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-02T06:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-02T06:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-02T06:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-b-01",
+          "issue": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1013"
+        },
+        "payload_hash": "983fa886f3cadfd4ef4068e3ac231f09ef453a2ebf128aebe5a156d47a385110",
+        "plant_id": "plant-a",
+        "record_id": "wo-1005",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-02T06:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1005"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-02T05:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-02T05:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-02T05:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "equipment_id": "a-c-08",
+          "issue": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during start-up handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1016"
+        },
+        "payload_hash": "8be65abb1710785cae9f70fe8e0979fde532c0ffbf4d82c775f64efe5e56452a",
+        "plant_id": "plant-a",
+        "record_id": "wo-1006",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-02T05:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1006"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-03T04:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-03T04:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-03T04:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "equipment_id": "a-c-08",
+          "issue": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1019"
+        },
+        "payload_hash": "3d186c2a6aa5bcda2b553c881092dab2eb6b453a8aeed35baa6e20b0fa4de38b",
+        "plant_id": "plant-a",
+        "record_id": "wo-1007",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-03T04:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1007"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-03T03:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-03T03:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-03T03:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "equipment_id": "a-g-01",
+          "issue": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1022"
+        },
+        "payload_hash": "da90cb49b900f2f1629db5d508b06c4e5e00ca6f6ccd07587db647dd67b15445",
+        "plant_id": "plant-a",
+        "record_id": "wo-1008",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-03T03:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1008"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-04T02:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-04T02:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-04T02:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "equipment_id": "a-g-01",
+          "issue": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1025"
+        },
+        "payload_hash": "9af3bec6f7571eab917cb83e3af7b6f78e3ce9a454916e9fe065322bc86a19fa",
+        "plant_id": "plant-a",
+        "record_id": "wo-1009",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-04T02:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1009"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-04T01:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-04T01:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-04T01:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-01",
+        "payload": {
+          "equipment_id": "a-m-01",
+          "issue": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1028"
+        },
+        "payload_hash": "15d57016192d793c5a5f0aac04a216135bbdfeb16ffec953c9f09f629322b03f",
+        "plant_id": "plant-a",
+        "record_id": "wo-1010",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-04T01:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1010"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-05T00:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-05T00:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-05T00:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-p-02",
+          "issue": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during start-up handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1031"
+        },
+        "payload_hash": "585ecd6c09ab8e7d477ce6332157bb46405d6d0cb66cd229ed7a8542057fd41c",
+        "plant_id": "plant-a",
+        "record_id": "wo-1011",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-05T00:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1011"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-04T23:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-04T23:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-04T23:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-a-02",
+        "payload": {
+          "equipment_id": "a-p-02",
+          "issue": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1034"
+        },
+        "payload_hash": "2c28069ba81836879f4256544d7992c8ce1666316f8668cb277e2365e41a66c2",
+        "plant_id": "plant-a",
+        "record_id": "wo-1012",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-04T23:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1012"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-05T22:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-05T22:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-05T22:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-b-11",
+          "issue": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1037"
+        },
+        "payload_hash": "29944ae5585d6a4089f10f1a6c99e164b4cb0ba2c28a27962ed7be4124b84703",
+        "plant_id": "plant-b",
+        "record_id": "wo-1013",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-05T22:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1013"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-05T21:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-05T21:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-05T21:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-b-11",
+          "issue": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1040"
+        },
+        "payload_hash": "3b7a38a5c19667890f1ba1feb59f853ec3e215733c26e203866c44b55bb4ee23",
+        "plant_id": "plant-b",
+        "record_id": "wo-1014",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-05T21:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1014"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-06T20:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-06T20:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-06T20:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-c-11",
+          "issue": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1043"
+        },
+        "payload_hash": "be039e4fef60e5defcca9643295223ea997c79d6affbddb29940f301d4a9587e",
+        "plant_id": "plant-b",
+        "record_id": "wo-1015",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-06T20:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1015"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-06T19:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-06T19:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-06T19:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "equipment_id": "b-c-12",
+          "issue": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during start-up handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1046"
+        },
+        "payload_hash": "bd3d8de717812f4bd645670bd147ef6da8feb13136df84e29eacc11395a9336e",
+        "plant_id": "plant-b",
+        "record_id": "wo-1016",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-06T19:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1016"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-07T18:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-07T18:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-07T18:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "equipment_id": "b-c-12",
+          "issue": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1049"
+        },
+        "payload_hash": "f2ec8208c1aa0c61fdced9e56f7d99cc6d94c04a28d5bbb676cb71db0ed894f3",
+        "plant_id": "plant-b",
+        "record_id": "wo-1017",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-07T18:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1017"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-07T17:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-07T17:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-07T17:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "equipment_id": "b-cs-11",
+          "issue": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1052"
+        },
+        "payload_hash": "4140644a90f64a559766b1ecd0260989c78225c3e182353a4bed333644bcd4ec",
+        "plant_id": "plant-b",
+        "record_id": "wo-1018",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-07T17:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1018"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-08T16:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-08T16:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-08T16:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "equipment_id": "b-cs-11",
+          "issue": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1055"
+        },
+        "payload_hash": "0a81fe8604319a1989488ccd1a8e71eeb40f4177391793641d808ac7485e830a",
+        "plant_id": "plant-b",
+        "record_id": "wo-1019",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-08T16:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1019"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-08T15:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-08T15:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-08T15:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-02",
+        "payload": {
+          "equipment_id": "b-m-11",
+          "issue": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1058"
+        },
+        "payload_hash": "3ca03691d544d9c580a131270aa4f2e8e36b54580e7f05e28529214affa2cd78",
+        "plant_id": "plant-b",
+        "record_id": "wo-1020",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-08T15:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1020"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-09T14:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-09T14:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-09T14:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-p-11",
+          "issue": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during start-up handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1061"
+        },
+        "payload_hash": "4a9c324dfa8913395d07b97dd612caf6af146eee0d8181b013fdfc4201b4d0d1",
+        "plant_id": "plant-b",
+        "record_id": "wo-1021",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-09T14:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1021"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-09T13:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-09T13:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-09T13:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-p-11",
+          "issue": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1064"
+        },
+        "payload_hash": "2afdc5932f1f1d82ed78d896ef1375b44077eb89751e0466d23720ab0889a0fd",
+        "plant_id": "plant-b",
+        "record_id": "wo-1022",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-09T13:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1022"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-10T12:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-10T12:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-10T12:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-tm-11",
+          "issue": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1067"
+        },
+        "payload_hash": "1cfc07d32ff7245cebfd522d90bd4d09539e300d8fbffeaeaa27847b9b9f8b56",
+        "plant_id": "plant-b",
+        "record_id": "wo-1023",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-10T12:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1023"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-10T11:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-10T11:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-10T11:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-b-01",
+        "payload": {
+          "equipment_id": "b-tm-11",
+          "issue": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1070"
+        },
+        "payload_hash": "ca10c1b1408a15e5891de6c38aa444e0085b52b9f32f50b9aa6796b14fa3656c",
+        "plant_id": "plant-b",
+        "record_id": "wo-1024",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-10T11:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1024"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-11T10:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-11T10:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-11T10:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "equipment_id": "c-ac-21",
+          "issue": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1073"
+        },
+        "payload_hash": "1297371b4e3acda5e798a4c25a8c6973651d32543c55ff1d9a36cbf265b61e51",
+        "plant_id": "plant-c",
+        "record_id": "wo-1025",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-11T10:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1025"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-11T09:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-11T09:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-11T09:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "equipment_id": "c-c-21",
+          "issue": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1076"
+        },
+        "payload_hash": "fb58630b781d8534ada08f7cccd5d52c9fb73251af04e5d5d51379c0e34a39bc",
+        "plant_id": "plant-c",
+        "record_id": "wo-1026",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-11T09:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1026"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-12T08:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-12T08:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-12T08:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-02",
+        "payload": {
+          "equipment_id": "c-c-21",
+          "issue": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+          "priority": "routine",
+          "source_ticket_id": "t-1079"
+        },
+        "payload_hash": "13cfc7c6f32ad8d0d95a5b619d4b65a9855e7af5c02fdc39291ca50849613c40",
+        "plant_id": "plant-c",
+        "record_id": "wo-1027",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-12T08:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1027"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-12T07:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-12T07:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-12T07:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "equipment_id": "c-cs-21",
+          "issue": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+          "priority": "high",
+          "source_ticket_id": "t-1082"
+        },
+        "payload_hash": "d8f695bd502928866dd2fc5a5ca84c8ce6aad697cfb1bd7082295d86c5f2624b",
+        "plant_id": "plant-c",
+        "record_id": "wo-1028",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-12T07:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1028"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-13T06:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-13T06:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-13T06:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "equipment_id": "c-cs-21",
+          "issue": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+          "priority": "routine",
+          "source_ticket_id": "t-1085"
+        },
+        "payload_hash": "3bf74ff9f5da224d4e8a9619479cc49bacc840467276528ae8890e1e2183dcdf",
+        "plant_id": "plant-c",
+        "record_id": "wo-1029",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-13T06:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1029"
+    },
+    {
+      "data": {
+        "approval_required": false,
+        "confirmed_at": "2026-11-13T05:06:00Z",
+        "context_version": 0,
+        "created_at": "2026-11-13T05:00:00Z",
+        "data_origin": "synthetic",
+        "expires_at": "2026-11-13T05:10:00Z",
+        "kind": "work_order",
+        "owner_uid": "demo-c-01",
+        "payload": {
+          "equipment_id": "c-g-21",
+          "issue": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+          "priority": "routine",
+          "source_ticket_id": "t-1088"
+        },
+        "payload_hash": "671ee00005fb810091f1d8f5274dfe24cb0f07676d45cb2fcb834b33776a6d10",
+        "plant_id": "plant-c",
+        "record_id": "wo-1030",
+        "schema_version": 1,
+        "status": "succeeded",
+        "updated_at": "2026-11-13T05:06:00Z",
+        "version": 0
+      },
+      "id": "action-wo-1030"
+    }
+  ],
+  "schema_version": 1
+}

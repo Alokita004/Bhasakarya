@@ -1,0 +1,27 @@
+{
+  "mode": "automatic_vad",
+  "events_ms": [
+    [
+      "connected",
+      572.32
+    ],
+    [
+      "first_audio",
+      1048.04
+    ],
+    [
+      "overlap_started",
+      1048.2
+    ],
+    [
+      "interrupted",
+      1420.03
+    ],
+    [
+      "first_turn_complete",
+      1466.59
+    ]
+  ],
+  "tool_cancelled": false,
+  "continued_audio": false
+}

@@ -1,0 +1,19 @@
+{
+  "default_python": {"passed": 77, "skipped": 10, "failed": 0},
+  "frontend_unit": {"passed": 11, "failed": 0, "lint": "passed", "build": "passed"},
+  "standard_edge": {"passed": 7, "skipped": 4, "failed": 0},
+  "live_edge_after_fixture_fixes": {"passed": 4, "failed": 0},
+  "live_edge_exact_temperature_sensor": {"passed": 1, "failed": 0},
+  "first_all_flags_python": {"passed": 77, "skipped": 5, "failed": 5},
+  "serial_live_python_after_fixture_fixes": {
+    "passed": 4,
+    "failed": 1,
+    "failed_stage": "committed transfer voice acknowledgement transcript verification"
+  },
+  "post_fix_full_spoken_transfer_recheck": {"passed": 0, "failed": 1, "failed_stage": "provider draft timeout"},
+  "post_fix_isolated_transfer_ack": {"passed": 1, "failed": 0, "duration_seconds": 19.85, "date_ist": "2026-12-04"},
+  "transaction_race": [
+    {"store": "memory", "winning_operation": "confirmation", "final_context_version": 1, "committed_records": 1},
+    {"store": "firestore", "winning_operation": "confirmation", "final_context_version": 1, "committed_records": 1}
+  ]
+}

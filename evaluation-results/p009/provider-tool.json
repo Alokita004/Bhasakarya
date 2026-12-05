@@ -1,0 +1,35 @@
+{
+  "mode": "delayed_read_only",
+  "events_ms": [
+    [
+      "connected",
+      575.73
+    ],
+    [
+      "tool_call",
+      986.18
+    ],
+    [
+      "overlap_started",
+      986.36
+    ],
+    [
+      "tool_cancelled",
+      1491.28
+    ],
+    [
+      "interrupted",
+      1491.39
+    ],
+    [
+      "first_turn_complete",
+      1491.61
+    ],
+    [
+      "continued_audio",
+      4810.78
+    ]
+  ],
+  "tool_cancelled": true,
+  "continued_audio": true
+}

@@ -1,0 +1,1306 @@
+{
+  "collection": "supplier_parts",
+  "documents": [
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-001",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-008",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-011",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-011"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-018",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-018"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-021",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-021"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-028",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-028"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-031",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-031"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-038",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-038"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-041",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-041"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-048",
+        "schema_version": 1,
+        "supplier_id": "sup-001",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-001~sp-048"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-002",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-002"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-009",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-009"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-012",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-012"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-019",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-019"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-022",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-022"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-029",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-029"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-032",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-032"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-039",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-039"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-042",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-042"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-049",
+        "schema_version": 1,
+        "supplier_id": "sup-002",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-002~sp-049"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-003",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-003"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-010",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-010"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-013",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-013"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-020",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-020"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-023",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-023"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-030",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-030"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-033",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-033"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-040",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-040"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-043",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-043"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-050",
+        "schema_version": 1,
+        "supplier_id": "sup-003",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-003~sp-050"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-001",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-004",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-004"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-011",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-011"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-014",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-014"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-021",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-021"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-024",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-024"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-031",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-031"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-034",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-034"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-041",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-041"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-044",
+        "schema_version": 1,
+        "supplier_id": "sup-004",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-004~sp-044"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-002",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-002"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-005",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-005"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-012",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-012"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-015",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-015"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-022",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-022"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-025",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-025"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-032",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-032"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-035",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-035"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-042",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-042"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-045",
+        "schema_version": 1,
+        "supplier_id": "sup-005",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-005~sp-045"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-003",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-003"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-006",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-006"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-013",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-013"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-016",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-016"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-023",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-023"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-026",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-026"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-033",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-033"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-036",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-036"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-043",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-043"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-046",
+        "schema_version": 1,
+        "supplier_id": "sup-006",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-006~sp-046"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-004",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-004"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-007",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-007"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-014",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-014"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-017",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-017"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-024",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-024"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-027",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-027"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-034",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-034"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-037",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-037"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-044",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-044"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-047",
+        "schema_version": 1,
+        "supplier_id": "sup-007",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-007~sp-047"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-005",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-005"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-008",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-015",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-015"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-018",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-018"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-025",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-025"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-028",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-028"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-035",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-035"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-038",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-038"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-045",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-045"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-048",
+        "schema_version": 1,
+        "supplier_id": "sup-008",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-008~sp-048"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-006",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-006"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-009",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-009"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-016",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-016"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-019",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-019"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-026",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-026"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-029",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-029"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-036",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-036"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-039",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-039"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-046",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-046"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-049",
+        "schema_version": 1,
+        "supplier_id": "sup-009",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-009~sp-049"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-007",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-007"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-010",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-010"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-017",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-017"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-020",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-020"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-027",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-027"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-030",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-030"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-037",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-037"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-040",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-040"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-047",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-047"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "part_id": "sp-050",
+        "schema_version": 1,
+        "supplier_id": "sup-010",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "sup-010~sp-050"
+    }
+  ],
+  "schema_version": 1
+}

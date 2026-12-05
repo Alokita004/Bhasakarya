@@ -1,0 +1,846 @@
+{
+  "collection": "equipment_parts",
+  "documents": [
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "part_id": "sp-020",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-ac-01~sp-020"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "part_id": "sp-021",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-ac-01~sp-021"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "part_id": "sp-022",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-ac-01~sp-022"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-b-01",
+        "part_id": "sp-014",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-b-01~sp-014"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-b-01",
+        "part_id": "sp-015",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-b-01~sp-015"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-b-01",
+        "part_id": "sp-016",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-b-01~sp-016"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-07",
+        "part_id": "sp-001",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-07~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-07",
+        "part_id": "sp-002",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-07~sp-002"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-07",
+        "part_id": "sp-003",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-07~sp-003"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "part_id": "sp-005",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-08~sp-005"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "part_id": "sp-006",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-08~sp-006"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "part_id": "sp-007",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-08~sp-007"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "part_id": "sp-017",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-g-01~sp-017"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "part_id": "sp-018",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-g-01~sp-018"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "part_id": "sp-019",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-g-01~sp-019"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-m-01",
+        "part_id": "sp-008",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-m-01~sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-m-01",
+        "part_id": "sp-009",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-m-01~sp-009"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-m-01",
+        "part_id": "sp-010",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-m-01~sp-010"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-p-02",
+        "part_id": "sp-004",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-p-02~sp-004"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-p-02",
+        "part_id": "sp-012",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-p-02~sp-012"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-p-02",
+        "part_id": "sp-013",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-p-02~sp-013"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "part_id": "sp-014",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-b-11~sp-014"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "part_id": "sp-030",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-b-11~sp-030"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "part_id": "sp-031",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-b-11~sp-031"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-11",
+        "part_id": "sp-001",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-11~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-11",
+        "part_id": "sp-002",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-11~sp-002"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-11",
+        "part_id": "sp-023",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-11~sp-023"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "part_id": "sp-005",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-12~sp-005"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "part_id": "sp-006",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-12~sp-006"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "part_id": "sp-024",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-12~sp-024"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "part_id": "sp-032",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-cs-11~sp-032"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "part_id": "sp-033",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-cs-11~sp-033"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "part_id": "sp-034",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-cs-11~sp-034"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-m-11",
+        "part_id": "sp-008",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-m-11~sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-m-11",
+        "part_id": "sp-028",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-m-11~sp-028"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-m-11",
+        "part_id": "sp-029",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-m-11~sp-029"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "part_id": "sp-025",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-p-11~sp-025"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "part_id": "sp-026",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-p-11~sp-026"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "part_id": "sp-027",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-p-11~sp-027"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "part_id": "sp-001",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-tm-11~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "part_id": "sp-035",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-tm-11~sp-035"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "part_id": "sp-036",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-tm-11~sp-036"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-ac-21",
+        "part_id": "sp-020",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-ac-21~sp-020"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-ac-21",
+        "part_id": "sp-045",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-ac-21~sp-045"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-ac-21",
+        "part_id": "sp-046",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-ac-21~sp-046"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "part_id": "sp-001",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-c-21~sp-001"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "part_id": "sp-037",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-c-21~sp-037"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "part_id": "sp-038",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-c-21~sp-038"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-cs-21",
+        "part_id": "sp-032",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-cs-21~sp-032"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-cs-21",
+        "part_id": "sp-047",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-cs-21~sp-047"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-cs-21",
+        "part_id": "sp-048",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-cs-21~sp-048"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-g-21",
+        "part_id": "sp-017",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-g-21~sp-017"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-g-21",
+        "part_id": "sp-043",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-g-21~sp-043"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-g-21",
+        "part_id": "sp-044",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-g-21~sp-044"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-m-21",
+        "part_id": "sp-008",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-m-21~sp-008"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-m-21",
+        "part_id": "sp-041",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-m-21~sp-041"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-m-21",
+        "part_id": "sp-042",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-m-21~sp-042"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-p-21",
+        "part_id": "sp-025",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-p-21~sp-025"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-p-21",
+        "part_id": "sp-039",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-p-21~sp-039"
+    },
+    {
+      "data": {
+        "active": true,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-p-21",
+        "part_id": "sp-040",
+        "purpose": "catalogued maintenance spare",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-p-21~sp-040"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,6006 @@
+{
+  "collection": "inventory",
+  "documents": [
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-001",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-002",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-003",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-006",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-007",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 3,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-008",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-009",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-010",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-011",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-012",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-013",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-014",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-015",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-016",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-017",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-018",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-019",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-020",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-021",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-022",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-023",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-024",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-025",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-026",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-027",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 17,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 17,
+        "part_id": "sp-028",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-029",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-030",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-031",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-032",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-033",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-034",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-035",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-036",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 31,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 31,
+        "part_id": "sp-037",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 17,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 17,
+        "part_id": "sp-038",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-039",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-040",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-041",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-042",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-043",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-044",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-045",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-046",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-047",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-048",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-049",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-050",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-01"
+      },
+      "id": "wh-a-01~sp-050"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-001",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-002",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-003",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-006",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-007",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-008",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 21,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 21,
+        "part_id": "sp-009",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-010",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-011",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 27,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 27,
+        "part_id": "sp-012",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-013",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 30,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 30,
+        "part_id": "sp-014",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-015",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-016",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-017",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-018",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-019",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-020",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-021",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-022",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-023",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-024",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-025",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-026",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-027",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-028",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-029",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-030",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-031",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-032",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 27,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 27,
+        "part_id": "sp-033",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-034",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-035",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-036",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 30,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 30,
+        "part_id": "sp-037",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-038",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-039",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-040",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-041",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-042",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-043",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-044",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-045",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-046",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-047",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 13,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 13,
+        "part_id": "sp-048",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-049",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-050",
+        "plant_id": "plant-a",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-a-02"
+      },
+      "id": "wh-a-02~sp-050"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-001",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-002",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-003",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-006",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-007",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 27,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 27,
+        "part_id": "sp-008",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-009",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-010",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-011",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-012",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-013",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 2,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-014",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-015",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-016",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-017",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-018",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-019",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 21,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 21,
+        "part_id": "sp-020",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-021",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-022",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-023",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-024",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-025",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-026",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-027",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-028",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-029",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-030",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-031",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-032",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-033",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-034",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-035",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 13,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 13,
+        "part_id": "sp-036",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-037",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-038",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-039",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-040",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-041",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-042",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-043",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-044",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-045",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-046",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-047",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-048",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 14,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 14,
+        "part_id": "sp-049",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-050",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-01"
+      },
+      "id": "wh-b-01~sp-050"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-001",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-002",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-003",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-006",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-007",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-008",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-009",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-010",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-011",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-012",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-013",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-014",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-015",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-016",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-017",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 27,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 27,
+        "part_id": "sp-018",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-019",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 31,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 31,
+        "part_id": "sp-020",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 14,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 14,
+        "part_id": "sp-021",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-022",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-023",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-024",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 13,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 13,
+        "part_id": "sp-025",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-026",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-027",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-028",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-029",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-030",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-031",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-032",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 29,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 29,
+        "part_id": "sp-033",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-034",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-035",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-036",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-037",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-038",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-039",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-040",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-041",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-042",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-043",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-044",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-045",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-046",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-047",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 5,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 5,
+        "part_id": "sp-048",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-049",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-050",
+        "plant_id": "plant-b",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-b-02"
+      },
+      "id": "wh-b-02~sp-050"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-001",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-002",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-003",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-006",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-007",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-008",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 15,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 15,
+        "part_id": "sp-009",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-010",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-011",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-012",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 14,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 14,
+        "part_id": "sp-013",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-014",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-015",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-016",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-017",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-018",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-019",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-020",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 14,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 14,
+        "part_id": "sp-021",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 17,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 17,
+        "part_id": "sp-022",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-023",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-024",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-025",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-026",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-027",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 32,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 32,
+        "part_id": "sp-028",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-029",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-030",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 28,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 28,
+        "part_id": "sp-031",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-032",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-033",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-034",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 17,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 17,
+        "part_id": "sp-035",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-036",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-037",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-038",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-039",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-040",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-041",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 21,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 21,
+        "part_id": "sp-042",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 31,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 31,
+        "part_id": "sp-043",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 22,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 22,
+        "part_id": "sp-044",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 24,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 24,
+        "part_id": "sp-045",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 10,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 10,
+        "part_id": "sp-046",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 8,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 8,
+        "part_id": "sp-047",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-048",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-049",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 9,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 9,
+        "part_id": "sp-050",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-01"
+      },
+      "id": "wh-c-01~sp-050"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-001",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-001"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-002",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-002"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-003",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-003"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-004",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-004"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-005",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-005"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-006",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-006"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-007",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-007"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-008",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-008"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-009",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-009"
+    },
+    {
+      "data": {
+        "available_quantity": 27,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 27,
+        "part_id": "sp-010",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-010"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-011",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-011"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-012",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-012"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-013",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-013"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-014",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-014"
+    },
+    {
+      "data": {
+        "available_quantity": 26,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 26,
+        "part_id": "sp-015",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-015"
+    },
+    {
+      "data": {
+        "available_quantity": 33,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 33,
+        "part_id": "sp-016",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-016"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-017",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-017"
+    },
+    {
+      "data": {
+        "available_quantity": 25,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 25,
+        "part_id": "sp-018",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-018"
+    },
+    {
+      "data": {
+        "available_quantity": 30,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 30,
+        "part_id": "sp-019",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-019"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-020",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-020"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-021",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-021"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-022",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-022"
+    },
+    {
+      "data": {
+        "available_quantity": 16,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 16,
+        "part_id": "sp-023",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-023"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-024",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-024"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-025",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-025"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-026",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-026"
+    },
+    {
+      "data": {
+        "available_quantity": 23,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 23,
+        "part_id": "sp-027",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-027"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-028",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-028"
+    },
+    {
+      "data": {
+        "available_quantity": 4,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 4,
+        "part_id": "sp-029",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-029"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-030",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-030"
+    },
+    {
+      "data": {
+        "available_quantity": 35,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 35,
+        "part_id": "sp-031",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-031"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-032",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-032"
+    },
+    {
+      "data": {
+        "available_quantity": 30,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 30,
+        "part_id": "sp-033",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-033"
+    },
+    {
+      "data": {
+        "available_quantity": 18,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 18,
+        "part_id": "sp-034",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-034"
+    },
+    {
+      "data": {
+        "available_quantity": 2,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 2,
+        "part_id": "sp-035",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-035"
+    },
+    {
+      "data": {
+        "available_quantity": 12,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 12,
+        "part_id": "sp-036",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-036"
+    },
+    {
+      "data": {
+        "available_quantity": 19,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 19,
+        "part_id": "sp-037",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-037"
+    },
+    {
+      "data": {
+        "available_quantity": 31,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 31,
+        "part_id": "sp-038",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-038"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-039",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-039"
+    },
+    {
+      "data": {
+        "available_quantity": 34,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 34,
+        "part_id": "sp-040",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-040"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-041",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-041"
+    },
+    {
+      "data": {
+        "available_quantity": 11,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 11,
+        "part_id": "sp-042",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-042"
+    },
+    {
+      "data": {
+        "available_quantity": 20,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 20,
+        "part_id": "sp-043",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-043"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-044",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-044"
+    },
+    {
+      "data": {
+        "available_quantity": 3,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 3,
+        "part_id": "sp-045",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-045"
+    },
+    {
+      "data": {
+        "available_quantity": 6,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 6,
+        "part_id": "sp-046",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-046"
+    },
+    {
+      "data": {
+        "available_quantity": 7,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 7,
+        "part_id": "sp-047",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-047"
+    },
+    {
+      "data": {
+        "available_quantity": 13,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 13,
+        "part_id": "sp-048",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-048"
+    },
+    {
+      "data": {
+        "available_quantity": 0,
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-11-30T10:00:00Z",
+        "on_hand": 0,
+        "part_id": "sp-049",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-049"
+    },
+    {
+      "data": {
+        "available_quantity": 1,
+        "created_at": "2026-10-16T10:00:00Z",
+        "data_origin": "synthetic",
+        "minimum_stock": 2,
+        "observed_at": "2026-10-16T10:00:00Z",
+        "on_hand": 1,
+        "part_id": "sp-050",
+        "plant_id": "plant-c",
+        "reorder_quantity": 8,
+        "reserved": 0,
+        "schema_version": 1,
+        "source": "synthetic_fixture",
+        "updated_at": "2026-10-16T10:00:00Z",
+        "version": 0,
+        "warehouse_id": "wh-c-02"
+      },
+      "id": "wh-c-02~sp-050"
+    }
+  ],
+  "schema_version": 1
+}

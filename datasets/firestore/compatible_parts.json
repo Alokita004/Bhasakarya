@@ -1,0 +1,261 @@
+{
+  "collection": "compatible_parts",
+  "documents": [
+    {
+      "data": {
+        "alternative_part_id": "sp-021",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-a-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "primary_part_id": "sp-020",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-ac-01~sp-020~sp-021"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-015",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-a-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-b-01",
+        "primary_part_id": "sp-014",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-b-01~sp-014~sp-015"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-006",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-a-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "primary_part_id": "sp-005",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-c-08~sp-005~sp-006"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-018",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-a-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "primary_part_id": "sp-017",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-g-01~sp-017~sp-018"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-009",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-a-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-m-01",
+        "primary_part_id": "sp-008",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "a-m-01~sp-008~sp-009"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-030",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "primary_part_id": "sp-014",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-b-11~sp-014~sp-030"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-002",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-11",
+        "primary_part_id": "sp-001",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-11~sp-001~sp-002"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-006",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "primary_part_id": "sp-005",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-c-12~sp-005~sp-006"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-033",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "primary_part_id": "sp-032",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-cs-11~sp-032~sp-033"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-028",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-m-11",
+        "primary_part_id": "sp-008",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-m-11~sp-008~sp-028"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-026",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "primary_part_id": "sp-025",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-p-11~sp-025~sp-026"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-035",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-b-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "primary_part_id": "sp-001",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "b-tm-11~sp-001~sp-035"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-037",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-c-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "primary_part_id": "sp-001",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-c-21~sp-001~sp-037"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-041",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-c-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-m-21",
+        "primary_part_id": "sp-008",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-m-21~sp-008~sp-041"
+    },
+    {
+      "data": {
+        "alternative_part_id": "sp-039",
+        "approved_at": "2026-11-30T10:00:00Z",
+        "approved_by": "demo-c-04",
+        "constraints": "Synthetic fit approval for this asset only. Supervisor review required.",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-p-21",
+        "primary_part_id": "sp-025",
+        "schema_version": 1,
+        "status": "approved",
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "c-p-21~sp-025~sp-039"
+    }
+  ],
+  "schema_version": 1
+}

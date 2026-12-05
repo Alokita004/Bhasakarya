@@ -1,0 +1,16 @@
+attrs==25.4.0
+charset-normalizer==3.4.4
+colorama==0.4.6
+iniconfig==2.3.0
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+packaging==25.0
+pillow==12.0.0
+pluggy==1.6.0
+Pygments==2.19.2
+pypdf==6.4.1
+pytest==8.4.2
+referencing==0.37.0
+reportlab==4.4.4
+rpds-py==0.30.0
+typing-extensions==4.16.0

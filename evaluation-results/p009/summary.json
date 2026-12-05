@@ -1,0 +1,458 @@
+{
+  "quiet": {
+    "en-IN": {
+      "equipment_recognized": {
+        "success": 4,
+        "eligible": 7,
+        "attempted": 10
+      },
+      "part_recognized": {
+        "success": 1,
+        "eligible": 5,
+        "attempted": 10
+      },
+      "quantity_recognized": {
+        "success": 2,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "tool_correct": {
+        "success": 3,
+        "eligible": 8,
+        "attempted": 10
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "context_correct": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 10
+      },
+      "previous_invalidated": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 10
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 10
+      },
+      "citation_present": {
+        "success": 1,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "task_success": {
+        "success": 2,
+        "eligible": 10,
+        "attempted": 10
+      }
+    },
+    "hi-IN": {
+      "equipment_recognized": {
+        "success": 1,
+        "eligible": 8,
+        "attempted": 10
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 5,
+        "attempted": 10
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "tool_correct": {
+        "success": 4,
+        "eligible": 8,
+        "attempted": 10
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "context_correct": {
+        "success": 0,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "previous_invalidated": {
+        "success": 0,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "proposal_correct": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 10
+      },
+      "citation_present": {
+        "success": 1,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "task_success": {
+        "success": 3,
+        "eligible": 10,
+        "attempted": 10
+      }
+    },
+    "hinglish": {
+      "equipment_recognized": {
+        "success": 1,
+        "eligible": 7,
+        "attempted": 10
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 5,
+        "attempted": 10
+      },
+      "quantity_recognized": {
+        "success": 1,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "tool_correct": {
+        "success": 4,
+        "eligible": 7,
+        "attempted": 10
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 4,
+        "attempted": 10
+      },
+      "context_correct": {
+        "success": 1,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "previous_invalidated": {
+        "success": 1,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 2,
+        "attempted": 10
+      },
+      "citation_present": {
+        "success": 1,
+        "eligible": 1,
+        "attempted": 10
+      },
+      "task_success": {
+        "success": 3,
+        "eligible": 10,
+        "attempted": 10
+      }
+    }
+  },
+  "corrections_by_snr": {
+    "quiet": {
+      "equipment_recognized": {
+        "success": 2,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "tool_correct": {
+        "success": 2,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "context_correct": {
+        "success": 1,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "previous_invalidated": {
+        "success": 1,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 2,
+        "attempted": 3
+      },
+      "citation_present": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 3
+      },
+      "task_success": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      }
+    },
+    "20": {
+      "equipment_recognized": {
+        "success": 3,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "tool_correct": {
+        "success": 3,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "context_correct": {
+        "success": 3,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "previous_invalidated": {
+        "success": 3,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "citation_present": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 3
+      },
+      "task_success": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      }
+    },
+    "10": {
+      "equipment_recognized": {
+        "success": 2,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "tool_correct": {
+        "success": 2,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "context_correct": {
+        "success": 2,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "previous_invalidated": {
+        "success": 2,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "citation_present": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 3
+      },
+      "task_success": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      }
+    },
+    "5": {
+      "equipment_recognized": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "tool_correct": {
+        "success": 2,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "context_correct": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "previous_invalidated": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "citation_present": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 3
+      },
+      "task_success": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      }
+    },
+    "0": {
+      "equipment_recognized": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "part_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "quantity_recognized": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "tool_correct": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "recommendation_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "context_correct": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "previous_invalidated": {
+        "success": 1,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "proposal_correct": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      },
+      "citation_present": {
+        "success": 0,
+        "eligible": 0,
+        "attempted": 3
+      },
+      "task_success": {
+        "success": 0,
+        "eligible": 3,
+        "attempted": 3
+      }
+    }
+  },
+  "detector": {
+    "quiet": {
+      "windows": 3,
+      "windows_with_false_episode": 0,
+      "false_episodes": 0,
+      "missed": 0
+    },
+    "20": {
+      "windows": 3,
+      "windows_with_false_episode": 0,
+      "false_episodes": 0,
+      "missed": 0
+    },
+    "10": {
+      "windows": 3,
+      "windows_with_false_episode": 0,
+      "false_episodes": 0,
+      "missed": 3
+    },
+    "5": {
+      "windows": 3,
+      "windows_with_false_episode": 0,
+      "false_episodes": 0,
+      "missed": 3
+    },
+    "0": {
+      "windows": 3,
+      "windows_with_false_episode": 0,
+      "false_episodes": 0,
+      "missed": 3
+    }
+  },
+  "totals": {
+    "quiet": 30,
+    "additional_noise": 12
+  }
+}

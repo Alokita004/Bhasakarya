@@ -1,0 +1,576 @@
+{
+  "collection": "work_orders",
+  "documents": [
+    {
+      "data": {
+        "action_id": "action-wo-1001",
+        "code": "WO-1001",
+        "created_at": "2026-10-31T10:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-07",
+        "issue": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during start-up handover. An initial shift note attributed the alarm to actual thermal buildup near the conveyor drive.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1001",
+        "status": "open",
+        "updated_at": "2026-10-31T10:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1001"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1002",
+        "code": "WO-1002",
+        "created_at": "2026-10-31T09:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-07",
+        "issue": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1004",
+        "status": "in_progress",
+        "updated_at": "2026-10-31T09:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1002"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1003",
+        "code": "WO-1003",
+        "created_at": "2026-11-01T08:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "issue": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during mid-shift observation.",
+        "plant_id": "plant-a",
+        "priority": "high",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1007",
+        "status": "completed",
+        "updated_at": "2026-11-01T08:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1003"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1004",
+        "code": "WO-1004",
+        "created_at": "2026-11-01T07:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-ac-01",
+        "issue": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during end-of-shift handover.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1010",
+        "status": "cancelled",
+        "updated_at": "2026-11-01T07:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1004"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1005",
+        "code": "WO-1005",
+        "created_at": "2026-11-02T06:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-b-01",
+        "issue": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1013",
+        "status": "open",
+        "updated_at": "2026-11-02T06:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1005"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1006",
+        "code": "WO-1006",
+        "created_at": "2026-11-02T05:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "issue": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1016",
+        "status": "in_progress",
+        "updated_at": "2026-11-02T05:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1006"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1007",
+        "code": "WO-1007",
+        "created_at": "2026-11-03T04:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-c-08",
+        "issue": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1019",
+        "status": "completed",
+        "updated_at": "2026-11-03T04:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1007"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1008",
+        "code": "WO-1008",
+        "created_at": "2026-11-03T03:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "issue": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+        "plant_id": "plant-a",
+        "priority": "high",
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1022",
+        "status": "cancelled",
+        "updated_at": "2026-11-03T03:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1008"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1009",
+        "code": "WO-1009",
+        "created_at": "2026-11-04T02:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-g-01",
+        "issue": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1025",
+        "status": "open",
+        "updated_at": "2026-11-04T02:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1009"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1010",
+        "code": "WO-1010",
+        "created_at": "2026-11-04T01:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-m-01",
+        "issue": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1028",
+        "status": "in_progress",
+        "updated_at": "2026-11-04T01:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1010"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1011",
+        "code": "WO-1011",
+        "created_at": "2026-11-05T00:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-p-02",
+        "issue": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during start-up handover.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1031",
+        "status": "completed",
+        "updated_at": "2026-11-05T00:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1011"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1012",
+        "code": "WO-1012",
+        "created_at": "2026-11-04T23:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "a-p-02",
+        "issue": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during routine walk-through.",
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "requested_by": "demo-a-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1034",
+        "status": "cancelled",
+        "updated_at": "2026-11-04T23:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1012"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1013",
+        "code": "WO-1013",
+        "created_at": "2026-11-05T22:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "issue": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+        "plant_id": "plant-b",
+        "priority": "high",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1037",
+        "status": "open",
+        "updated_at": "2026-11-05T22:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1013"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1014",
+        "code": "WO-1014",
+        "created_at": "2026-11-05T21:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-b-11",
+        "issue": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1040",
+        "status": "in_progress",
+        "updated_at": "2026-11-05T21:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1014"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1015",
+        "code": "WO-1015",
+        "created_at": "2026-11-06T20:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-11",
+        "issue": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1043",
+        "status": "completed",
+        "updated_at": "2026-11-06T20:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1015"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1016",
+        "code": "WO-1016",
+        "created_at": "2026-11-06T19:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "issue": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1046",
+        "status": "cancelled",
+        "updated_at": "2026-11-06T19:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1016"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1017",
+        "code": "WO-1017",
+        "created_at": "2026-11-07T18:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-c-12",
+        "issue": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1049",
+        "status": "open",
+        "updated_at": "2026-11-07T18:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1017"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1018",
+        "code": "WO-1018",
+        "created_at": "2026-11-07T17:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "issue": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "plant_id": "plant-b",
+        "priority": "high",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1052",
+        "status": "in_progress",
+        "updated_at": "2026-11-07T17:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1018"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1019",
+        "code": "WO-1019",
+        "created_at": "2026-11-08T16:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-cs-11",
+        "issue": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1055",
+        "status": "completed",
+        "updated_at": "2026-11-08T16:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1019"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1020",
+        "code": "WO-1020",
+        "created_at": "2026-11-08T15:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-m-11",
+        "issue": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1058",
+        "status": "cancelled",
+        "updated_at": "2026-11-08T15:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1020"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1021",
+        "code": "WO-1021",
+        "created_at": "2026-11-09T14:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "issue": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during start-up handover.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1061",
+        "status": "open",
+        "updated_at": "2026-11-09T14:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1021"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1022",
+        "code": "WO-1022",
+        "created_at": "2026-11-09T13:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-p-11",
+        "issue": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during routine walk-through.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1064",
+        "status": "in_progress",
+        "updated_at": "2026-11-09T13:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1022"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1023",
+        "code": "WO-1023",
+        "created_at": "2026-11-10T12:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "issue": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during mid-shift observation.",
+        "plant_id": "plant-b",
+        "priority": "high",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1067",
+        "status": "completed",
+        "updated_at": "2026-11-10T12:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1023"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1024",
+        "code": "WO-1024",
+        "created_at": "2026-11-10T11:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "b-tm-11",
+        "issue": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during end-of-shift handover.",
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "requested_by": "demo-b-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1070",
+        "status": "cancelled",
+        "updated_at": "2026-11-10T11:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1024"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1025",
+        "code": "WO-1025",
+        "created_at": "2026-11-11T10:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-ac-21",
+        "issue": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during post-changeover review.",
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1073",
+        "status": "open",
+        "updated_at": "2026-11-11T10:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1025"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1026",
+        "code": "WO-1026",
+        "created_at": "2026-11-11T09:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "issue": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1076",
+        "status": "in_progress",
+        "updated_at": "2026-11-11T09:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1026"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1027",
+        "code": "WO-1027",
+        "created_at": "2026-11-12T08:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-c-21",
+        "issue": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "requested_by": "demo-c-02",
+        "schema_version": 1,
+        "source_ticket_id": "t-1079",
+        "status": "completed",
+        "updated_at": "2026-11-12T08:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1027"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1028",
+        "code": "WO-1028",
+        "created_at": "2026-11-12T07:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-cs-21",
+        "issue": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "plant_id": "plant-c",
+        "priority": "high",
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1082",
+        "status": "cancelled",
+        "updated_at": "2026-11-12T07:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1028"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1029",
+        "code": "WO-1029",
+        "created_at": "2026-11-13T06:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-cs-21",
+        "issue": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1085",
+        "status": "open",
+        "updated_at": "2026-11-13T06:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1029"
+    },
+    {
+      "data": {
+        "action_id": "action-wo-1030",
+        "code": "WO-1030",
+        "created_at": "2026-11-13T05:06:00Z",
+        "data_origin": "synthetic",
+        "equipment_id": "c-g-21",
+        "issue": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "requested_by": "demo-c-01",
+        "schema_version": 1,
+        "source_ticket_id": "t-1088",
+        "status": "in_progress",
+        "updated_at": "2026-11-13T05:06:00Z",
+        "version": 0
+      },
+      "id": "wo-1030"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,306 @@
+{
+  "collection": "employees",
+  "documents": [
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-a-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician A1",
+        "email": "emp-001@bhashakarya.example",
+        "employee_code": "EMP-001",
+        "plant_ids": [
+          "plant-a"
+        ],
+        "preferred_language": "hinglish",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-a-01"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-a-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician A2",
+        "email": "emp-002@bhashakarya.example",
+        "employee_code": "EMP-002",
+        "plant_ids": [
+          "plant-a"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-a-02"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-a-03",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician A3",
+        "email": "emp-003@bhashakarya.example",
+        "employee_code": "EMP-003",
+        "plant_ids": [
+          "plant-a"
+        ],
+        "preferred_language": "en-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-a-03"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-a-04",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Supervisor A4",
+        "email": "emp-004@bhashakarya.example",
+        "employee_code": "EMP-004",
+        "plant_ids": [
+          "plant-a"
+        ],
+        "preferred_language": "hinglish",
+        "role": "supervisor",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-a-04"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-a-05",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Administrator A5",
+        "email": "emp-005@bhashakarya.example",
+        "employee_code": "EMP-005",
+        "plant_ids": [
+          "plant-a"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "administrator",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-a-05"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-b-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician B1",
+        "email": "emp-006@bhashakarya.example",
+        "employee_code": "EMP-006",
+        "plant_ids": [
+          "plant-b"
+        ],
+        "preferred_language": "hinglish",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-b-01"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-b-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician B2",
+        "email": "emp-007@bhashakarya.example",
+        "employee_code": "EMP-007",
+        "plant_ids": [
+          "plant-b"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-b-02"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-b-03",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician B3",
+        "email": "emp-008@bhashakarya.example",
+        "employee_code": "EMP-008",
+        "plant_ids": [
+          "plant-b"
+        ],
+        "preferred_language": "en-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-b-03"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-b-04",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Supervisor B4",
+        "email": "emp-009@bhashakarya.example",
+        "employee_code": "EMP-009",
+        "plant_ids": [
+          "plant-b"
+        ],
+        "preferred_language": "hinglish",
+        "role": "supervisor",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-b-04"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-b-05",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Administrator B5",
+        "email": "emp-010@bhashakarya.example",
+        "employee_code": "EMP-010",
+        "plant_ids": [
+          "plant-b"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "administrator",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-b-05"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-c-01",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician C1",
+        "email": "emp-011@bhashakarya.example",
+        "employee_code": "EMP-011",
+        "plant_ids": [
+          "plant-c"
+        ],
+        "preferred_language": "hinglish",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-c-01"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-c-02",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician C2",
+        "email": "emp-012@bhashakarya.example",
+        "employee_code": "EMP-012",
+        "plant_ids": [
+          "plant-c"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-c-02"
+    },
+    {
+      "data": {
+        "active": false,
+        "auth_uid": "demo-c-03",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Technician C3",
+        "email": "emp-013@bhashakarya.example",
+        "employee_code": "EMP-013",
+        "plant_ids": [
+          "plant-c"
+        ],
+        "preferred_language": "en-IN",
+        "role": "technician",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-c-03"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-c-04",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Supervisor C4",
+        "email": "emp-014@bhashakarya.example",
+        "employee_code": "EMP-014",
+        "plant_ids": [
+          "plant-c"
+        ],
+        "preferred_language": "hinglish",
+        "role": "supervisor",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-c-04"
+    },
+    {
+      "data": {
+        "active": true,
+        "auth_uid": "demo-c-05",
+        "created_at": "2026-11-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "display_name": "Demo Administrator C5",
+        "email": "emp-015@bhashakarya.example",
+        "employee_code": "EMP-015",
+        "plant_ids": [
+          "plant-c"
+        ],
+        "preferred_language": "hi-IN",
+        "role": "administrator",
+        "schema_version": 1,
+        "updated_at": "2026-11-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "demo-c-05"
+    }
+  ],
+  "schema_version": 1
+}

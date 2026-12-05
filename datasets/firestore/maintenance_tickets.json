@@ -1,0 +1,3501 @@
+{
+  "collection": "maintenance_tickets",
+  "documents": [
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-04-29T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during start-up handover. An initial shift note attributed the alarm to actual thermal buildup near the conveyor drive.",
+        "document_id": "doc-1001~r1",
+        "equipment_id": "a-c-07",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-04-29T10:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-04-30T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during start-up handover. An initial shift note attributed the alarm to actual thermal buildup near the conveyor drive.",
+        "ticket_code": "T-1001",
+        "updated_at": "2026-04-30T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1001"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-05-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during mid-shift observation. A later note attributed the earlier alarm to a sensor reporting fault. Cause remained unconfirmed.",
+        "document_id": "doc-1002~r1",
+        "equipment_id": "a-c-07",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-05-30T10:00:00Z",
+        "part_ids": [
+          "sp-002"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-05-31T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during mid-shift observation. A later note attributed the earlier alarm to a sensor reporting fault. Cause remained unconfirmed.",
+        "ticket_code": "T-1002",
+        "updated_at": "2026-05-31T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1002"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-06-30T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "document_id": "doc-1003~r1",
+        "equipment_id": "a-c-07",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-06-30T10:00:00Z",
+        "part_ids": [
+          "sp-003"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-07-01T12:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "ticket_code": "T-1003",
+        "updated_at": "2026-07-01T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1003"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-07-31T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "document_id": "doc-1004~r1",
+        "equipment_id": "a-c-07",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-07-31T10:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-08-01T13:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "ticket_code": "T-1004",
+        "updated_at": "2026-08-01T13:00:00Z",
+        "version": 0
+      },
+      "id": "t-1004"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-08-31T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "document_id": "doc-1005~r1",
+        "equipment_id": "a-c-07",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-08-31T10:00:00Z",
+        "part_ids": [
+          "sp-002"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "C-07 at Bay 01. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "ticket_code": "T-1005",
+        "updated_at": "2026-08-31T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1005"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-04-30T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during start-up handover.",
+        "document_id": "doc-1006~r1",
+        "equipment_id": "a-ac-01",
+        "fault_category": "air_supply",
+        "opened_at": "2026-04-30T09:00:00Z",
+        "part_ids": [
+          "sp-020"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-05-02T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during start-up handover.",
+        "ticket_code": "T-1006",
+        "updated_at": "2026-05-02T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1006"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-05-31T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during mid-shift observation.",
+        "document_id": "doc-1007~r1",
+        "equipment_id": "a-ac-01",
+        "fault_category": "air_supply",
+        "opened_at": "2026-05-31T09:00:00Z",
+        "part_ids": [
+          "sp-021"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-06-02T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during mid-shift observation.",
+        "ticket_code": "T-1007",
+        "updated_at": "2026-06-02T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1007"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-07-01T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during post-changeover review.",
+        "document_id": "doc-1008~r1",
+        "equipment_id": "a-ac-01",
+        "fault_category": "air_supply",
+        "opened_at": "2026-07-01T09:00:00Z",
+        "part_ids": [
+          "sp-022"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-07-03T11:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during post-changeover review.",
+        "ticket_code": "T-1008",
+        "updated_at": "2026-07-03T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1008"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-08-01T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during routine walk-through.",
+        "document_id": "doc-1009~r1",
+        "equipment_id": "a-ac-01",
+        "fault_category": "air_supply",
+        "opened_at": "2026-08-01T09:00:00Z",
+        "part_ids": [
+          "sp-020"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-08-03T12:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during routine walk-through.",
+        "ticket_code": "T-1009",
+        "updated_at": "2026-08-03T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1009"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-09-01T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during end-of-shift handover.",
+        "document_id": "doc-1010~r1",
+        "equipment_id": "a-ac-01",
+        "fault_category": "air_supply",
+        "opened_at": "2026-09-01T09:00:00Z",
+        "part_ids": [
+          "sp-021"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "AC-01 at Bay 07. Intermittent compressor service indication. Reported during end-of-shift handover.",
+        "ticket_code": "T-1010",
+        "updated_at": "2026-09-01T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1010"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-05-01T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during start-up handover.",
+        "document_id": "doc-1011~r1",
+        "equipment_id": "a-b-01",
+        "fault_category": "vibration",
+        "opened_at": "2026-05-01T08:00:00Z",
+        "part_ids": [
+          "sp-014"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-05-04T08:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during start-up handover.",
+        "ticket_code": "T-1011",
+        "updated_at": "2026-05-04T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1011"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-06-01T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+        "document_id": "doc-1012~r1",
+        "equipment_id": "a-b-01",
+        "fault_category": "vibration",
+        "opened_at": "2026-06-01T08:00:00Z",
+        "part_ids": [
+          "sp-015"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-06-04T09:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+        "ticket_code": "T-1012",
+        "updated_at": "2026-06-04T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1012"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-07-02T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+        "document_id": "doc-1013~r1",
+        "equipment_id": "a-b-01",
+        "fault_category": "vibration",
+        "opened_at": "2026-07-02T08:00:00Z",
+        "part_ids": [
+          "sp-016"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-07-05T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+        "ticket_code": "T-1013",
+        "updated_at": "2026-07-05T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1013"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-08-02T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during routine walk-through.",
+        "document_id": "doc-1014~r1",
+        "equipment_id": "a-b-01",
+        "fault_category": "vibration",
+        "opened_at": "2026-08-02T08:00:00Z",
+        "part_ids": [
+          "sp-014"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-08-05T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during routine walk-through.",
+        "ticket_code": "T-1014",
+        "updated_at": "2026-08-05T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1014"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-09-02T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+        "document_id": "doc-1015~r1",
+        "equipment_id": "a-b-01",
+        "fault_category": "vibration",
+        "opened_at": "2026-09-02T08:00:00Z",
+        "part_ids": [
+          "sp-015"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "B-01 at Bay 05. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+        "ticket_code": "T-1015",
+        "updated_at": "2026-09-02T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1015"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-05-02T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "document_id": "doc-1016~r1",
+        "equipment_id": "a-c-08",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-05-02T07:00:00Z",
+        "part_ids": [
+          "sp-005"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-05-03T07:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "ticket_code": "T-1016",
+        "updated_at": "2026-05-03T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1016"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-06-02T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during mid-shift observation.",
+        "document_id": "doc-1017~r1",
+        "equipment_id": "a-c-08",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-06-02T07:00:00Z",
+        "part_ids": [
+          "sp-006"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-06-03T08:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during mid-shift observation.",
+        "ticket_code": "T-1017",
+        "updated_at": "2026-06-03T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1017"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-07-03T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during post-changeover review.",
+        "document_id": "doc-1018~r1",
+        "equipment_id": "a-c-08",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-07-03T07:00:00Z",
+        "part_ids": [
+          "sp-007"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-07-04T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during post-changeover review.",
+        "ticket_code": "T-1018",
+        "updated_at": "2026-07-04T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1018"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-08-03T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "document_id": "doc-1019~r1",
+        "equipment_id": "a-c-08",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-08-03T07:00:00Z",
+        "part_ids": [
+          "sp-005"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-08-04T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "ticket_code": "T-1019",
+        "updated_at": "2026-08-04T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1019"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-09-03T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during end-of-shift handover.",
+        "document_id": "doc-1020~r1",
+        "equipment_id": "a-c-08",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-09-03T07:00:00Z",
+        "part_ids": [
+          "sp-006"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "C-08 at Bay 02. Intermittent clatter near the roller guide. Reported during end-of-shift handover.",
+        "ticket_code": "T-1020",
+        "updated_at": "2026-09-03T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1020"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-05-03T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during start-up handover.",
+        "document_id": "doc-1021~r1",
+        "equipment_id": "a-g-01",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-05-03T06:00:00Z",
+        "part_ids": [
+          "sp-017"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-05-05T06:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during start-up handover.",
+        "ticket_code": "T-1021",
+        "updated_at": "2026-05-05T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1021"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-06-03T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+        "document_id": "doc-1022~r1",
+        "equipment_id": "a-g-01",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-06-03T06:00:00Z",
+        "part_ids": [
+          "sp-018"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-06-05T07:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+        "ticket_code": "T-1022",
+        "updated_at": "2026-06-05T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1022"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-07-04T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+        "document_id": "doc-1023~r1",
+        "equipment_id": "a-g-01",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-07-04T06:00:00Z",
+        "part_ids": [
+          "sp-019"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-07-06T08:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+        "ticket_code": "T-1023",
+        "updated_at": "2026-07-06T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1023"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-08-04T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during routine walk-through.",
+        "document_id": "doc-1024~r1",
+        "equipment_id": "a-g-01",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-08-04T06:00:00Z",
+        "part_ids": [
+          "sp-017"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-08-06T09:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during routine walk-through.",
+        "ticket_code": "T-1024",
+        "updated_at": "2026-08-06T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1024"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-09-04T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+        "document_id": "doc-1025~r1",
+        "equipment_id": "a-g-01",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-09-04T06:00:00Z",
+        "part_ids": [
+          "sp-018"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "G-01 at Bay 06. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+        "ticket_code": "T-1025",
+        "updated_at": "2026-09-04T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1025"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-05-04T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "document_id": "doc-1026~r1",
+        "equipment_id": "a-m-01",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-05-04T05:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-05-07T05:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "ticket_code": "T-1026",
+        "updated_at": "2026-05-07T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1026"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-06-04T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "document_id": "doc-1027~r1",
+        "equipment_id": "a-m-01",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-06-04T05:00:00Z",
+        "part_ids": [
+          "sp-009"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-06-07T06:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "ticket_code": "T-1027",
+        "updated_at": "2026-06-07T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1027"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-07-05T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "document_id": "doc-1028~r1",
+        "equipment_id": "a-m-01",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-07-05T05:00:00Z",
+        "part_ids": [
+          "sp-010"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-07-08T07:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "ticket_code": "T-1028",
+        "updated_at": "2026-07-08T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1028"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-08-05T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "document_id": "doc-1029~r1",
+        "equipment_id": "a-m-01",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-08-05T05:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-08-08T08:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "ticket_code": "T-1029",
+        "updated_at": "2026-08-08T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1029"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-01",
+        "created_at": "2026-09-05T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "document_id": "doc-1030~r1",
+        "equipment_id": "a-m-01",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-09-05T05:00:00Z",
+        "part_ids": [
+          "sp-009"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "M-01 at Bay 04. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "ticket_code": "T-1030",
+        "updated_at": "2026-09-05T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1030"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-05-05T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during start-up handover.",
+        "document_id": "doc-1031~r1",
+        "equipment_id": "a-p-02",
+        "fault_category": "filter_alert",
+        "opened_at": "2026-05-05T04:00:00Z",
+        "part_ids": [
+          "sp-004"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Filter service indicator persisted after the next shift began",
+        "resolution": "The technician documented the alert and submitted a filter request.",
+        "resolved_at": "2026-05-06T04:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during start-up handover.",
+        "ticket_code": "T-1031",
+        "updated_at": "2026-05-06T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1031"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-06-05T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during mid-shift observation.",
+        "document_id": "doc-1032~r1",
+        "equipment_id": "a-p-02",
+        "fault_category": "filter_alert",
+        "opened_at": "2026-06-05T04:00:00Z",
+        "part_ids": [
+          "sp-012"
+        ],
+        "plant_id": "plant-a",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Filter service indicator persisted after the next shift began",
+        "resolution": "The technician documented the alert and submitted a filter request.",
+        "resolved_at": "2026-06-06T05:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during mid-shift observation.",
+        "ticket_code": "T-1032",
+        "updated_at": "2026-06-06T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1032"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-07-06T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during post-changeover review.",
+        "document_id": "doc-1033~r1",
+        "equipment_id": "a-p-02",
+        "fault_category": "filter_alert",
+        "opened_at": "2026-07-06T04:00:00Z",
+        "part_ids": [
+          "sp-013"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Filter service indicator persisted after the next shift began",
+        "resolution": "The technician documented the alert and submitted a filter request.",
+        "resolved_at": "2026-07-07T06:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during post-changeover review.",
+        "ticket_code": "T-1033",
+        "updated_at": "2026-07-07T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1033"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-08-06T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during routine walk-through.",
+        "document_id": "doc-1034~r1",
+        "equipment_id": "a-p-02",
+        "fault_category": "filter_alert",
+        "opened_at": "2026-08-06T04:00:00Z",
+        "part_ids": [
+          "sp-004"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Filter service indicator persisted after the next shift began",
+        "resolution": "The technician documented the alert and submitted a filter request.",
+        "resolved_at": "2026-08-07T07:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during routine walk-through.",
+        "ticket_code": "T-1034",
+        "updated_at": "2026-08-07T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1034"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-a-02",
+        "created_at": "2026-09-06T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during end-of-shift handover.",
+        "document_id": "doc-1035~r1",
+        "equipment_id": "a-p-02",
+        "fault_category": "filter_alert",
+        "opened_at": "2026-09-06T04:00:00Z",
+        "part_ids": [
+          "sp-012"
+        ],
+        "plant_id": "plant-a",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-004~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-018~r1"
+        ],
+        "reported_by": "demo-a-01",
+        "reported_symptoms": "Filter service indicator persisted after the next shift began",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "P-02 at Bay 03. Filter service indicator persisted after the next shift began. Reported during end-of-shift handover.",
+        "ticket_code": "T-1035",
+        "updated_at": "2026-09-06T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1035"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-05-06T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during start-up handover.",
+        "document_id": "doc-1036~r1",
+        "equipment_id": "b-b-11",
+        "fault_category": "vibration",
+        "opened_at": "2026-05-06T03:00:00Z",
+        "part_ids": [
+          "sp-014"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-05-08T03:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during start-up handover.",
+        "ticket_code": "T-1036",
+        "updated_at": "2026-05-08T03:00:00Z",
+        "version": 0
+      },
+      "id": "t-1036"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-06-06T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+        "document_id": "doc-1037~r1",
+        "equipment_id": "b-b-11",
+        "fault_category": "vibration",
+        "opened_at": "2026-06-06T03:00:00Z",
+        "part_ids": [
+          "sp-030"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-06-08T04:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during mid-shift observation.",
+        "ticket_code": "T-1037",
+        "updated_at": "2026-06-08T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1037"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-07-07T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+        "document_id": "doc-1038~r1",
+        "equipment_id": "b-b-11",
+        "fault_category": "vibration",
+        "opened_at": "2026-07-07T03:00:00Z",
+        "part_ids": [
+          "sp-031"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-07-09T05:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during post-changeover review.",
+        "ticket_code": "T-1038",
+        "updated_at": "2026-07-09T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1038"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-08-07T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during routine walk-through.",
+        "document_id": "doc-1039~r1",
+        "equipment_id": "b-b-11",
+        "fault_category": "vibration",
+        "opened_at": "2026-08-07T03:00:00Z",
+        "part_ids": [
+          "sp-014"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "resolution": "The technician attached the prior vibration report for follow-up.",
+        "resolved_at": "2026-08-09T06:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during routine walk-through.",
+        "ticket_code": "T-1039",
+        "updated_at": "2026-08-09T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1039"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-09-07T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+        "document_id": "doc-1040~r1",
+        "equipment_id": "b-b-11",
+        "fault_category": "vibration",
+        "opened_at": "2026-09-07T03:00:00Z",
+        "part_ids": [
+          "sp-030"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-005~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-019~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Unusual bearing vibration reported at a handover",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "B-11 at Bay 12. Unusual bearing vibration reported at a handover. Reported during end-of-shift handover.",
+        "ticket_code": "T-1040",
+        "updated_at": "2026-09-07T03:00:00Z",
+        "version": 0
+      },
+      "id": "t-1040"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-05-07T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+        "document_id": "doc-1041~r1",
+        "equipment_id": "b-c-11",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-05-07T10:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-05-10T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+        "ticket_code": "T-1041",
+        "updated_at": "2026-05-10T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1041"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-06-07T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during mid-shift observation.",
+        "document_id": "doc-1042~r1",
+        "equipment_id": "b-c-11",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-06-07T10:00:00Z",
+        "part_ids": [
+          "sp-002"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-06-10T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during mid-shift observation.",
+        "ticket_code": "T-1042",
+        "updated_at": "2026-06-10T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1042"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-07-08T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "document_id": "doc-1043~r1",
+        "equipment_id": "b-c-11",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-07-08T10:00:00Z",
+        "part_ids": [
+          "sp-023"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-07-11T12:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "ticket_code": "T-1043",
+        "updated_at": "2026-07-11T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1043"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-08-08T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "document_id": "doc-1044~r1",
+        "equipment_id": "b-c-11",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-08-08T10:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-08-11T13:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "ticket_code": "T-1044",
+        "updated_at": "2026-08-11T13:00:00Z",
+        "version": 0
+      },
+      "id": "t-1044"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-09-08T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "document_id": "doc-1045~r1",
+        "equipment_id": "b-c-11",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-09-08T10:00:00Z",
+        "part_ids": [
+          "sp-002"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "C-11 at Bay 08. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "ticket_code": "T-1045",
+        "updated_at": "2026-09-08T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1045"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-05-08T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "document_id": "doc-1046~r1",
+        "equipment_id": "b-c-12",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-05-08T09:00:00Z",
+        "part_ids": [
+          "sp-005"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-05-09T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during start-up handover.",
+        "ticket_code": "T-1046",
+        "updated_at": "2026-05-09T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1046"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-06-08T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during mid-shift observation.",
+        "document_id": "doc-1047~r1",
+        "equipment_id": "b-c-12",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-06-08T09:00:00Z",
+        "part_ids": [
+          "sp-006"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-06-09T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during mid-shift observation.",
+        "ticket_code": "T-1047",
+        "updated_at": "2026-06-09T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1047"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-07-09T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during post-changeover review.",
+        "document_id": "doc-1048~r1",
+        "equipment_id": "b-c-12",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-07-09T09:00:00Z",
+        "part_ids": [
+          "sp-024"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-07-10T11:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during post-changeover review.",
+        "ticket_code": "T-1048",
+        "updated_at": "2026-07-10T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1048"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-08-09T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "document_id": "doc-1049~r1",
+        "equipment_id": "b-c-12",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-08-09T09:00:00Z",
+        "part_ids": [
+          "sp-005"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "resolution": "The shift lead flagged the guide for a scoped inspection.",
+        "resolved_at": "2026-08-10T12:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during routine walk-through.",
+        "ticket_code": "T-1049",
+        "updated_at": "2026-08-10T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1049"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-09-09T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during end-of-shift handover.",
+        "document_id": "doc-1050~r1",
+        "equipment_id": "b-c-12",
+        "fault_category": "tracking_noise",
+        "opened_at": "2026-09-09T09:00:00Z",
+        "part_ids": [
+          "sp-006"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Intermittent clatter near the roller guide",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "C-12 at Bay 09. Intermittent clatter near the roller guide. Reported during end-of-shift handover.",
+        "ticket_code": "T-1050",
+        "updated_at": "2026-09-09T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1050"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-05-09T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during start-up handover.",
+        "document_id": "doc-1051~r1",
+        "equipment_id": "b-cs-11",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-05-09T08:00:00Z",
+        "part_ids": [
+          "sp-032"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-05-11T08:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during start-up handover.",
+        "ticket_code": "T-1051",
+        "updated_at": "2026-05-11T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1051"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-06-09T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "document_id": "doc-1052~r1",
+        "equipment_id": "b-cs-11",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-06-09T08:00:00Z",
+        "part_ids": [
+          "sp-033"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-06-11T09:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "ticket_code": "T-1052",
+        "updated_at": "2026-06-11T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1052"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-07-10T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during post-changeover review.",
+        "document_id": "doc-1053~r1",
+        "equipment_id": "b-cs-11",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-07-10T08:00:00Z",
+        "part_ids": [
+          "sp-034"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-07-12T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during post-changeover review.",
+        "ticket_code": "T-1053",
+        "updated_at": "2026-07-12T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1053"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-08-10T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during routine walk-through.",
+        "document_id": "doc-1054~r1",
+        "equipment_id": "b-cs-11",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-08-10T08:00:00Z",
+        "part_ids": [
+          "sp-032"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-08-12T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during routine walk-through.",
+        "ticket_code": "T-1054",
+        "updated_at": "2026-08-12T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1054"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-09-10T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "document_id": "doc-1055~r1",
+        "equipment_id": "b-cs-11",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-09-10T08:00:00Z",
+        "part_ids": [
+          "sp-033"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "CS-11 at Bay 13. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "ticket_code": "T-1055",
+        "updated_at": "2026-09-10T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1055"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-05-10T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "document_id": "doc-1056~r1",
+        "equipment_id": "b-m-11",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-05-10T07:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-05-13T07:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "ticket_code": "T-1056",
+        "updated_at": "2026-05-13T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1056"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-06-10T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "document_id": "doc-1057~r1",
+        "equipment_id": "b-m-11",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-06-10T07:00:00Z",
+        "part_ids": [
+          "sp-028"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-06-13T08:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "ticket_code": "T-1057",
+        "updated_at": "2026-06-13T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1057"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-07-11T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "document_id": "doc-1058~r1",
+        "equipment_id": "b-m-11",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-07-11T07:00:00Z",
+        "part_ids": [
+          "sp-029"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-07-14T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "ticket_code": "T-1058",
+        "updated_at": "2026-07-14T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1058"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-08-11T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "document_id": "doc-1059~r1",
+        "equipment_id": "b-m-11",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-08-11T07:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-08-14T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "ticket_code": "T-1059",
+        "updated_at": "2026-08-14T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1059"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-02",
+        "created_at": "2026-09-11T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "document_id": "doc-1060~r1",
+        "equipment_id": "b-m-11",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-09-11T07:00:00Z",
+        "part_ids": [
+          "sp-028"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "M-11 at Bay 11. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "ticket_code": "T-1060",
+        "updated_at": "2026-09-11T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1060"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-05-11T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during start-up handover.",
+        "document_id": "doc-1061~r1",
+        "equipment_id": "b-p-11",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-05-11T06:00:00Z",
+        "part_ids": [
+          "sp-025"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-05-12T06:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during start-up handover.",
+        "ticket_code": "T-1061",
+        "updated_at": "2026-05-12T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1061"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-06-11T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during mid-shift observation.",
+        "document_id": "doc-1062~r1",
+        "equipment_id": "b-p-11",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-06-11T06:00:00Z",
+        "part_ids": [
+          "sp-026"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-06-12T07:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during mid-shift observation.",
+        "ticket_code": "T-1062",
+        "updated_at": "2026-06-12T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1062"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-07-12T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during post-changeover review.",
+        "document_id": "doc-1063~r1",
+        "equipment_id": "b-p-11",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-07-12T06:00:00Z",
+        "part_ids": [
+          "sp-027"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-07-13T08:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during post-changeover review.",
+        "ticket_code": "T-1063",
+        "updated_at": "2026-07-13T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1063"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-08-12T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during routine walk-through.",
+        "document_id": "doc-1064~r1",
+        "equipment_id": "b-p-11",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-08-12T06:00:00Z",
+        "part_ids": [
+          "sp-025"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-08-13T09:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during routine walk-through.",
+        "ticket_code": "T-1064",
+        "updated_at": "2026-08-13T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1064"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-09-12T06:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during end-of-shift handover.",
+        "document_id": "doc-1065~r1",
+        "equipment_id": "b-p-11",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-09-12T06:00:00Z",
+        "part_ids": [
+          "sp-026"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "P-11 at Bay 10. Flow variation reported by the line operator. Reported during end-of-shift handover.",
+        "ticket_code": "T-1065",
+        "updated_at": "2026-09-12T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1065"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-05-12T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during start-up handover.",
+        "document_id": "doc-1066~r1",
+        "equipment_id": "b-tm-11",
+        "fault_category": "reading_gap",
+        "opened_at": "2026-05-12T05:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Brief gaps in the temperature monitor trend",
+        "resolution": "The assignee noted the missing windows for authorized review.",
+        "resolved_at": "2026-05-14T05:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during start-up handover.",
+        "ticket_code": "T-1066",
+        "updated_at": "2026-05-14T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1066"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-06-12T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during mid-shift observation.",
+        "document_id": "doc-1067~r1",
+        "equipment_id": "b-tm-11",
+        "fault_category": "reading_gap",
+        "opened_at": "2026-06-12T05:00:00Z",
+        "part_ids": [
+          "sp-035"
+        ],
+        "plant_id": "plant-b",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Brief gaps in the temperature monitor trend",
+        "resolution": "The assignee noted the missing windows for authorized review.",
+        "resolved_at": "2026-06-14T06:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during mid-shift observation.",
+        "ticket_code": "T-1067",
+        "updated_at": "2026-06-14T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1067"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-07-13T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during post-changeover review.",
+        "document_id": "doc-1068~r1",
+        "equipment_id": "b-tm-11",
+        "fault_category": "reading_gap",
+        "opened_at": "2026-07-13T05:00:00Z",
+        "part_ids": [
+          "sp-036"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Brief gaps in the temperature monitor trend",
+        "resolution": "The assignee noted the missing windows for authorized review.",
+        "resolved_at": "2026-07-15T07:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during post-changeover review.",
+        "ticket_code": "T-1068",
+        "updated_at": "2026-07-15T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1068"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-08-13T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during routine walk-through.",
+        "document_id": "doc-1069~r1",
+        "equipment_id": "b-tm-11",
+        "fault_category": "reading_gap",
+        "opened_at": "2026-08-13T05:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Brief gaps in the temperature monitor trend",
+        "resolution": "The assignee noted the missing windows for authorized review.",
+        "resolved_at": "2026-08-15T08:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during routine walk-through.",
+        "ticket_code": "T-1069",
+        "updated_at": "2026-08-15T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1069"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-b-01",
+        "created_at": "2026-09-13T05:00:00Z",
+        "data_origin": "synthetic",
+        "description": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during end-of-shift handover.",
+        "document_id": "doc-1070~r1",
+        "equipment_id": "b-tm-11",
+        "fault_category": "reading_gap",
+        "opened_at": "2026-09-13T05:00:00Z",
+        "part_ids": [
+          "sp-035"
+        ],
+        "plant_id": "plant-b",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-b-01",
+        "reported_symptoms": "Brief gaps in the temperature monitor trend",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "TM-11 at Bay 14. Brief gaps in the temperature monitor trend. Reported during end-of-shift handover.",
+        "ticket_code": "T-1070",
+        "updated_at": "2026-09-13T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1070"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-05-13T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during start-up handover.",
+        "document_id": "doc-1071~r1",
+        "equipment_id": "c-ac-21",
+        "fault_category": "air_supply",
+        "opened_at": "2026-05-13T04:00:00Z",
+        "part_ids": [
+          "sp-020"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-05-16T04:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during start-up handover.",
+        "ticket_code": "T-1071",
+        "updated_at": "2026-05-16T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1071"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-06-13T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during mid-shift observation.",
+        "document_id": "doc-1072~r1",
+        "equipment_id": "c-ac-21",
+        "fault_category": "air_supply",
+        "opened_at": "2026-06-13T04:00:00Z",
+        "part_ids": [
+          "sp-045"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-06-16T05:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during mid-shift observation.",
+        "ticket_code": "T-1072",
+        "updated_at": "2026-06-16T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1072"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-07-14T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during post-changeover review.",
+        "document_id": "doc-1073~r1",
+        "equipment_id": "c-ac-21",
+        "fault_category": "air_supply",
+        "opened_at": "2026-07-14T04:00:00Z",
+        "part_ids": [
+          "sp-046"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-07-17T06:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during post-changeover review.",
+        "ticket_code": "T-1073",
+        "updated_at": "2026-07-17T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1073"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-08-14T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during routine walk-through.",
+        "document_id": "doc-1074~r1",
+        "equipment_id": "c-ac-21",
+        "fault_category": "air_supply",
+        "opened_at": "2026-08-14T04:00:00Z",
+        "part_ids": [
+          "sp-020"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "resolution": "The lead captured service history for the next planned inspection.",
+        "resolved_at": "2026-08-17T07:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during routine walk-through.",
+        "ticket_code": "T-1074",
+        "updated_at": "2026-08-17T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1074"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-09-14T04:00:00Z",
+        "data_origin": "synthetic",
+        "description": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during end-of-shift handover.",
+        "document_id": "doc-1075~r1",
+        "equipment_id": "c-ac-21",
+        "fault_category": "air_supply",
+        "opened_at": "2026-09-14T04:00:00Z",
+        "part_ids": [
+          "sp-045"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Intermittent compressor service indication",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "AC-21 at Bay 19. Intermittent compressor service indication. Reported during end-of-shift handover.",
+        "ticket_code": "T-1075",
+        "updated_at": "2026-09-14T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1075"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-05-14T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+        "document_id": "doc-1076~r1",
+        "equipment_id": "c-c-21",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-05-14T03:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-05-15T03:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during start-up handover.",
+        "ticket_code": "T-1076",
+        "updated_at": "2026-05-15T03:00:00Z",
+        "version": 0
+      },
+      "id": "t-1076"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-06-14T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during mid-shift observation.",
+        "document_id": "doc-1077~r1",
+        "equipment_id": "c-c-21",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-06-14T03:00:00Z",
+        "part_ids": [
+          "sp-037"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-06-15T04:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during mid-shift observation.",
+        "ticket_code": "T-1077",
+        "updated_at": "2026-06-15T04:00:00Z",
+        "version": 0
+      },
+      "id": "t-1077"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-07-15T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "document_id": "doc-1078~r1",
+        "equipment_id": "c-c-21",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-07-15T03:00:00Z",
+        "part_ids": [
+          "sp-038"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-07-16T05:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during post-changeover review.",
+        "ticket_code": "T-1078",
+        "updated_at": "2026-07-16T05:00:00Z",
+        "version": 0
+      },
+      "id": "t-1078"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-08-15T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "document_id": "doc-1079~r1",
+        "equipment_id": "c-c-21",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-08-15T03:00:00Z",
+        "part_ids": [
+          "sp-001"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "resolution": "Operator held the job and forwarded the alarm history.",
+        "resolved_at": "2026-08-16T06:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during routine walk-through.",
+        "ticket_code": "T-1079",
+        "updated_at": "2026-08-16T06:00:00Z",
+        "version": 0
+      },
+      "id": "t-1079"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-09-15T03:00:00Z",
+        "data_origin": "synthetic",
+        "description": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "document_id": "doc-1080~r1",
+        "equipment_id": "c-c-21",
+        "fault_category": "over_temperature",
+        "opened_at": "2026-09-15T03:00:00Z",
+        "part_ids": [
+          "sp-037"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-001~r1",
+          "doc-002~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-016~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Over-temperature alarm after sustained conveying",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "C-21 at Bay 15. Over-temperature alarm after sustained conveying. Reported during end-of-shift handover.",
+        "ticket_code": "T-1080",
+        "updated_at": "2026-09-15T03:00:00Z",
+        "version": 0
+      },
+      "id": "t-1080"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-05-15T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during start-up handover.",
+        "document_id": "doc-1081~r1",
+        "equipment_id": "c-cs-21",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-05-15T10:00:00Z",
+        "part_ids": [
+          "sp-032"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-05-17T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during start-up handover.",
+        "ticket_code": "T-1081",
+        "updated_at": "2026-05-17T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1081"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-06-15T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "document_id": "doc-1082~r1",
+        "equipment_id": "c-cs-21",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-06-15T10:00:00Z",
+        "part_ids": [
+          "sp-047"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-06-17T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during mid-shift observation.",
+        "ticket_code": "T-1082",
+        "updated_at": "2026-06-17T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1082"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-07-16T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during post-changeover review.",
+        "document_id": "doc-1083~r1",
+        "equipment_id": "c-cs-21",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-07-16T10:00:00Z",
+        "part_ids": [
+          "sp-048"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-07-18T12:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during post-changeover review.",
+        "ticket_code": "T-1083",
+        "updated_at": "2026-07-18T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1083"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-08-16T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during routine walk-through.",
+        "document_id": "doc-1084~r1",
+        "equipment_id": "c-cs-21",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-08-16T10:00:00Z",
+        "part_ids": [
+          "sp-032"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "resolution": "The assignee reviewed the alert time and recorded a follow-up.",
+        "resolved_at": "2026-08-18T13:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during routine walk-through.",
+        "ticket_code": "T-1084",
+        "updated_at": "2026-08-18T13:00:00Z",
+        "version": 0
+      },
+      "id": "t-1084"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-09-16T10:00:00Z",
+        "data_origin": "synthetic",
+        "description": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "document_id": "doc-1085~r1",
+        "equipment_id": "c-cs-21",
+        "fault_category": "cooling_alarm",
+        "opened_at": "2026-09-16T10:00:00Z",
+        "part_ids": [
+          "sp-047"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-020~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Cooling status indication repeated on the operator display",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "CS-21 at Bay 20. Cooling status indication repeated on the operator display. Reported during end-of-shift handover.",
+        "ticket_code": "T-1085",
+        "updated_at": "2026-09-16T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1085"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-05-16T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during start-up handover.",
+        "document_id": "doc-1086~r1",
+        "equipment_id": "c-g-21",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-05-16T09:00:00Z",
+        "part_ids": [
+          "sp-017"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-05-19T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during start-up handover.",
+        "ticket_code": "T-1086",
+        "updated_at": "2026-05-19T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1086"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-06-16T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+        "document_id": "doc-1087~r1",
+        "equipment_id": "c-g-21",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-06-16T09:00:00Z",
+        "part_ids": [
+          "sp-043"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-06-19T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during mid-shift observation.",
+        "ticket_code": "T-1087",
+        "updated_at": "2026-06-19T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1087"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-07-17T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+        "document_id": "doc-1088~r1",
+        "equipment_id": "c-g-21",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-07-17T09:00:00Z",
+        "part_ids": [
+          "sp-044"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-07-20T11:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during post-changeover review.",
+        "ticket_code": "T-1088",
+        "updated_at": "2026-07-20T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1088"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-08-17T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during routine walk-through.",
+        "document_id": "doc-1089~r1",
+        "equipment_id": "c-g-21",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-08-17T09:00:00Z",
+        "part_ids": [
+          "sp-017"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "resolution": "The technician added the noise observation to the repair history.",
+        "resolved_at": "2026-08-20T12:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during routine walk-through.",
+        "ticket_code": "T-1089",
+        "updated_at": "2026-08-20T12:00:00Z",
+        "version": 0
+      },
+      "id": "t-1089"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-09-17T09:00:00Z",
+        "data_origin": "synthetic",
+        "description": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+        "document_id": "doc-1090~r1",
+        "equipment_id": "c-g-21",
+        "fault_category": "gearbox_noise",
+        "opened_at": "2026-09-17T09:00:00Z",
+        "part_ids": [
+          "sp-043"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-006~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Gearbox noise changed during routine operation",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "G-21 at Bay 18. Gearbox noise changed during routine operation. Reported during end-of-shift handover.",
+        "ticket_code": "T-1090",
+        "updated_at": "2026-09-17T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1090"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-05-17T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "document_id": "doc-1091~r1",
+        "equipment_id": "c-m-21",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-05-17T08:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-05-18T08:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during start-up handover.",
+        "ticket_code": "T-1091",
+        "updated_at": "2026-05-18T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1091"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-06-17T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "document_id": "doc-1092~r1",
+        "equipment_id": "c-m-21",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-06-17T08:00:00Z",
+        "part_ids": [
+          "sp-041"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-06-18T09:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during mid-shift observation.",
+        "ticket_code": "T-1092",
+        "updated_at": "2026-06-18T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1092"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-07-18T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "document_id": "doc-1093~r1",
+        "equipment_id": "c-m-21",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-07-18T08:00:00Z",
+        "part_ids": [
+          "sp-042"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-07-19T10:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during post-changeover review.",
+        "ticket_code": "T-1093",
+        "updated_at": "2026-07-19T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1093"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-08-18T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "document_id": "doc-1094~r1",
+        "equipment_id": "c-m-21",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-08-18T08:00:00Z",
+        "part_ids": [
+          "sp-008"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "resolution": "Maintenance logged the duty cycle and scheduled a review.",
+        "resolved_at": "2026-08-19T11:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during routine walk-through.",
+        "ticket_code": "T-1094",
+        "updated_at": "2026-08-19T11:00:00Z",
+        "version": 0
+      },
+      "id": "t-1094"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-02",
+        "created_at": "2026-09-18T08:00:00Z",
+        "data_origin": "synthetic",
+        "description": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "document_id": "doc-1095~r1",
+        "equipment_id": "c-m-21",
+        "fault_category": "motor_noise",
+        "opened_at": "2026-09-18T08:00:00Z",
+        "part_ids": [
+          "sp-041"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-003~r1",
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1",
+          "doc-017~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "New motor housing hum reported during normal production",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "M-21 at Bay 17. New motor housing hum reported during normal production. Reported during end-of-shift handover.",
+        "ticket_code": "T-1095",
+        "updated_at": "2026-09-18T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1095"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-05-18T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during start-up handover.",
+        "document_id": "doc-1096~r1",
+        "equipment_id": "c-p-21",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-05-18T07:00:00Z",
+        "part_ids": [
+          "sp-025"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-05-20T07:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during start-up handover.",
+        "ticket_code": "T-1096",
+        "updated_at": "2026-05-20T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1096"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-06-18T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during mid-shift observation.",
+        "document_id": "doc-1097~r1",
+        "equipment_id": "c-p-21",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-06-18T07:00:00Z",
+        "part_ids": [
+          "sp-039"
+        ],
+        "plant_id": "plant-c",
+        "priority": "high",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-06-20T08:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during mid-shift observation.",
+        "ticket_code": "T-1097",
+        "updated_at": "2026-06-20T08:00:00Z",
+        "version": 0
+      },
+      "id": "t-1097"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-07-19T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during post-changeover review.",
+        "document_id": "doc-1098~r1",
+        "equipment_id": "c-p-21",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-07-19T07:00:00Z",
+        "part_ids": [
+          "sp-040"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-07-21T09:00:00Z",
+        "schema_version": 1,
+        "status": "closed",
+        "summary": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during post-changeover review.",
+        "ticket_code": "T-1098",
+        "updated_at": "2026-07-21T09:00:00Z",
+        "version": 0
+      },
+      "id": "t-1098"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-08-19T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during routine walk-through.",
+        "document_id": "doc-1099~r1",
+        "equipment_id": "c-p-21",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-08-19T07:00:00Z",
+        "part_ids": [
+          "sp-025"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "resolution": "The assignee reviewed related records and documented the observations.",
+        "resolved_at": "2026-08-21T10:00:00Z",
+        "schema_version": 1,
+        "status": "resolved",
+        "summary": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during routine walk-through.",
+        "ticket_code": "T-1099",
+        "updated_at": "2026-08-21T10:00:00Z",
+        "version": 0
+      },
+      "id": "t-1099"
+    },
+    {
+      "data": {
+        "assigned_technician_id": "demo-c-01",
+        "created_at": "2026-09-19T07:00:00Z",
+        "data_origin": "synthetic",
+        "description": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during end-of-shift handover.",
+        "document_id": "doc-1100~r1",
+        "equipment_id": "c-p-21",
+        "fault_category": "flow_variation",
+        "opened_at": "2026-09-19T07:00:00Z",
+        "part_ids": [
+          "sp-039"
+        ],
+        "plant_id": "plant-c",
+        "priority": "routine",
+        "related_document_ids": [
+          "doc-007~r1",
+          "doc-008~r1",
+          "doc-009~r1",
+          "doc-010~r1"
+        ],
+        "reported_by": "demo-c-01",
+        "reported_symptoms": "Flow variation reported by the line operator",
+        "schema_version": 1,
+        "status": "open",
+        "summary": "P-21 at Bay 16. Flow variation reported by the line operator. Reported during end-of-shift handover.",
+        "ticket_code": "T-1100",
+        "updated_at": "2026-09-19T07:00:00Z",
+        "version": 0
+      },
+      "id": "t-1100"
+    }
+  ],
+  "schema_version": 1
+}
