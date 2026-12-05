@@ -1,12 +1,12 @@
 # GitHub publication report
 
-**2026-12-05 · GITHUB PRIVATE REPOSITORY READY FOR PUBLICATION**
+**2026-12-05 · GitHub publication**
 
 | Item | Status |
 | --- | --- |
-| Destination | [Alokita004/BhashaKarya](https://github.com/Alokita004/BhashaKarya), verified under the owner's account |
+| Public destination | [Alokita004/Bhasakarya](https://github.com/Alokita004/Bhasakarya), explicitly selected by the owner |
 | Branch and initial commit | `main` · `d6b73b65ee87e896db4741b3952f1a2f49129cfa` |
-| Visibility and push | Private. Verified that the initial GitHub commit matched the local commit after pushing `main`. |
+| Visibility and push | The private first push was verified. The owner subsequently selected the public repository above. Its visibility and empty branch list were verified before publication. |
 | GitHub authentication | GitHub returned `Alokita004` for the stored Windows Git Credential Manager login. |
 | README and local app | [README preview](../README.md) · [Isolated frontend](http://127.0.0.1:5174) · [Isolated backend health](http://127.0.0.1:8001/health) · [Isolated Swagger](http://127.0.0.1:8001/docs) |
 | Hosted frontend, API and Swagger | Pending. Cloud rollout is gated. |
@@ -34,7 +34,7 @@ Exclude local `.env`, credential files, `.tools/`, emulator snapshots, dependenc
 
 ## Publication gate
 
-The owner approved the private push. A switch to public visibility requires separate approval.
+The owner approved the initial private push and then explicitly authorized the push to the separately created public repository. The private repository was kept in place.
 
 **Proposed description** — A multilingual, voice-powered enterprise knowledge and decision agent using Google Gemini Live, intelligent context correction and authorized business workflows.
 

@@ -17,7 +17,7 @@ Built for the [Build with Google Gemini Hackathon](https://hack2skill.com/event/
 | Local backend and Swagger | [API health](http://127.0.0.1:8000/health) · [Swagger](http://127.0.0.1:8000/docs) · [Isolated demo Swagger](http://127.0.0.1:8001/docs) |
 | Firebase Emulator UI | [Local dashboard](http://127.0.0.1:4000) when using standard mode |
 | Demo video | **Pending** · [Demo walkthrough](docs/HACKATHON_DEMO_GUIDE.md) |
-| GitHub | [Alokita004/BhashaKarya](https://github.com/Alokita004/BhashaKarya) |
+| GitHub | [Alokita004/Bhasakarya](https://github.com/Alokita004/Bhasakarya) |
 | Project docs | [Architecture](docs/ARCHITECTURE.md) · [Google Cloud rollout plan](docs/GCP_INTEGRATION_PLAN.md) |
 | Hackathon | [Build with Google Gemini](https://hack2skill.com/event/buildwithgemini/) |
 
@@ -125,8 +125,8 @@ Actual local application captures with synthetic demo data.
 Use Windows PowerShell with **Git, Python 3.11, Node.js 22.12+, npm and JDK 21+**. After cloning, run every block from the repository root.
 
 ```powershell
-git clone https://github.com/Alokita004/BhashaKarya.git
-Set-Location BhashaKarya
+git clone https://github.com/Alokita004/Bhasakarya.git
+Set-Location Bhasakarya
 if (-not (Test-Path -LiteralPath .env)) { Copy-Item .env.example .env }
 python -m venv .venv
 . ./.venv/Scripts/Activate.ps1
