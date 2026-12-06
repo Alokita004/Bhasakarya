@@ -6,6 +6,19 @@
 
 The hosted release serves bounded `gemini-4-live` for the enrolled Technician. The final single-turn native audio and citation check passed. The full live interruption-to-receipt path remains unverified, and the final recording connection is reserved for the operator. [Final release evidence](docs/FINAL_RELEASE_REPORT.md)
 
+## Judge sign-in
+
+1. Open the [hosted BhashaKarya app](https://bhashakarya-hackathon.web.app). On Windows, you can also open it from PowerShell with this command.
+
+   ```powershell
+   Start-Process 'https://bhashakarya-hackathon.web.app'
+   ```
+
+2. Enter the **Work email** and **Password** provided in the private submission portal, then select **Sign in to workspace**.
+3. Open **Bhasha Live** and leave **Use Gemini for synthetic demo text** unchecked. Enter `C-07 conveyor overheating` and select **Search request** to see cited maintenance guidance for the synthetic demo plant.
+
+Judge access runs entirely in the browser. The judge account has the Technician role for the synthetic demo plant and supports the text demo. Live voice requires a separate allowance.
+
 ## Problem and solution
 
 A technician investigating an equipment fault often has to switch between manuals, maintenance history, inventory and approval screens. Language barriers and changing equipment context make it harder to turn the right evidence into a safe request.
