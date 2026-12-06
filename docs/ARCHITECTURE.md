@@ -64,6 +64,8 @@ P008.3 connects the browser AudioWorklet, authenticated local WebSocket, Gemini 
 
 P008.5 adds optional speech-triggered interruption, generation-scoped playback cancellation and auditable context correction to the same gateway. [Intelligent barge-in architecture](INTELLIGENT_BARGE_IN_ARCHITECTURE.md)
 
+The hosted judge and recording operator share one Firestore-backed connection lease. Each has a separate upstream attempt counter. Opening the recording window blocks new judge claims and judge upstream turns while existing judge connections drain. The judge counter requires explicit enablement and persists across Cloud Run revisions.
+
 Capture and resample audio in an AudioWorklet with bounded queues and optional browser noise suppression. Start in push-to-talk for noisy settings, with hands-free mode where supported. On interruption, stop playback immediately and invalidate older audio generations. The browser disables confirmation during new input and the gateway sets `input_pending` on the session when it accepts that input. Confirmation of a proposed voice action reads this guard and the context revision in the transaction. On correction, atomically advance the revision and clear the guard after the new context is resolved. Older proposals are invalid immediately through revision mismatch, even if their stored status is updated later. Refresh relevant sources and stock. Reconnect using a short-lived ticket and reload persisted status. Use the [event contract](API_CONTRACT.md), [security model](SECURITY_MODEL.md), and [test plan](TEST_PLAN.md) for boundaries and timing.
 
 ## Planned capability boundaries

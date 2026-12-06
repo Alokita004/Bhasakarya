@@ -2,11 +2,19 @@
 import argparse
 import json
 import subprocess
+import sys
+from datetime import datetime, timezone
+from time import monotonic, sleep
 
 from google.cloud import firestore
 
 from cloud_demo_credentials import demo_password
+from dataset_common import ROOT
 from verify_cloud_run import PROJECT, REGION, SERVICE, gcloud, require
+
+sys.path.insert(0, str(ROOT))
+from backend.app.config import JUDGE_VOICE_UID
+from backend.app.ws.tickets import COLLECTION, DOCUMENT, FINAL_RELEASE_BUDGET, SESSION_SECONDS
 
 ACCOUNTS = {'technician': ('demo-a-01', 'emp-001@bhashakarya.example'),
             'supervisor': ('demo-a-04', 'emp-004@bhashakarya.example'),
@@ -24,7 +32,7 @@ def recording(action):
         require(env.get('VOICE_CLOUD_TRIAL') == 'live' and env.get('AGENT_PROVIDER') == 'gemini_live'
                 and env.get('GEMINI_MODEL') == 'gemini-4-live', 'The serving revision is in mock mode.')
     database = firestore.Client(project=PROJECT, database='(default)')
-    budget = database.document('voice_admission/p011-2-4-live-budget')
+    budget = database.collection(COLLECTION).document(FINAL_RELEASE_BUDGET)
 
     @firestore.transactional
     def change(transaction):
@@ -37,6 +45,17 @@ def recording(action):
         return used, action == 'open' or (action == 'status' and state.get('recording_open') is True)
 
     used, opened = change(database.transaction())
+    if action == 'open':
+        # Opening first blocks new judge claims while their current connection drains.
+        gateway = database.collection(COLLECTION).document(DOCUMENT)
+        deadline = monotonic() + SESSION_SECONDS + 15
+        while True:
+            leases = (gateway.get(timeout=10).to_dict() or {}).get('leases', {})
+            judge = leases.get(JUDGE_VOICE_UID)
+            if not judge or judge['expires_at'] <= datetime.now(timezone.utc):
+                break
+            require(monotonic() < deadline, 'Recording is reserved. Wait for the current judge voice session to close.')
+            sleep(2)
     status = 'spent' if used >= 3 else 'open' if opened else 'locked'
     print(f'Used {used}/3. Recording slot is {status}.')
 

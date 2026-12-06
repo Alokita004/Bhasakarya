@@ -11,7 +11,7 @@ Release work took place on December 6, 2026 in `bhashakarya-hackathon`, Mumbai (
 
 ## Production and controlled live evidence
 
-Cloud Run revision `bhashakarya-api-00024-gug`, image `sha256:49ffd3602e1c7897a21af8788d6b6e5201d783b5dc4b1afcac4dc2cc34564735`, serves 100% of traffic with `AGENT_PROVIDER=gemini_live`, `VOICE_CLOUD_TRIAL=live` and `GEMINI_MODEL=gemini-4-live`. The temporary candidate tag was removed. The stable mock rollback target is `bhashakarya-api-00020-bub`. Hosting release `1796525441941000` supplies the existing Firebase Auth and WSS-compatible browser bundle. Managed Firestore `(default)`, the attached keyless identity, exact Hosting origins and Secret Manager version 1 were preserved. The Free tier is based on the operator's AI Studio verification and the earlier in-memory credential match. No billing, key or infrastructure service changes were made.
+The original live release was Cloud Run revision `bhashakarya-api-00024-gug`, image `sha256:49ffd3602e1c7897a21af8788d6b6e5201d783b5dc4b1afcac4dc2cc34564735`. The judge-access revision below supersedes it and uses the same `AGENT_PROVIDER=gemini_live`, `VOICE_CLOUD_TRIAL=live` and `GEMINI_MODEL=gemini-4-live` settings. The stable mock rollback target is `bhashakarya-api-00020-bub`. Hosting release `1796525441941000` supplies the existing Firebase Auth and WSS-compatible browser bundle. Managed Firestore `(default)`, the attached keyless identity, exact Hosting origins and Secret Manager version 1 were preserved. The Free tier is based on the operator's AI Studio verification and the earlier in-memory credential match. No billing, key or infrastructure service changes were made.
 
 | Approved use | Observed result |
 | --- | --- |
@@ -26,6 +26,10 @@ The final live C-07 to C-08 workflow remains unverified. The prior controlled ma
 The emulator suite passed 105 Python tests with 10 explicit live-provider skips. It checks shared admission, the locked recording slot, the hard three-attempt ceiling, stale action rejection and repository behavior. Prior same-source frontend checks passed 11 unit tests and the production cloud build. Hosting assets are unchanged by the final backend release. The candidate and public live smokes passed role and plant boundaries, work orders, transfers, inventory, procurement, dashboards, audit, source retrieval and authentication. Hosted Edge passed six production checks across the base and targeted runs and skipped two spending opt-ins. The protected WSS path passed origin and token checks without consuming inference. The recording slot permits one provider connection. A physical microphone, physical speaker latency, Hindi-only cloud audio and shop-floor performance remain unchecked.
 
 The public source repository owner is `Alokita004`, visibility is public, and the default branch is `main`. The owner explicitly approved the final push. Source publication uses a regular fast-forward update after scanning the working snapshot, pending changes, local Git history and generated frontend assets. Local environment credentials, debug output and the DPAPI vault are excluded.
+
+## Judge voice verification
+
+Cloud Run revision `bhashakarya-api-00027-lej` serves 100% of public traffic. The candidate tag was removed. Firebase sign-in, Plant A Technician boundaries, authenticated voice admission and concurrent connection denial passed on the candidate and public endpoints without opening a Gemini connection. A subsequent hosted Edge test using the dedicated judge login and synthetic English microphone input received native PCM audio, played it through the browser, and returned a cited SOP. It used one of the 20 judge attempts. The recording ledger remained at two consumed attempts and one locked reservation throughout. The existing project-level Free-tier quota still applies to both users. [Gemini 4 Live pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-live)
 
 ## Rollback
 

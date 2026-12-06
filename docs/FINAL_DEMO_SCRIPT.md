@@ -36,6 +36,8 @@ These commands use the already-authorized Google Cloud operator identity. Check 
 & ./.venv/Scripts/python.exe scripts/final_demo_controls.py recording open
 ```
 
+Opening recording blocks new judge voice activity and waits for any active judge connection to drain before reporting the slot open. Wait for the command to finish before starting the recording's voice turn.
+
 After the response, use **Disconnect voice** or close the tab, then lock recording again. The slot is charged when the provider connection is attempted. A disconnect or a new browser tab does not replenish it.
 
 ```powershell

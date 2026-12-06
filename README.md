@@ -4,7 +4,7 @@
 
 [Hosted application](https://bhashakarya-hackathon.web.app) · [API health](https://bhashakarya-api-5nxaxf5zsa-el.a.run.app/health) · [Hackathon submission](docs/HACKATHON_SUBMISSION.md) · Demo video pending
 
-The hosted release serves bounded `gemini-4-live` for the enrolled Technician. The final single-turn native audio and citation check passed. The full live interruption-to-receipt path remains unverified, and the final recording connection is reserved for the operator. [Final release evidence](docs/FINAL_RELEASE_REPORT.md)
+The hosted release serves bounded `gemini-4-live` for the recording operator and the dedicated judge account. Single-turn native audio and cited retrieval were verified. The full native interruption-to-receipt path remains unverified. [Final release evidence](docs/FINAL_RELEASE_REPORT.md)
 
 ## Judge sign-in
 
@@ -15,9 +15,12 @@ The hosted release serves bounded `gemini-4-live` for the enrolled Technician. T
    ```
 
 2. Enter the **Work email** and **Password** provided in the private submission portal, then select **Sign in to workspace**.
-3. Open **Bhasha Live** and leave **Use Gemini for synthetic demo text** unchecked. Enter `C-07 conveyor overheating` and select **Search request** to see cited maintenance guidance for the synthetic demo plant.
+3. Open **Bhasha Live**, select equipment **C-07**, and choose **Start native voice**. Allow microphone access when prompted.
+4. Ask “Find the approved conveyor overheating procedure for C-07 and cite the source.” Select **Finish speaking**, listen to the response, and open a cited source. Select **Disconnect voice** when finished.
 
-Judge access runs entirely in the browser. The judge account has the Technician role for the synthetic demo plant and supports the text demo. Live voice requires a separate allowance.
+The synthetic Plant A Technician account has a shared cap of 20 upstream Gemini Live connection attempts, one active voice session at a time, and a three-minute session limit. Verification uses this same allowance. The operator recording window has priority, and Google’s Free-tier quotas also apply.
+
+If voice is busy, reserved, or unavailable, leave **Use Gemini for synthetic demo text** unchecked, enter `C-07 conveyor overheating`, and select **Search request**. Both paths run entirely in the browser.
 
 ## Problem and solution
 

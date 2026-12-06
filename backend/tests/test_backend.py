@@ -79,6 +79,59 @@ class StubIdentity:
         pass
 
 
+def test_judge_voice_allowance_is_independent_and_yields_to_recording(monkeypatch):
+    from types import SimpleNamespace
+
+    from backend.app.config import JUDGE_VOICE_UID
+    from backend.app.ws.tickets import COLLECTION, FINAL_RELEASE_BUDGET, JUDGE_BUDGET, VoiceTickets
+
+    now = datetime.now(timezone.utc)
+    monkeypatch.setattr('backend.app.ws.tickets.now', lambda: now)
+    employees = {uid: {'display_name': uid, 'active': True, 'role': 'technician', 'plant_ids': ['plant-a']}
+                 for uid in (T, JUDGE_VOICE_UID)}
+    recording = {'attempts': 2, 'recording_open': False}
+    store = Memory({'employees': employees, COLLECTION: {FINAL_RELEASE_BUDGET: recording.copy()}})
+    voice = VoiceTickets(store, max_active=1)
+    origin = 'https://bhashakarya-hackathon.web.app'
+    command = SimpleNamespace(plant_id='plant-a', session_id='judge-voice-context', context_version=0)
+
+    def issue(uid):
+        return voice.issue(load_actor(store, uid), command, origin, now + timedelta(minutes=10))['ticket']
+
+    def denied(expected, function, *args):
+        with pytest.raises(Problem) as error:
+            function(*args)
+        assert error.value.code == expected
+
+    denied('FORBIDDEN', issue, JUDGE_VOICE_UID)
+    store.create(COLLECTION, JUDGE_BUDGET, {'enabled': True, 'attempts': 18})
+    ticket = issue(JUDGE_VOICE_UID)
+    grant = voice.consume(ticket, origin, JUDGE_VOICE_UID)
+    assert grant.lease_expires_at == now + timedelta(minutes=3)
+    denied('VOICE_RATE_LIMIT', voice.consume, issue(JUDGE_VOICE_UID), origin, JUDGE_VOICE_UID)
+    assert store.get(COLLECTION, JUDGE_BUDGET)['attempts'] == 18
+    voice.reserve_trial_connection(grant)
+    ticket = issue(JUDGE_VOICE_UID)
+    store.update(COLLECTION, FINAL_RELEASE_BUDGET, {'recording_open': True})
+    denied('VOICE_TRIAL_LIMIT', voice.reserve_trial_connection, grant)
+    denied('VOICE_TRIAL_LIMIT', voice.consume, ticket, origin, JUDGE_VOICE_UID)
+    voice.release(grant)
+    denied('VOICE_TRIAL_LIMIT', issue, JUDGE_VOICE_UID)
+    operator = voice.consume(issue(T), origin, T)
+    assert store.get(COLLECTION, FINAL_RELEASE_BUDGET)['attempts'] == 2
+    store.update(COLLECTION, FINAL_RELEASE_BUDGET, {'recording_open': False})
+    voice.release(operator)
+
+    # A new gateway instance sees the same durable count after reconnecting.
+    restarted = VoiceTickets(store, max_active=1)
+    grant = restarted.consume(issue(JUDGE_VOICE_UID), origin, JUDGE_VOICE_UID)
+    restarted.reserve_trial_connection(grant)
+    denied('VOICE_TRIAL_LIMIT', restarted.reserve_trial_connection, grant)
+    denied('VOICE_TRIAL_LIMIT', issue, JUDGE_VOICE_UID)
+    assert store.get(COLLECTION, JUDGE_BUDGET) == {'enabled': True, 'attempts': 20}
+    assert store.get(COLLECTION, FINAL_RELEASE_BUDGET) == recording
+
+
 def decode(row):
     return {key:datetime.fromisoformat(value) if key in TIMESTAMPS else value for key,value in row.items()}
 

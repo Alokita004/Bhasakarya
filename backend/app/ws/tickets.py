@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from secrets import token_urlsafe
 
+from ..config import JUDGE_VOICE_UID, RECORDING_VOICE_UID
 from ..db.repository import Store
 from ..errors import Problem
 from ..security.identity import Actor, load_actor
@@ -14,6 +15,8 @@ DOCUMENT = 'gateway'
 SESSION_SECONDS = 180
 LEASE_SECONDS = 40
 FINAL_RELEASE_BUDGET = 'p011-2-4-live-budget'
+JUDGE_BUDGET = 'hackathon-judge-live-budget'
+JUDGE_ATTEMPT_LIMIT = 20
 
 
 @dataclass(frozen=True)
@@ -43,6 +46,21 @@ def save(tx, row, tickets, leases):
         tx.update(COLLECTION, DOCUMENT, data)
 
 
+def judge_budget(tx, actor, plant_id):
+    if actor.role != 'technician' or plant_id != 'plant-a':
+        raise Problem(403, 'FORBIDDEN', 'Judge voice requires the Plant A Technician assignment.')
+    budget = tx.get(COLLECTION, JUDGE_BUDGET)
+    if not budget or budget.get('enabled') is not True:
+        raise Problem(403, 'FORBIDDEN', 'Judge voice is unavailable.')
+    attempts = budget.get('attempts')
+    if type(attempts) is not int or not 0 <= attempts < JUDGE_ATTEMPT_LIMIT:
+        raise Problem(429, 'VOICE_TRIAL_LIMIT', 'The judge voice allowance is exhausted or unavailable.')
+    recording = tx.get(COLLECTION, FINAL_RELEASE_BUDGET)
+    if not recording or (recording.get('recording_open') is True and recording.get('attempts') != 3):
+        raise Problem(429, 'VOICE_TRIAL_LIMIT', 'Voice is reserved for the operator recording. Please try later.')
+    return attempts
+
+
 @dataclass(frozen=True)
 class VoiceTickets:
     store: Store
@@ -57,6 +75,8 @@ class VoiceTickets:
             expires = min(token_expiry, current + timedelta(seconds=30))
             if expires <= current:
                 raise Problem(401, 'TOKEN_EXPIRED', 'Sign in again to open voice.')
+            if actor.uid == JUDGE_VOICE_UID:
+                judge_budget(tx, actor, command.plant_id)
             row = tx.get(COLLECTION, DOCUMENT)
             state = row or {}
             tickets = active_entries(state.get('tickets', {}), current)
@@ -85,6 +105,8 @@ class VoiceTickets:
                 raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice ticket is invalid, expired, or already used.')
             actor = load_actor(tx, entry['uid'])
             actor.require_plant(entry['plant_id'])
+            if actor.uid == JUDGE_VOICE_UID:
+                judge_budget(tx, actor, entry['plant_id'])
             leases = active_entries(row.get('leases', {}), current)
             del tickets[key]
             if actor.uid in leases or len(leases) >= self.max_active:
@@ -122,6 +144,14 @@ class VoiceTickets:
             lease = row.get('leases', {}).get(grant.actor.uid)
             if not lease or lease['id'] != grant.lease_id or lease['expires_at'] <= now():
                 raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice connection lease is unavailable.')
+            if grant.actor.uid == JUDGE_VOICE_UID:
+                actor = load_actor(tx, grant.actor.uid)
+                actor.require_plant(grant.plant_id)
+                attempts = judge_budget(tx, actor, grant.plant_id)
+                tx.update(COLLECTION, JUDGE_BUDGET, {'attempts': attempts + 1})
+                return
+            if grant.actor.uid != RECORDING_VOICE_UID:
+                raise Problem(403, 'FORBIDDEN', 'This employee is outside the approved voice trial.')
             budget_id = FINAL_RELEASE_BUDGET
             budget = tx.get(COLLECTION, budget_id)
             attempts = budget['attempts'] if budget else 0

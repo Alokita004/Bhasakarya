@@ -29,6 +29,7 @@ The managed synthetic demo reserves the existing fixture IDs for the three provi
 | `voice_admission` | `gateway` | Bounded maps of ticket hashes and active connection leases. Ticket values bind UID, plant, session, context revision, origin and expiration. Lease values bind UID to the ticket hash and lease expiration. The server updates both maps transactionally. |
 | `voice_admission` | `p011-2-2-live-budget` | `attempts`: shared upstream connection-attempt count for the controlled trial. Each successful reservation charges one of five slots before the provider call. |
 | `voice_admission` | `p011-2-4-live-budget` | `attempts`, `recording_open`. The release permits two verification attempts. The reserved third is available only when the operator opens recording. The previous trial counter is retained independently. |
+| `voice_admission` | `hackathon-judge-live-budget` | `enabled`, `attempts`. Backend-only allowance for the dedicated judge. The transaction validates the shared lease, judge identity, Plant A Technician role and operator reservation before incrementing the judge counter. The maximum is 20 lifetime upstream opens under this allowance. |
 
 ```mermaid
 erDiagram

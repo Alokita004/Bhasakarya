@@ -12,6 +12,8 @@ from scripts.local_emulators import LocalConfig
 
 ROOT = Path(__file__).resolve().parents[2]
 CLOUD_PROJECT = "bhashakarya-hackathon"
+RECORDING_VOICE_UID = "demo-a-01"
+JUDGE_VOICE_UID = "judge-a-01"
 HOSTING_ORIGINS = frozenset(f"https://{CLOUD_PROJECT}.{domain}" for domain in ("web.app", "firebaseapp.com"))
 EMULATOR_VARIABLES = ("FIRESTORE_EMULATOR_HOST", "FIREBASE_AUTH_EMULATOR_HOST", "VITE_FIREBASE_AUTH_EMULATOR_URL")
 
@@ -52,7 +54,7 @@ class Settings(BaseModel):
         if self.mode == "local":
             return True
         return (self.voice_cloud_trial == "admission" and uid in {"demo-a-01", "demo-a-04"}
-                or self.voice_cloud_trial == "live" and uid == "demo-a-01")
+                or self.voice_cloud_trial == "live" and uid in {RECORDING_VOICE_UID, JUDGE_VOICE_UID})
 
     @field_validator("origins")
     @classmethod
