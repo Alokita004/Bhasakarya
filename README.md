@@ -8,19 +8,14 @@ The hosted release serves bounded `gemini-4-live` for the recording operator and
 
 ## Judge sign-in
 
-1. Open the [hosted BhashaKarya app](https://bhashakarya-hackathon.web.app). On Windows, you can also open it from PowerShell with this command.
-
-   ```powershell
-   Start-Process 'https://bhashakarya-hackathon.web.app'
-   ```
-
+1. Open the [hosted BhashaKarya app](https://bhashakarya-hackathon.web.app) in your browser.
 2. Enter the **Work email** and **Password** provided in the private submission portal, then select **Sign in to workspace**.
 3. Open **Bhasha Live**, select equipment **C-07**, and choose **Start native voice**. Allow microphone access when prompted.
 4. Ask “Find the approved conveyor overheating procedure for C-07 and cite the source.” Select **Finish speaking**, listen to the response, and open a cited source. Select **Disconnect voice** when finished.
 
-The synthetic Plant A Technician account has a shared cap of 20 upstream Gemini Live connection attempts, one active voice session at a time, and a three-minute session limit. Verification uses this same allowance. The operator recording window has priority, and Google’s Free-tier quotas also apply.
+The synthetic Plant A Technician account has a persistent cap of 100 upstream Gemini Live attempts. The service admits one Gemini session at a time for at most three minutes. The operator window has priority when open, and Google’s Free-tier quotas also apply.
 
-If voice is busy, reserved, or unavailable, leave **Use Gemini for synthetic demo text** unchecked, enter `C-07 conveyor overheating`, and select **Search request**. Both paths run entirely in the browser.
+If voice disconnects or times out, select **C-07** again if needed and choose **Start native voice** to open a fresh session. A closed tab or abandoned session releases its lease on disconnect or expiry. If voice is still busy, reserved, or unavailable, type `C-07 conveyor overheating` and select **Use cited knowledge search**. Results are labeled **Knowledge search (non-Gemini)**. Source documents and authorized equipment, inventory, work orders, and procurement remain accessible under your normal permissions.
 
 ## Problem and solution
 
