@@ -122,6 +122,7 @@ class AgentTools:
         self.transcript = ''
         self.context_change = None
         self.correction_evidence = {}
+        self.record_voice_evidence = True
         self.input_finished_at = None
 
     def current(self):
@@ -171,9 +172,7 @@ class AgentTools:
         self.emit('operation_failed', tool=name, code=code)
         return {'ok': False, 'error': {'code': code, 'message': message}}
 
-    def _correct(self, actor, context, args, kind):
-        if not self.input_id or self.context_change:
-            raise Problem(409, 'VOICE_CORRECTION_UNAVAILABLE', 'Only one scoped correction is allowed per spoken turn.')
+    def _validate_correction_speech(self, args):
         spoken = self.transcript.casefold().translate(SPOKEN_DIGITS)
         numbers = dict(zip('zero one two three four five six seven eight nine'.split(), '0123456789'))
         identifiers = re.sub(r'\b(?:zero|one|two|three|four|five|six|seven|eight|nine|dash)\b',
@@ -185,17 +184,9 @@ class AgentTools:
             r'\b(?:correction|correct|instead|not|actually|change|rather|nahi|nahin|badlo)\b|नहीं|बदलो|सुधार', spoken
         ):
             raise Problem(422, 'VOICE_CORRECTION_UNCLEAR', 'Say which detail to correct or use the workspace controls.')
-        target = None
         for supplied in (args.asset_code, args.warehouse_id, args.plant_id):
             if supplied and re.sub(r'[^\w]|_', '', supplied.casefold()) not in folded:
                 raise Problem(422, 'VOICE_CORRECTION_UNCLEAR', 'Repeat the identifier or use the workspace controls.')
-        if args.asset_code:
-            scoped = self.store.query('equipment', plant_id=context['plant_id'])
-            choices = [(key, row) for key, row in scoped if row['status'] != 'retired' and
-                       row['asset_code'].replace('-','').casefold() == args.asset_code.replace('-','').casefold()]
-            if len(choices) != 1:
-                raise missing()
-            target = choices[0][0]
         if args.quantity is not None:
             words = {1: r'one|ek|एक', 2:r'two|do|दो', 3:r'three|teen|तीन'}
             numeral = rf'(?<!\w){args.quantity}(?=$|[^\w]|sp[- ]?\d)'
@@ -210,6 +201,33 @@ class AgentTools:
             negated = re.search(r"\b(?:don.t|do not|never) cancel\b|\bcancel (?:mat|nahi|nahin)\b|रद्द मत|रद्द न करें|रद्द नहीं", spoken)
             if unsupported or not requested or negated:
                 raise Problem(422, 'VOICE_CORRECTION_UNCLEAR', 'Use Cancel request to confirm the cancellation.')
+
+    def needs_correction_transcript(self, arguments):
+        if not self.correction_enabled or not self.input_id or self.context_change:
+            return False
+        try:
+            command = Correction.model_validate(arguments or {})
+        except ValidationError:
+            return False
+        try:
+            self._validate_correction_speech(command)
+        except Problem:
+            return True
+        return False
+
+    def _correct(self, actor, context, args, kind):
+        if not self.input_id or self.context_change:
+            raise Problem(409, 'VOICE_CORRECTION_UNAVAILABLE', 'Only one scoped correction is allowed per spoken turn.')
+        self._validate_correction_speech(args)
+        target = None
+        if args.asset_code:
+            scoped = self.store.query('equipment', plant_id=context['plant_id'])
+            choices = [(key, row) for key, row in scoped if row['status'] != 'retired' and
+                       row['asset_code'].replace('-','').casefold() == args.asset_code.replace('-','').casefold()]
+            if len(choices) != 1:
+                raise missing()
+            target = choices[0][0]
+        if args.cancel_draft:
             drafts = [(key,row) for key,row in self.store.query('pending_actions', session_id=self.session_id,
                       owner_uid=actor.uid, plant_id=context['plant_id'], status='proposed')
                       if row['context_version']==context['context_version'] and row['expires_at'] > self.services.clock()]
@@ -402,7 +420,7 @@ class AgentTools:
                            session_id=self.session_id, context_version=self.command.context_version)
         key = uuid5(NAMESPACE_URL, f'bhashakarya:agent:{self.session_id}:{self.command.context_version}:{self.command.turn_id}')
         evidence = {'started_at': self.started_at, 'documents': sorted({item[0] for item in self.citations}),
-                    'warehouses': sorted(self.warehouses)} if self.input_id else None
+                    'warehouses': sorted(self.warehouses)} if self.input_id and self.record_voice_evidence else None
         correction = context.get('voice_correction', {})
         if evidence and correction.get('turn_id') == self.input_id:
             evidence.update(started_at=correction['started_at'], correction={**correction, **self.correction_evidence})

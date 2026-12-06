@@ -1,5 +1,7 @@
 # API contract
 
+Managed mode verifies Firebase ID tokens against the approved project via Firebase Admin SDK, checks revocation and disabled account state, then loads the active Firestore employee by verified UID. An authenticated identity without a matching active employee receives HTTP 403 for protected routes. Protected resource and plant scopes use the same contracts as the emulator.
+
 The REST reads and action workflow below are implemented through P007. The real-time voice section is planned. JSON properties use snake_case. IDs follow the [Firestore schema](DATABASE_SCHEMA.md). Types in brackets are arrays, `?` denotes an optional property, and `id` denotes a string identifier. Use UTC RFC 3339 timestamps, positive integer quantities and strict payload validation. Cursors are opaque, scope-bound and filter-bound. Local cursors expire when the process restarts. Lists accept `limit` (default 20, maximum 100) and `cursor?`, and return `{items, next_cursor?}`.
 
 Authenticate with a Firebase ID token in `Authorization: Bearer <token>`. Sign in, refresh tokens and sign out through the Firebase client SDK connected to the configured Auth instance. The API verifies the token, employee status, role and applicable plant scope per request. Public health checks return only service state. Clients generate a fresh `Idempotency-Key` for each distinct POST mutation and reuse it on retries. A key is an opaque UUID scoped to user and operation/target. Backend binds it to a canonical body hash. Voice tickets are the exception and always mint a fresh credential. Retain mutation replay records for at least 24 hours and retain the durable action status beyond that window.
@@ -83,13 +85,21 @@ Agent events include `kind`, `occurred_at`, `context_version`, and optional `too
 | 401 | `AUTH_REQUIRED`, `TOKEN_EXPIRED` |
 | 403 | `FORBIDDEN`, `PLANT_SCOPE_REQUIRED` |
 | 404 | `NOT_FOUND` including concealed protected records |
+| 408 | `BODY_TIMEOUT` on a public cloud mock mutation with an incomplete body after five seconds |
 | 409 | `STALE_CONTEXT`, `STOCK_CHANGED`, `STATE_CONFLICT`, `IDEMPOTENCY_MISMATCH` |
 | 410 | `ACTION_EXPIRED` |
+| 413 | `BODY_TOO_LARGE` on a public cloud mock mutation body over 64 KiB |
 | 422 | `VALIDATION_FAILED`, `INSUFFICIENT_EVIDENCE` |
 | 429 | `RATE_LIMITED`, include `Retry-After` |
 | 503 | `DEPENDENCY_UNAVAILABLE`, `VOICE_UNAVAILABLE` |
 
+The public cloud mock configuration requires an active employee to call `/ready` or `/health/ready`. The public `/health` and `/health/live` return only `{"status":"ok"}`. Documentation endpoints are disabled. Authenticated mock operations remain subject to the ordinary role and plant rules.
+
 ## Real-time voice
+
+Voice tickets keep the existing wire format. A claim consumes the ticket atomically across gateway instances and binds a lease to the current employee and origin. A new connection requires a fresh ticket. Live cloud mode admits one active socket for the demo, with `VOICE_RATE_LIMIT` on excess admission. A connection stops by the earlier of 180 seconds and Firebase-token expiry. Mock mode keeps native voice unavailable.
+
+Cloud `session.start` includes `id_token` in the first encrypted WebSocket message. The verified Firebase UID must match the ticket owner. The cloud trial renews a short Firestore lease within the connection's hard deadline. `VOICE_TRIAL_LIMIT` indicates that the current upstream allowance has been spent or that the recording slot is still locked. An automated protocol client may omit `playback_stop_ms` when it cannot measure browser playback.
 
 P008.4 adds authenticated POST `/api/v1/actions/{action_id}/voice-ack?locale=en-IN` which returns a no-store PCM WAV for a persisted voice action's status. It rereads action scope and verifies the receipt's record before describing a commit. GET `/api/v1/contexts/{session_id}/voice-actions?context_version=…` returns the owner's recent voice actions for recovery. PATCH context accepts optional `quantity` and advances the revision when equipment or quantity changes. `requests.status` carries structured tool-observed action/record state. Dashboard `wow` is present when the latest eligible measured workflow committed today UTC. It contains the actual receipt, elapsed milliseconds and verified document and warehouse references.
 

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { api, type Action, type AgentEvent, type Citation, type ContextProfile, type Decision, type Stock } from '../services/api'
 import { config } from '../services/config'
+import { auth } from '../services/firebase'
 import { VoiceActivity } from './voiceActivity'
 import { acceptsPlayback, stopPlayback } from './voicePlayback'
 
@@ -169,6 +170,8 @@ export function useLiveVoice() {
 
       const ticket = await api.voiceTicket({ session_id:options.context.session_id, plant_id:options.plant,
         context_version:options.context.context_version },session.stopRequest.signal)
+      const idToken = config.mode === 'cloud' ? await auth.currentUser?.getIdToken() : undefined
+      if (config.mode === 'cloud' && !idToken) throw new Error('Sign in again before beginning voice.')
       if (connection.current !== session) return
       const endpoint = new URL('/api/v1/ws/voice',config.backend)
       endpoint.protocol = endpoint.protocol === 'https:' ? 'wss:' : 'ws:'
@@ -178,7 +181,8 @@ export function useLiveVoice() {
         if (connection.current === session) fail('Voice connection timed out. Reconnect or continue by typing.')
       },15000)
       socket.onopen = () => {
-        try { send(session,'session.start',{ ticket:ticket.ticket,locale:options.locale,mode:options.acoustic ? 'barge_in' : 'push_to_talk' }) }
+        try { send(session,'session.start',{ ticket:ticket.ticket, id_token:idToken, locale:options.locale,
+          mode:options.acoustic ? 'barge_in' : 'push_to_talk' }) }
         catch (failure) { fail((failure as Error).message) }
       }
       socket.onclose = event => {

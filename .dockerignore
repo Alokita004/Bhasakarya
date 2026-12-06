@@ -1,0 +1,15 @@
+**
+!backend/
+!backend/Dockerfile
+!backend/requirements.txt
+!backend/app/
+!backend/app/**/
+!backend/app/**/*.py
+!scripts/
+!scripts/local_emulators.py
+!scripts/dataset_common.py
+!datasets/
+!datasets/knowledge/
+!datasets/knowledge/**/
+!datasets/knowledge/**/*.md
+!datasets/knowledge/**/*.pdf

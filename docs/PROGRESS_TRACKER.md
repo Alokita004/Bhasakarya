@@ -245,3 +245,51 @@ The final Python and emulator regression passed 77 cases with ten opt-in cases s
 2026-12-05. Verified the authenticated GitHub account, created the owner-approved private repository and pushed `main`. GitHub reported the same initial commit as local Git, `d6b73b65ee87e896db4741b3952f1a2f49129cfa`. Public visibility, hosted services and the demo video remain pending. [Private repository](https://github.com/Alokita004/BhashaKarya)
 
 2026-12-05. The owner selected the separately created public repository for the hackathon submission. GitHub verified its identity and public visibility. It contained no branches before publication. [Public repository](https://github.com/Alokita004/Bhasakarya)
+
+## P010.1 cloud deployment readiness audit
+
+2026-12-05 · **CONDITIONALLY READY FOR P010.2.** Read-only Google Cloud and Firebase checks verified the active project, billing linkage, ADC quota project and effective IAM access. The Firebase web app and Hosting site are registered. The site has no release, Auth configuration was not found, and Cloud Firestore is disabled. Vertex, managed search and other optional integrations remain outside the baseline. Gemini key project attribution is unavailable with the current API state.
+
+`python -m pytest -q` returned 52 passed and 35 skipped with optional suites disabled. `npm --prefix frontend test` passed 11 tests and `npm --prefix frontend run build` succeeded. Redacted Git history and root debug-log scans found no leaks. No provisioning, deployment, IAM changes or Git push occurred. Before P010.2, obtain explicit authorization for Firestore enablement, region selection if creation is needed, and managed Auth initialization. [Audit](P010_1_IMPLEMENTATION_REPORT.md) · [Deployment plan](GCP_DEPLOYMENT_PLAN.md)
+
+## P010.2 managed data and authentication
+
+2026-12-05 · **READY FOR P010.7.** Enabled Firestore in `bhashakarya-hackathon`, verified the empty inventory and created Standard Native `(default)` in Mumbai with deletion protection. Firebase CLI enabled email/password, the Auth API reported `IDENTITY_PLATFORM`, and the signup configuration flag was set. No separate product upgrade command, billing change or IAM binding was issued. All 10 reviewed indexes reached ready.
+
+The managed seed created and verified 958 synthetic documents. Its repeat created zero and preserved recorded state. Cloud tests verified ADC data access, three role logins and UID mappings, incorrect-password rejection, unlisted-user denial, role and plant authorization, C-07 and C-08 fixture inventory, and direct Firestore rules denial. The original emulator regression returned 88 passed and 10 skipped. All 11 frontend tests and the production build passed. No Cloud Run, Firebase Hosting or GitHub push was performed. [P010.2 report](P010_2_IMPLEMENTATION_REPORT.md)
+
+## P010.7 runtime identity and secrets
+
+2026-12-05 · **CONDITIONALLY READY FOR P011.1.** Enabled IAM and Secret Manager, created the keyless `bhashakarya-backend` service account, verified its default-database Firestore condition and single-permission Firebase Auth role, and scoped access to the pinned Gemini secret version 1. An operator readback matched the original key in memory. Key ownership and billing were unresolved, and the runtime must be tested with its attached Cloud Run identity.
+
+Fresh-address public signup returned HTTP 400 `ADMIN_ONLY_OPERATION` with no new user. All three managed demo roles passed again. Local verification returned 92 Python passes with 10 opt-in skips, 11 frontend passes, a successful build and one passing live Edge correction/WOW scenario against isolated local emulators. No deployment, billing upgrade or Git push occurred. [P010.7 report](P010_7_IMPLEMENTATION_REPORT.md)
+
+## P011.1 private Cloud Run backend
+
+2026-12-06 · **CONDITIONALLY READY FOR P011.2.** Built the allowlisted Linux image locally and pushed to Mumbai Artifact Registry. Deployed private revision `bhashakarya-api-00001-l8z` with the keyless runtime identity and pinned Gemini secret version 1 in explicit mock mode. Authenticated Cloud Run smoke checks passed managed Firestore reads and isolated writes, Firebase Auth for all three roles, role and plant enforcement, cited retrieval, mock events, idempotency, context recovery and stale-draft invalidation. IAM denied unsigned access, the mock voice gate denied WSS and no demo inventory changed.
+
+Local regression returned 92 Python passes with 10 opt-in skips, 11 frontend passes and a successful build. Firebase Hosting, public invocation and paid Gemini usage remain approval gates. Key and billing-project attribution remain unresolved. [P011.1 report](P011_1_IMPLEMENTATION_REPORT.md)
+
+## P011.2 secure Firebase Hosting deployment
+
+2026-12-06 · **CONDITIONALLY READY FOR BASELINE CLOUD E2E.** Firebase Hosting release `1796522711873000` is live at `https://bhashakarya-hackathon.web.app`. Cloud Run revision `bhashakarya-api-00003-4q6` serves 100% traffic and requires verified Firebase employee access for protected routes. The service runs the mock provider with managed Firestore and Firebase Auth. Preflight and public smoke passed. The isolated C-07 to C-08 correction invalidated the prior draft, denied stale confirmation, exposed its persisted audit event and preserved the baseline stock.
+
+`python -m pytest -q tests backend/tests` with local Firebase integration and backend emulator flags returned 98 passes and 10 opt-in skips. `npm test` returned 11 passes. The locked production build, 14-asset Gitleaks scan, pending-file Gitleaks scan and hosted Edge suite passed. The three Edge tests verified each demo role and the technician mock workflow. Native WSS rejects unauthenticated upgrades and remains closed in mock mode. Real voice, a timed native-audio WOW result, Gemini billing attribution and shared voice state verification remain open. [P011.2 report](P011_2_IMPLEMENTATION_REPORT.md)
+
+The `NOT_FOUND` follow-up verified the same live release and revision. Cloud Run's root and disabled API docs returned the expected 404. Firebase Hosting deep links returned 200, and `python scripts/verify_cloud_run.py --project bhashakarya-hackathon --public --read-only` verified the supported API routes with existing accounts. `python scripts/verify_hosted_browser.py --grep procurement` passed its authenticated deep-link regression in Edge. Deployment was already complete. [Route investigation](P011_2_IMPLEMENTATION_REPORT.md#follow-up-on-not_found)
+
+## P011.2.1 Gemini attribution and shared voice admission
+
+The local credential matched the owner-provided suffix and pinned Secret Manager version 1. `gemini-4-live` metadata returned HTTP 200 and advertised bidirectional generation. Google publishes 65,000 Free-tier input tokens per minute for the model. Project-specific quota and owner access remain to be checked in AI Studio. Shared Firestore ticket claims and connection leases were implemented locally. `python -m pytest -q tests backend/tests` with the local Firebase flags returned 100 passes and 10 real-provider skips. The public mock revision still serves all traffic. Live activation and managed multi-instance verification remain pending separate approval. [P011.2.1 evidence and activation checklist](P011_2_1_VOICE_VERIFICATION.md)
+
+## P011.2.2 controlled real Gemini Live cloud activation
+
+2026-12-06 · **GEMINI LIVE ACTIVATION BLOCKED.** Deployed shared admission in mock, then verified single-use claims, Firebase UID binding, lease renewal and recovery on managed Firestore. Hosting release `1796525441941000` supports authenticated voice. The bounded live revision delivered actual English and hosted Hinglish audio. The signature test produced C-07 citations and a draft across its two runs, but failed to advance to C-08 and produced no receipt. All five upstream attempts were consumed, with zero remaining for a live recording. Restored 100% traffic to mock revision `bhashakarya-api-00006-naw`, removed temporary routes, and verified five units of baseline SP-006 stock. Python regression returned 100 passes and 10 real-provider skips, frontend regression returned 11 passes, and the scanned cloud build passed. [P011.2.2 report](P011_2_2_IMPLEMENTATION_REPORT.md) · [Cloud E2E evidence](CLOUD_E2E_TEST_REPORT.md)
+
+## P011.2.3 correction recovery
+
+2026-12-06 · Reproduced and corrected a provider event-ordering defect that could reject an otherwise valid correction before its transcript arrived. The original cloud trace ended at C-07 revision 0 and did not capture raw provider ordering. Full local mock and Firebase regression returned 105 passes and 10 live opt-in skips. Vitest returned 11 passes. The frontend build and credential scans passed. The zero-traffic hosted correction probe passed interruption, delayed transcript, C-08 revision 1, stale confirmation, reconnect, and idempotent confirmation with a synthetic work-order receipt. Stock stayed at five. Public revision `bhashakarya-api-00020-bub` runs in mock mode. No Gemini attempts were consumed, and a bounded three-attempt live retest requires separate approval. [Recovery report](P011_2_3_RECOVERY_REPORT.md)
+
+## Final release P011.2.4, P011.3 and P011.4
+
+2026-12-06 · **CONDITIONALLY READY FOR HACKATHON SUBMISSION.** Cloud Run revision `bhashakarya-api-00024-gug` serves bounded `gemini-4-live` to the enrolled Technician. The first test opened an upstream connection but timed out before a correction or draft. The second returned native English audio with three citations. Authenticated source and public smoke checks passed without further inference. Two attempts were used. The third is locked for the operator's recording. The prior managed mock C-08 work order and idempotent receipt remain verified. The provided recording sequence uses one native turn and an explicitly labeled manual correction. [Final release report](FINAL_RELEASE_REPORT.md) · [Recording script](FINAL_DEMO_SCRIPT.md) · [Submission text](HACKATHON_SUBMISSION.md)

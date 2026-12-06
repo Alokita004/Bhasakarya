@@ -1,0 +1,25 @@
+{
+  "hosting": {
+    "site": "bhashakarya-hackathon",
+    "public": ".tools/p0112-frontend/dist-cloud",
+    "ignore": ["firebase.hosting.json", "**/.*", "**/node_modules/**"],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://bhashakarya-api-5nxaxf5zsa-el.a.run.app wss://bhashakarya-api-5nxaxf5zsa-el.a.run.app; frame-src https://bhashakarya-hackathon.firebaseapp.com https://bhashakarya-hackathon.web.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"},
+          {"key": "X-Content-Type-Options", "value": "nosniff"},
+          {"key": "X-Frame-Options", "value": "DENY"},
+          {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
+          {"key": "Permissions-Policy", "value": "microphone=(self), camera=(), geolocation=()"},
+          {"key": "Cache-Control", "value": "no-cache"}
+        ]
+      },
+      {
+        "source": "/assets/**",
+        "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]
+      }
+    ],
+    "rewrites": [{"source": "**", "destination": "/index.html"}]
+  }
+}

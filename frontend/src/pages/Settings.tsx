@@ -47,8 +47,8 @@ export function Settings() {
           <label className="check-row"><input type="checkbox" checked={preferences.noise} onChange={event => preferences.setNoise(event.target.checked)} /> Noise suppression and echo cancellation</label>
         </div>
       </Panel>
-      <Panel title="Environment" action={<Badge>Local Demo Mode</Badge>}>
-        <Facts entries={[[ 'Firebase project',config.projectId ],['Backend',config.backend],
+      <Panel title="Environment" action={<Badge>{config.mode === 'local' ? 'Local Demo Mode' : 'Cloud Demo Mode'}</Badge>}>
+        <Facts entries={[[ 'Firebase project',config.firebase.projectId ],['Backend',config.backend],
           ['Agent',agent.data?.provider === 'gemini_live' ? 'Gemini Live' : agent.data ? 'Mock' : 'Unavailable']]} />
       </Panel>
       <Panel title="Audio" action={<Mic2 size={18} />}><p className="muted">{agent.data?.voice_enabled

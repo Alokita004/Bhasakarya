@@ -2,6 +2,8 @@
 
 Use the default Firestore database. Store UTC server timestamps as Firestore timestamps and serialize them as RFC 3339. Every business document has `data_origin: synthetic | enterprise` and `schema_version: int`. Mutable records also have `created_at`, `updated_at` and a nonnegative `version` incremented on change. Fields below are required except those marked `?`. References store document IDs as strings. Human display codes are separate fields and can be non-unique across plants. Use normalized lowercase URL-safe slugs for reference data, base64url-safe Firebase UIDs for employees, and server-generated opaque IDs for new workflows. Composite IDs use `~`; constituent IDs exclude that delimiter.
 
+The managed synthetic demo reserves the existing fixture IDs for the three provisioned Firebase Auth users. Their employee document IDs and `auth_uid` values match the verified Firebase UID. Other synthetic employee rows stay inactive in managed mode so historical references remain intact without granting sign-in access. Local fixture files are identical across both seed paths.
+
 | Collection | Document key | Fields and validation |
 | --- | --- | --- |
 | `plants` | `plant_id` | `code, name, active: bool`; unique code. |
@@ -24,7 +26,9 @@ Use the default Firestore database. Store UTC server timestamps as Firestore tim
 | `audit_logs` | `event_id` | `occurred_at, actor_uid, actor_role, plant_id?, action_id?, record_id?, event_type, outcome, request_id, reason_code?, details`; append-only, sanitized, same origin as the action where applicable. |
 | `idempotency_keys` | hash of actor, operation and key | `actor_uid, operation, request_hash, response_status, response_body, expires_at`; store atomically with the transition. Enforce retention beyond the accepted retry window. |
 | `voice_sessions` | `session_id` | `owner_uid, plant_id, context_version, equipment_id?, input_pending: bool, status: active\|closed, expires_at`; store authoritative context and revision, without raw audio. |
-| `voice_tickets` | hash of ticket | `owner_uid, session_id?, plant_id, token_expires_at, expires_at, consumed_at?`; single-use atomic claim. |
+| `voice_admission` | `gateway` | Bounded maps of ticket hashes and active connection leases. Ticket values bind UID, plant, session, context revision, origin and expiration. Lease values bind UID to the ticket hash and lease expiration. The server updates both maps transactionally. |
+| `voice_admission` | `p011-2-2-live-budget` | `attempts`: shared upstream connection-attempt count for the controlled trial. Each successful reservation charges one of five slots before the provider call. |
+| `voice_admission` | `p011-2-4-live-budget` | `attempts`, `recording_open`. The release permits two verification attempts. The reserved third is available only when the operator opens recording. The previous trial counter is retained independently. |
 
 ```mermaid
 erDiagram
@@ -47,7 +51,7 @@ Runtime pending actions include optional `intent` and `receipt` fields. The inpu
 
 `voice_sessions.agent_context` is an optional map maintained by P008.2. It holds `locale`, optional `part_id` and `quantity`, and a bounded list of `evidence` entries containing document ID and revision. The write requires the owner and the current context revision. Equipment correction clears the map. Existing sessions without it load with empty agent context.
 
-P008.3 adds optional `voice_input_id` and `voice_input_expires_at` fields to `voice_sessions`. They bind the input guard to one spoken turn. A compare-and-set release clears that turn's own guard only. The local gateway stores hashed, single-use tickets in the FastAPI process and leaves the planned Firestore `voice_tickets` collection unused. No raw audio or voice transcript is written to a collection.
+P008.3 adds optional `voice_input_id` and `voice_input_expires_at` fields to `voice_sessions`. They bind the input guard to one spoken turn. A compare-and-set release clears that turn's own guard only. P011.2.1 moves ticket claims and connection leases into `voice_admission/gateway`. The document is created on the first live ticket transaction and needs no fixture migration. No raw ticket, Firebase token, audio or voice transcript is written to that document.
 
 P008.4 stores optional server-derived `workflow` on voiced `pending_actions`. It includes `started_at`, `prepared_at`, document IDs, checked warehouse IDs and `completed_at` after a committed record. Approval-wait time can be part of elapsed time. The action transaction writes completion and the actual receipt together. Synthetic seed rows without workflow evidence do not qualify for the highlight.
 

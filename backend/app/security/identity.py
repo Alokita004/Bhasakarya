@@ -5,6 +5,7 @@ from uuid import uuid4
 
 import firebase_admin
 from firebase_admin import auth, credentials
+from firebase_admin import exceptions as firebase_exceptions
 from google.auth.credentials import AnonymousCredentials
 
 from scripts.local_emulators import EmulatorError, Endpoint
@@ -52,15 +53,27 @@ class EmulatorCredentials(credentials.Base):
 
 class FirebaseIdentity:
     def __init__(self, settings):
-        settings.activate_local()
         self.project = settings.project
-        self.app = firebase_admin.initialize_app(EmulatorCredentials(), {"projectId":self.project}, name=uuid4().hex)
-        self.endpoint = Endpoint(9099)
+        if settings.mode == "cloud":
+            settings.validate_cloud()
+            credential = credentials.ApplicationDefault()
+            self.endpoint = None
+        else:
+            settings.activate_local()
+            credential = EmulatorCredentials()
+            self.endpoint = Endpoint(9099)
+        options = {"projectId": self.project}
+        if settings.public_gateway:
+            options["httpTimeout"] = 5
+        self.app = firebase_admin.initialize_app(credential, options, name=uuid4().hex)
 
     def ping(self):
         try:
-            self.endpoint.request("GET", f"/emulator/v1/projects/{self.project}/config")
-        except ValueError as error:
+            if self.endpoint is None:
+                auth.list_users(max_results=1, app=self.app)
+            else:
+                self.endpoint.request("GET", f"/emulator/v1/projects/{self.project}/config")
+        except (ValueError, firebase_exceptions.FirebaseError) as error:
             raise unavailable() from error
 
     def close(self):
@@ -68,16 +81,21 @@ class FirebaseIdentity:
 
     def verify(self, token):
         try:
-            claims = auth.verify_id_token(token, app=self.app)
+            claims = auth.verify_id_token(token, app=self.app, check_revoked=self.endpoint is None)
         except auth.ExpiredIdTokenError as error:
             raise Problem(401, "TOKEN_EXPIRED", "The session token has expired.") from error
-        except (auth.InvalidIdTokenError, ValueError) as error:
+        except (auth.InvalidIdTokenError, auth.RevokedIdTokenError, auth.UserDisabledError,
+                auth.UserNotFoundError, ValueError) as error:
             raise Problem(401, "INVALID_TOKEN", "A valid Firebase ID token is required.") from error
+        except firebase_exceptions.FirebaseError as error:
+            raise unavailable() from error
         if claims.get("aud") != self.project or claims.get("iss") != f"https://securetoken.google.com/{self.project}":
             raise Problem(401, "INVALID_TOKEN", "The token belongs to a different project.")
         uid = claims.get("uid")
         if not isinstance(claims.get("exp"), (int,float)) or claims["exp"] <= datetime.now(timezone.utc).timestamp():
             raise Problem(401, "TOKEN_EXPIRED", "The session token has expired.")
+        if self.endpoint is None:
+            return uid
         try:
             _, result = self.endpoint.request("POST",
                 "/identitytoolkit.googleapis.com/v1/accounts:lookup?key=demo-emulator-key",

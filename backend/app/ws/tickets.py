@@ -1,12 +1,19 @@
-"""Short-lived single-use capabilities for the local WebSocket process."""
+"""Transactional admission for short-lived voice tickets and connection leases."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from secrets import token_urlsafe
 
+from ..db.repository import Store
 from ..errors import Problem
-from ..security.identity import Actor
+from ..security.identity import Actor, load_actor
+
+COLLECTION = 'voice_admission'
+DOCUMENT = 'gateway'
+SESSION_SECONDS = 180
+LEASE_SECONDS = 40
+FINAL_RELEASE_BUDGET = 'p011-2-4-live-budget'
 
 
 @dataclass(frozen=True)
@@ -15,40 +22,127 @@ class Grant:
     plant_id: str
     session_id: str
     context_version: int
-    origin: str
-    expires_at: datetime
-    token_expires_at: datetime
+    lease_id: str
+    lease_expires_at: datetime
+    renewal_deadline: datetime
 
 
 def now():
     return datetime.now(timezone.utc)
 
 
-@dataclass
+def active_entries(entries, current):
+    return {key: value for key, value in entries.items() if value['expires_at'] > current}
+
+
+def save(tx, row, tickets, leases):
+    data = {'tickets': tickets, 'leases': leases}
+    if row is None:
+        tx.create(COLLECTION, DOCUMENT, data)
+    else:
+        tx.update(COLLECTION, DOCUMENT, data)
+
+
+@dataclass(frozen=True)
 class VoiceTickets:
-    grants: dict[str, Grant] = field(default_factory=dict)
-    active: set[str] = field(default_factory=set)
+    store: Store
+    max_active: int
 
     def issue(self, actor, command, origin, token_expiry):
-        current = now()
-        self.grants = {key: grant for key, grant in self.grants.items() if grant.expires_at > current}
-        if len(self.grants) >= 64 or sum(grant.actor.uid == actor.uid for grant in self.grants.values()) >= 3:
-            raise Problem(429, 'VOICE_RATE_LIMIT', 'Wait before requesting another voice ticket.')
-        expires = min(token_expiry, current + timedelta(seconds=30))
-        if expires <= current:
-            raise Problem(401, 'TOKEN_EXPIRED', 'Sign in again to open voice.')
         ticket = token_urlsafe(32)
-        self.grants[sha256(ticket.encode()).hexdigest()] = Grant(actor, command.plant_id, command.session_id,
-            command.context_version, origin, expires, token_expiry)
-        return {'ticket': ticket, 'expires_at': expires}
-
-    def consume(self, ticket, origin):
         key = sha256(ticket.encode()).hexdigest()
-        grant = self.grants.get(key)
-        if grant is None or grant.origin != origin or grant.expires_at <= now():
-            raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice ticket is invalid, expired, or already used.')
-        del self.grants[key]
-        if grant.actor.uid in self.active or len(self.active) >= 6:
+
+        def reserve(tx):
+            current = now()
+            expires = min(token_expiry, current + timedelta(seconds=30))
+            if expires <= current:
+                raise Problem(401, 'TOKEN_EXPIRED', 'Sign in again to open voice.')
+            row = tx.get(COLLECTION, DOCUMENT)
+            state = row or {}
+            tickets = active_entries(state.get('tickets', {}), current)
+            leases = active_entries(state.get('leases', {}), current)
+            if len(tickets) >= 64 or sum(entry['uid'] == actor.uid for entry in tickets.values()) >= 3:
+                raise Problem(429, 'VOICE_RATE_LIMIT', 'Wait before requesting another voice ticket.')
+            tickets[key] = {
+                'uid': actor.uid, 'plant_id': command.plant_id, 'session_id': command.session_id,
+                'context_version': command.context_version, 'origin': origin,
+                'expires_at': expires, 'token_expires_at': token_expiry,
+            }
+            save(tx, row, tickets, leases)
+            return expires
+
+        return {'ticket': ticket, 'expires_at': self.store.atomic(reserve)}
+
+    def consume(self, ticket, origin, expected_uid=None):
+        key = sha256(ticket.encode()).hexdigest()
+
+        def claim(tx):
+            current = now()
+            row = tx.get(COLLECTION, DOCUMENT) or {}
+            tickets = active_entries(row.get('tickets', {}), current)
+            entry = tickets.get(key)
+            if not entry or entry['origin'] != origin or (expected_uid is not None and entry['uid'] != expected_uid):
+                raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice ticket is invalid, expired, or already used.')
+            actor = load_actor(tx, entry['uid'])
+            actor.require_plant(entry['plant_id'])
+            leases = active_entries(row.get('leases', {}), current)
+            del tickets[key]
+            if actor.uid in leases or len(leases) >= self.max_active:
+                save(tx, row, tickets, leases)
+                return None
+            expires = min(entry['token_expires_at'], current + timedelta(seconds=SESSION_SECONDS))
+            renewal_deadline = min(expires, current + timedelta(seconds=LEASE_SECONDS))
+            leases[actor.uid] = {'id': key, 'expires_at': renewal_deadline}
+            save(tx, row, tickets, leases)
+            return Grant(actor, entry['plant_id'], entry['session_id'], entry['context_version'], key,
+                         expires, renewal_deadline)
+
+        grant = self.store.atomic(claim)
+        if grant is None:
             raise Problem(429, 'VOICE_RATE_LIMIT', 'A voice connection is already active or capacity is full.')
-        self.active.add(grant.actor.uid)
         return grant
+
+    def renew(self, grant):
+        def extend(tx):
+            current = now()
+            row = tx.get(COLLECTION, DOCUMENT) or {}
+            leases = active_entries(row.get('leases', {}), current)
+            lease = leases.get(grant.actor.uid)
+            if not lease or lease['id'] != grant.lease_id or grant.lease_expires_at <= current:
+                raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice connection lease is unavailable.')
+            lease['expires_at'] = min(grant.lease_expires_at, current + timedelta(seconds=LEASE_SECONDS))
+            tx.update(COLLECTION, DOCUMENT, {'leases': leases})
+            return lease['expires_at']
+
+        return self.store.atomic(extend)
+
+    def reserve_trial_connection(self, grant):
+        def reserve(tx):
+            row = tx.get(COLLECTION, DOCUMENT) or {}
+            lease = row.get('leases', {}).get(grant.actor.uid)
+            if not lease or lease['id'] != grant.lease_id or lease['expires_at'] <= now():
+                raise Problem(401, 'VOICE_TICKET_INVALID', 'The voice connection lease is unavailable.')
+            budget_id = FINAL_RELEASE_BUDGET
+            budget = tx.get(COLLECTION, budget_id)
+            attempts = budget['attempts'] if budget else 0
+            limit = 3 if budget and budget.get('recording_open') is True else 2
+            if attempts >= limit:
+                raise Problem(429, 'VOICE_TRIAL_LIMIT', 'The controlled live session allowance is exhausted.')
+            if budget is None:
+                tx.create(COLLECTION, budget_id, {'attempts': 1, 'recording_open': False})
+            else:
+                tx.update(COLLECTION, budget_id, {'attempts': attempts + 1})
+
+        self.store.atomic(reserve)
+
+    def release(self, grant):
+        def release_matching(tx):
+            row = tx.get(COLLECTION, DOCUMENT)
+            if row is None or row['leases'].get(grant.actor.uid, {}).get('id') != grant.lease_id:
+                return
+            current = now()
+            leases = active_entries(row['leases'], current)
+            leases.pop(grant.actor.uid, None)
+            save(tx, row, active_entries(row['tickets'], current), leases)
+
+        self.store.atomic(release_matching)

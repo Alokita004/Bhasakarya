@@ -13,9 +13,10 @@ from starlette.exceptions import HTTPException
 
 from .api import commands, reads
 from .config import Settings
-from .dependencies import Services, ServicesDep
+from .dependencies import ActorDep, Services, ServicesDep
 from .errors import Problem, unavailable
 from .models.contracts import Health
+from .public_limits import PublicRequestGuard, RequestLimits
 from .ws import voice
 
 log = logging.getLogger("uvicorn.error.bhashakarya")
@@ -35,16 +36,23 @@ def create_app(settings=None, services=None):
         finally:
             runtime.close()
 
-    app = FastAPI(title=settings.name,version="0.5.0",lifespan=lifespan)
+    api_docs = {} if not settings.public_gateway else {"docs_url": None, "redoc_url": None, "openapi_url": None}
+    app = FastAPI(title=settings.name,version="0.5.0",lifespan=lifespan,**api_docs)
     app.state.settings = settings
+    if settings.public_gateway:
+        app.state.public_limits = RequestLimits()
+        app.add_middleware(PublicRequestGuard, limits=app.state.public_limits)
     app.add_middleware(CORSMiddleware,allow_origins=list(settings.origins),allow_methods=["GET","POST","PATCH","OPTIONS"],
-                       allow_headers=["Authorization","Content-Type","Idempotency-Key"],expose_headers=["X-Request-ID"])
+                       allow_headers=["Authorization","Content-Type","Idempotency-Key"],
+                       expose_headers=["X-Request-ID", "Retry-After"] if settings.public_gateway else ["X-Request-ID"])
 
     def respond(request, problem):
         request_id = getattr(request.state,"request_id",uuid4().hex)
         headers = {"X-Request-ID":request_id}
         if problem.status == 401:
             headers["WWW-Authenticate"] = "Bearer"
+        if problem.status == 429 and settings.public_gateway:
+            headers["Retry-After"] = "60"
         return JSONResponse(problem.envelope(request_id),status_code=problem.status,headers=headers)
 
     @app.middleware("http")
@@ -91,14 +99,19 @@ def create_app(settings=None, services=None):
     def live():
         return {"status":"ok"}
 
-    @app.get("/ready",response_model=Health,responses={503:{"description":"A required dependency is unavailable"}})
-    @app.get("/health/ready",response_model=Health,responses={503:{"description":"A required dependency is unavailable"}})
     def ready(runtime: ServicesDep):
         runtime.store.ping()
         runtime.identity.ping()
         if not runtime.settings.knowledge_path.is_dir():
             raise unavailable()
         return {"status":"ready"}
+
+    def protected_ready(runtime: ServicesDep, actor: ActorDep):
+        return ready(runtime)
+
+    for route in ("/ready", "/health/ready"):
+        app.add_api_route(route, protected_ready if settings.public_gateway else ready, methods=["GET"],
+                          response_model=Health, responses={503:{"description":"A required dependency is unavailable"}})
 
     app.include_router(reads.router,prefix="/api/v1")
     app.include_router(commands.router,prefix="/api/v1")

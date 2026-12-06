@@ -1,5 +1,7 @@
 # Architecture decisions
 
+P010.2 keeps the same business services and contracts behind separate Firebase providers. Local uses loopback Auth and Firestore emulators. The managed demo accepts only the approved project, uses ADC and bundled synthetic knowledge, and keeps AI in mock mode until credentials and deployment are approved separately.
+
 Accepted design decisions for Phase 1. Revisit an entry with a recorded decision when assumptions materially change.
 
 | ID | Decision | Rationale and consequence |
@@ -9,7 +11,7 @@ Accepted design decisions for Phase 1. Revisit an entry with a recorded decision
 | ADR-003 | Model emits typed read/proposal intents | The deck lists a commit tool. Implement that responsibility behind an authenticated user API action so the model cannot execute. |
 | ADR-004 | Firestore transactions and durable idempotency | Prevent oversubscription, make audit/receipt atomic locally, and design future external side effects around reconciliation. |
 | ADR-005 | Versioned knowledge citations with scope checks | Preserve evidence lineage across retrieval providers and prevent stale or unauthorized documents from backing answers. |
-| ADR-006 | Voice gateway with tickets and server-side context revisions | Centralizes policy, allows stream interruption, and prevents stale drafts from surviving asset changes. Browser can recover persisted state after disconnect. |
+| ADR-006 | Voice gateway with shared Firestore admission and server-side context revisions | Atomically consumes single-use tickets across gateway instances, bounds active sockets, and prevents stale drafts from surviving asset changes. The browser can recover persisted application context after disconnect. |
 | ADR-007 | Explicit MVP approval policy | Supervisor is independent from the requester. Use approvals for all transfers, procurement, substitutions and critical work orders. Record restrictions and status visibly. |
 | ADR-008 | Separate demo evidence from operational baselines | Measure the mock flow, then native voice and pilot performance in their actual environments. Keep reference economics illustrative. |
 | ADR-009 | Partial stock can inform procurement | Consolidate eligible source coverage to determine shortfall. Requests do not reserve or move stock. Manual inventory fulfillment remains a separate lifecycle. |

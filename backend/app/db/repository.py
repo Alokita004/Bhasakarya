@@ -15,7 +15,7 @@ Result = TypeVar("Result")
 COLLECTIONS = frozenset("""
 employees plants warehouses equipment parts inventory suppliers supplier_parts equipment_parts compatible_parts
 maintenance_tickets work_orders stock_reservations transfer_requests procurement_requests pending_actions
-knowledge_documents audit_logs idempotency_keys voice_sessions
+knowledge_documents audit_logs idempotency_keys voice_sessions voice_admission
 """.split())
 KEY = re.compile(r"[A-Za-z0-9][A-Za-z0-9_~-]{0,199}")
 
@@ -83,6 +83,9 @@ class FirestoreTransaction(FirestoreReader):
 class FirestoreStore(FirestoreReader):
     @classmethod
     def open(cls, settings):
+        if settings.mode == "cloud":
+            settings.validate_cloud()
+            return cls(firestore.Client(project=settings.project, database="(default)"))
         settings.activate_local()
         return cls(firestore.Client(project=settings.project, credentials=AnonymousCredentials()))
 

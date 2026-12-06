@@ -4,6 +4,8 @@ import asyncio
 import logging
 from base64 import b64decode, b64encode
 from binascii import Error as Base64Error
+from collections import deque
+from contextlib import aclosing
 from dataclasses import replace
 from datetime import datetime, timezone
 from functools import partial
@@ -18,11 +20,12 @@ from pydantic import ValidationError
 from starlette.concurrency import run_in_threadpool
 
 from ..agents.providers import SYSTEM
-from ..agents.tools import AgentTools
+from ..agents.tools import AgentTools, VOICE_CORRECTION
 from ..dependencies import ActorDep, ServicesDep
 from ..errors import Problem
 from ..models.agent import AgentInput
 from ..models.voice import AudioFrame, Barge, Frame, InputStart, Start, VoiceTicketInput, VoiceTicketResult
+from .probe import CorrectionProbeProvider
 from .tickets import now
 
 router = APIRouter()
@@ -31,12 +34,16 @@ MAX_FRAME = 32 * 1024
 RECORD_SECONDS = 60
 RESPONSE_SECONDS = 50
 PCM_CHUNK = 640
+CORRECTION_TRANSCRIPT_SECONDS = 1.25
+INSTANCE_MARKER = uuid4().hex[:12]
 
 
 @router.post('/voice/tickets', status_code=201, response_model=VoiceTicketResult)
 async def voice_ticket(command: VoiceTicketInput, request: Request, response: Response, actor: ActorDep, services: ServicesDep):
-    if services.agent.name != 'gemini_live':
+    if services.agent.name != 'gemini_live' and services.settings.voice_cloud_trial != 'admission':
         raise Problem(503, 'VOICE_UNAVAILABLE', 'Enable the Gemini provider to use native voice.')
+    if not services.settings.voice_allowed(actor.uid):
+        raise Problem(403, 'FORBIDDEN', 'This employee is outside the approved voice trial.')
     origin = request.headers.get('Origin')
     if origin not in services.settings.origins:
         raise Problem(403, 'VOICE_ORIGIN_DENIED', 'This origin cannot open a voice connection.')
@@ -51,7 +58,7 @@ async def voice_ticket(command: VoiceTicketInput, request: Request, response: Re
     except (jwt.InvalidTokenError, ValueError, KeyError, TypeError, OverflowError) as error:
         raise Problem(401, 'INVALID_TOKEN', 'The session token is invalid.') from error
     response.headers['Cache-Control'] = 'no-store'
-    return services.voice_tickets.issue(actor, command, origin, verified_expiry)
+    return await run_in_threadpool(services.voice_tickets.issue, actor, command, origin, verified_expiry)
 
 
 class ProtocolError(Exception):
@@ -98,6 +105,7 @@ async def incoming(channel, session, state, generation, barge_enabled, tools, co
                     raise ProtocolError(1007, 'VOICE_INVALID_AUDIO') from error
                 if not audio or len(audio) % PCM_CHUNK or len(audio) > PCM_CHUNK * 6:
                     raise ProtocolError(1007, 'VOICE_INVALID_AUDIO')
+            log.info('voice_barge_received generation=%d frames=%d', generation, sequence)
             return barge
         if frame.type == 'input.interrupt' and not frame.payload:
             return 'interrupted'
@@ -110,6 +118,7 @@ async def incoming(channel, session, state, generation, barge_enabled, tools, co
                 tools.emit('user_request_received')
             if corrected:
                 tools.emit('corrected_utterance_received')
+                log.info('voice_correction_input_ended generation=%d frames=%d', generation, sequence)
             await session.send_realtime_input(activity_end=types.ActivityEnd())
         elif frame.type == 'audio.in' and not state.is_set():
             chunk = AudioFrame.model_validate(frame.payload)
@@ -128,10 +137,75 @@ async def incoming(channel, session, state, generation, barge_enabled, tools, co
             raise ProtocolError(1007, 'VOICE_INVALID_STATE')
 
 
+async def correction_order(session, tools, retiring):
+    """Keep correction tool calls behind any independently delivered speech evidence."""
+    stream = aiter(session.receive())
+    backlog = deque()
+    pending = None
+
+    async def receive(timeout=None):
+        nonlocal pending
+        if pending is None:
+            pending = asyncio.ensure_future(anext(stream))
+        done, _ = await asyncio.wait({pending}, timeout=timeout)
+        if not done:
+            return None
+        task, pending = pending, None
+        try:
+            message = task.result()
+        except StopAsyncIteration:
+            return None
+        if message.server_content and not retiring.is_set():
+            transcript = message.server_content.input_transcription
+            if transcript and transcript.text:
+                tools.transcript = (tools.transcript + transcript.text)[-2000:]
+        return message
+
+    try:
+        while (message := backlog.popleft() if backlog else await receive()) is not None:
+            calls = message.tool_call.function_calls if message.tool_call else []
+            correction = next((call for call in calls or [] if call.name == VOICE_CORRECTION), None)
+            if correction and tools.needs_correction_transcript(correction.args) and not retiring.is_set():
+                deadline = monotonic() + CORRECTION_TRANSCRIPT_SECONDS
+                cancelled = False
+                for _ in range(12):
+                    remaining = deadline - monotonic()
+                    if remaining <= 0 or retiring.is_set():
+                        break
+                    later = await receive(remaining)
+                    if later is None:
+                        break
+                    backlog.append(later)
+                    content = later.server_content
+                    cancellation = getattr(later, 'tool_call_cancellation', None)
+                    if (later.go_away or (cancellation and correction.id in (cancellation.ids or []))
+                            or (content and content.interrupted)):
+                        cancelled = True
+                        break
+                    if not tools.needs_correction_transcript(correction.args) or (content and content.turn_complete):
+                        break
+                if cancelled:
+                    message = message.model_copy(update={'tool_call': None})
+                log.info('voice_correction_evidence observed=%s cancelled=%s',
+                         not tools.needs_correction_transcript(correction.args), cancelled)
+            yield message
+    finally:
+        if pending is not None:
+            pending.cancel()
+            await asyncio.gather(pending, return_exceptions=True)
+
+
 async def outgoing(channel, session, provider, tools, metadata, input_ended, retiring, barge_enabled, tool_timings):
+    async with aclosing(correction_order(session, tools, retiring)) as messages:
+        return await send_turn_output(channel, messages, session, provider, tools, metadata, input_ended, retiring,
+                                      barge_enabled, tool_timings)
+
+
+async def send_turn_output(channel, messages, session, provider, tools, metadata, input_ended, retiring,
+                           barge_enabled, tool_timings):
     audio_seq = 0
     audio_bytes = 0
-    async for message in session.receive():
+    async for message in messages:
         if message.go_away:
             raise Problem(503, 'VOICE_PROVIDER_RECONNECT', 'The voice provider requested a fresh session.')
         if retiring.is_set():
@@ -149,8 +223,12 @@ async def outgoing(channel, session, provider, tools, metadata, input_ended, ret
 
             async def dispatch(name, args):
                 async with asyncio.timeout(12):
+                    if retiring.is_set():
+                        raise Problem(409, 'STALE_CONTEXT', 'The voice turn was replaced.')
                     began = monotonic()
                     result = await run_in_threadpool(tools.dispatch, name, args)
+                    if retiring.is_set():
+                        raise Problem(409, 'STALE_CONTEXT', 'The voice turn was replaced.')
                     if len(tool_timings) < 12:
                         tool_timings.append(round((monotonic()-began)*1000, 2))
                     if tools.command.context_version != metadata['context_version']:
@@ -166,8 +244,6 @@ async def outgoing(channel, session, provider, tools, metadata, input_ended, ret
             continue
         for speaker, transcript in (('user', content.input_transcription), ('agent', content.output_transcription)):
             if transcript and transcript.text and (speaker == 'user' or input_ended.is_set()):
-                if speaker == 'user':
-                    tools.transcript = (tools.transcript + transcript.text)[-2000:]
                 await channel.send('transcript.final' if transcript.finished else 'transcript.partial',
                                    **metadata, speaker=speaker, text=transcript.text[:1500])
         if content.interrupted:
@@ -211,7 +287,7 @@ async def monitor(tools, state):
             raise Problem(503, 'VOICE_TURN_TIMEOUT', 'The voice turn exceeded its deadline.')
 
 
-async def run_turn(channel, services, grant, start, command, generation, prior=None):
+async def run_turn(channel, services, grant, start, command, generation, prior=None, *, provider=None):
     turn = uuid4()
     input_id = str(turn)
     context_version = grant.context_version
@@ -220,9 +296,10 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
         AgentInput(turn_id=turn, text='Spoken input', context_version=context_version,
                    locale=start.locale, allow_proposal=command.allow_proposal),
         uuid4().hex, external=True, input_id=input_id)
-    provider = services.agent.provider
+    provider = provider or services.agent.provider
     barge_enabled = start.mode == 'barge_in'
     tools.correction_enabled = barge_enabled and generation > 1
+    tools.record_voice_evidence = start.correction_probe is None
     result = None
     tool_timings = []
     if prior:
@@ -253,6 +330,8 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
             instruction += (f" An active {latest['kind']} draft exists for the previous request. Prior part ID: {intent.get('part_id')}; "
                             f"quantity: {intent.get('quantity')}; destination: {intent.get('destination_warehouse_id') or intent.get('warehouse_id')}. "
                             'Check compatibility on the corrected asset. Ask when the replacement part or quantity is ambiguous.')
+        if services.settings.voice_cloud_trial == 'live':
+            await run_in_threadpool(services.voice_tickets.reserve_trial_connection, grant)
         connection_started = monotonic()
         async with services.agent.slots, provider.session(allow_proposal=command.allow_proposal,
                                                            instruction=instruction, audio_input=True,
@@ -260,6 +339,8 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
             connection_ms = round((monotonic()-connection_started)*1000, 2)
             await session.send_realtime_input(activity_start=types.ActivityStart())
             await channel.send('input.ready', **metadata, upstream_open_ms=connection_ms)
+            if prior:
+                log.info('voice_correction_ready generation=%d', generation)
             state = asyncio.Event()
             retiring = asyncio.Event()
             reader = asyncio.create_task(incoming(channel, session, state, generation, barge_enabled, tools, bool(prior)))
@@ -270,8 +351,6 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
             try:
                 done, _ = await asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)
                 result = next(task for task in tasks if task in done).result()
-                for task in done:
-                    task.result()
                 if isinstance(result, Barge):
                     retiring.set()
                     await channel.send('playback.stop', **metadata, reason='speech_detected')
@@ -290,6 +369,9 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
                         if provider_interrupted:
                             await channel.send('provider.interrupted', **metadata,
                                                elapsed_ms=round((asyncio.get_running_loop().time()-began)*1000))
+                else:
+                    for task in done:
+                        task.result()
             finally:
                 for task in tasks:
                     task.cancel()
@@ -304,9 +386,10 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
         if not isinstance(result, Barge):
             await run_in_threadpool(services.contexts.end_voice, grant.session_id, input_id)
     if isinstance(result, Barge):
-        return tools.command.context_version, {'turn_id':input_id, 'evidence':{
+        evidence = {} if start.correction_probe else {
             'playback_stop_ms':result.playback_stop_ms, 'speech_onset_stop_ms':result.speech_onset_stop_ms,
-            'provider_interrupted':provider_interrupted}}
+            'provider_interrupted':provider_interrupted}
+        return tools.command.context_version, {'turn_id': input_id, 'evidence': evidence}
     if result not in {'completed','provider_interrupted'}:
         await channel.send('playback.stop', **metadata, reason=result)
     if tools.events:
@@ -331,27 +414,59 @@ async def run_turn(channel, services, grant, start, command, generation, prior=N
 async def voice_socket(websocket: WebSocket):
     services = websocket.app.state.services
     origin = websocket.headers.get('origin')
-    if origin not in services.settings.origins or services.agent.name != 'gemini_live' or websocket.url.query:
+    diagnostic = services.settings.voice_cloud_trial == 'admission'
+    if origin not in services.settings.origins or (services.agent.name != 'gemini_live' and not diagnostic) or websocket.url.query:
         await websocket.close(1008)
         return
     await websocket.accept()
     channel = Channel(websocket)
     grant = None
     prior = None
+    heartbeat = None
     try:
         async with asyncio.timeout(5):
             frame = await channel.read()
             if frame.type != 'session.start':
                 raise ProtocolError(1008, 'VOICE_AUTH_REQUIRED')
             start = Start.model_validate(frame.payload)
-            grant = services.voice_tickets.consume(start.ticket, origin)
-        remaining = min(180, (grant.token_expires_at - now()).total_seconds())
-        async with asyncio.timeout(remaining):
+            if start.correction_probe and (not diagnostic or start.mode != 'barge_in'):
+                raise ProtocolError(1008, 'VOICE_INVALID_STATE')
+            uid = None
+            if services.settings.mode == 'cloud':
+                if not start.id_token:
+                    raise ProtocolError(1008, 'VOICE_AUTH_REQUIRED')
+                uid = await run_in_threadpool(services.identity.verify, start.id_token)
+                if not services.settings.voice_allowed(uid):
+                    raise Problem(403, 'FORBIDDEN', 'This employee is outside the approved voice trial.')
+            grant = await run_in_threadpool(services.voice_tickets.consume, start.ticket, origin, uid)
+        # Limit the socket to the last confirmed lease, including during a Firestore outage.
+        remaining = max(0, (grant.renewal_deadline - now()).total_seconds() - 5)
+        async with asyncio.timeout(remaining) as lease_timeout:
+            async def maintain_lease(active):
+                while True:
+                    await asyncio.sleep(10)
+                    try:
+                        expires = await run_in_threadpool(services.voice_tickets.renew, active)
+                    except Problem:
+                        lease_timeout.reschedule(asyncio.get_running_loop().time())
+                        return
+                    delay = (expires - now()).total_seconds() - 5
+                    lease_timeout.reschedule(asyncio.get_running_loop().time() + max(0, delay))
+
+            heartbeat = asyncio.create_task(maintain_lease(grant))
             _, context = await run_in_threadpool(partial(services.contexts.current, grant.actor, grant.session_id,
                                                         grant.context_version, allow_expired_input=True))
+            if diagnostic and not start.correction_probe:
+                await channel.send('session.ready', session_id=grant.session_id, context_version=grant.context_version,
+                                   ai_provider='mock', instance=INSTANCE_MARKER)
+                async with asyncio.timeout(45):
+                    await channel.read()
+                await websocket.close(1000)
+                return
             await channel.send('session.ready', session_id=grant.session_id, plant_id=grant.plant_id,
                                context_version=grant.context_version, equipment_id=context['equipment_id'],
-                               mode=start.mode, ai_provider='gemini_live')
+                               mode=start.mode, ai_provider='mock' if diagnostic else 'gemini_live')
+            provider = CorrectionProbeProvider(start.correction_probe) if start.correction_probe else None
             for generation in range(1, 9):
                 if prior:
                     command = InputStart(allow_proposal=command.allow_proposal)
@@ -362,14 +477,15 @@ async def voice_socket(websocket: WebSocket):
                         barge = Barge.model_validate(frame.payload)
                         if barge.generation != generation-1:
                             raise ProtocolError(1007, 'VOICE_INVALID_STATE')
-                        prior = {'evidence': {'playback_stop_ms':barge.playback_stop_ms,
-                                              'speech_onset_stop_ms':barge.speech_onset_stop_ms,'provider_interrupted':False}}
+                        prior = {'evidence': {} if start.correction_probe else {'playback_stop_ms':barge.playback_stop_ms,
+                                                 'speech_onset_stop_ms':barge.speech_onset_stop_ms,'provider_interrupted':False}}
                         command = InputStart(allow_proposal=command.allow_proposal)
                     elif frame.type == 'input.start':
                         command = InputStart.model_validate(frame.payload)
                     else:
                         raise ProtocolError(1007, 'VOICE_INVALID_STATE')
-                revision, prior = await run_turn(channel, services, grant, start, command, generation, prior)
+                revision, prior = await run_turn(channel, services, grant, start, command, generation, prior,
+                                                 provider=provider)
                 grant = replace(grant, context_version=revision)
         await websocket.close(1000)
     except WebSocketDisconnect:
@@ -393,7 +509,15 @@ async def voice_socket(websocket: WebSocket):
         except (WebSocketDisconnect, RuntimeError, TimeoutError, OSError):
             pass
     finally:
+        if heartbeat is not None:
+            heartbeat.cancel()
+            await asyncio.gather(heartbeat, return_exceptions=True)
         if grant:
-            if prior and prior.get('turn_id'):
-                await run_in_threadpool(services.contexts.end_voice, grant.session_id, prior['turn_id'])
-            services.voice_tickets.active.discard(grant.actor.uid)
+            try:
+                if prior and prior.get('turn_id'):
+                    await run_in_threadpool(services.contexts.end_voice, grant.session_id, prior['turn_id'])
+            finally:
+                try:
+                    await run_in_threadpool(services.voice_tickets.release, grant)
+                except Problem as error:
+                    log.warning('voice_lease_release_failed code=%s', error.code)

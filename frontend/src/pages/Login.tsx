@@ -4,6 +4,7 @@ import { Navigate, useLocation } from 'react-router-dom'
 import { Brand, ThemeSwitch } from '../components/layout/Shell'
 import { Badge, Button, ErrorBox, Loading } from '../components/common/ui'
 import { useSession } from '../providers/session'
+import { config } from '../services/config'
 
 const accounts = [
   ['Technician', 'emp-001@bhashakarya.example'],
@@ -28,14 +29,14 @@ export function Login() {
     setBusy(true)
     try { await session.login(email, password) } catch (failure) {
       const code = typeof failure === 'object' && failure !== null && 'code' in failure ? failure.code : ''
-      setError(code === 'auth/network-request-failed' ? 'The local authentication service could not be reached.' :
+      setError(code === 'auth/network-request-failed' ? 'The authentication service could not be reached.' :
         'Sign-in failed. Check your demo email and password.')
     } finally { setBusy(false); setPassword('') }
   }
 
   return <main className="login">
     <section className="login-story" aria-label="About BhashaKarya">
-      <div className="login-brand"><Brand /><Badge>Local demo</Badge></div>
+      <div className="login-brand"><Brand /><Badge>{config.mode === 'local' ? 'Local demo' : 'Cloud demo'}</Badge></div>
       <div className="story-copy"><h1>Speak in your language.<br /><span>Turn knowledge into action.</span></h1>
         <p>Maintenance knowledge, warehouse inventory and authorized operations in one workspace.</p>
         <div className="story-card">
@@ -66,7 +67,8 @@ export function Login() {
           <Button type="submit" variant="gradient" disabled={busy || session.loading}>{busy ? 'Signing in…' : 'Sign in to workspace'} <ArrowUpRight size={17} /></Button>
         </form>
         <Button className="sso" disabled>Google Workspace SSO unavailable</Button>
-        <small className="muted">Use the local demo password from your development setup. Role and plant are verified after sign-in.</small>
+        <small className="muted">{config.mode === 'local' ? 'Use the local demo password from your development setup.' :
+          'Use the credentials provided for your demo account.'} Role and plant are verified after sign-in.</small>
       </div>
     </section>
   </main>

@@ -1,7 +1,7 @@
 import os
 from concurrent.futures import ThreadPoolExecutor
 from copy import deepcopy
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from threading import Lock
 from uuid import uuid4
 
@@ -587,6 +587,86 @@ def test_agent_real_gemini(harness):
         services.agent = original
 
 
+def test_shared_voice_admission(harness, monkeypatch):
+    from types import SimpleNamespace
+
+    from backend.app.ws.tickets import COLLECTION, FINAL_RELEASE_BUDGET, Grant, VoiceTickets
+
+    _, services, _, _ = harness
+    first_store = services.store
+    second_store = first_store
+    if isinstance(first_store, FirestoreStore):
+        second_store = FirestoreStore(firestore.Client(project=services.settings.project,
+            database=first_store.client._database, credentials=AnonymousCredentials()))
+    current = [datetime.now(timezone.utc)]
+    document = 'gateway-admission-test'
+    monkeypatch.setattr('backend.app.ws.tickets.DOCUMENT', document)
+    monkeypatch.setattr('backend.app.ws.tickets.now', lambda: current[0])
+    first = VoiceTickets(first_store, max_active=1)
+    second = VoiceTickets(second_store, max_active=1)
+    actor = load_actor(first_store, T)
+    other = load_actor(first_store, T2)
+    command = SimpleNamespace(plant_id='plant-a', session_id='shared-session-test', context_version=2)
+    origin = 'http://127.0.0.1:5173'
+    token_expires = current[0] + timedelta(minutes=12)
+
+    def issue(gateway, employee=actor):
+        return gateway.issue(employee, command, origin, token_expires)['ticket']
+
+    def code(call, expected):
+        with pytest.raises(Problem) as caught:
+            call()
+        assert caught.value.code == expected
+
+    try:
+        ticket = issue(first)
+        assert ticket not in str(first_store.get(COLLECTION, document))
+        code(lambda: second.consume(ticket, 'https://outside.example'), 'VOICE_TICKET_INVALID')
+        code(lambda: second.consume(ticket, origin, other.uid), 'VOICE_TICKET_INVALID')
+
+        def claim(gateway):
+            try:
+                return gateway.consume(ticket, origin)
+            except Problem as error:
+                return error.code
+
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            claims = list(pool.map(claim, (first, second)))
+        accepted = [item for item in claims if isinstance(item, Grant)]
+        assert len(accepted) <= 1, claims
+        if not accepted:
+            # The emulator can abort both contenders. The same ticket must then work exactly once.
+            assert isinstance(first_store, FirestoreStore) and claims == ['DEPENDENCY_UNAVAILABLE'] * 2
+            accepted.append(second.consume(ticket, origin))
+        assert all(isinstance(item, Grant) or item in ('VOICE_TICKET_INVALID', 'DEPENDENCY_UNAVAILABLE') for item in claims)
+        code(lambda: second.consume(ticket, origin), 'VOICE_TICKET_INVALID')
+        grant = accepted[0]
+        assert grant.session_id == command.session_id and grant.context_version == 2
+        current[0] += timedelta(seconds=10)
+        assert first.renew(grant) > grant.renewal_deadline
+        for _ in range(2):
+            second.reserve_trial_connection(grant)
+        code(lambda: first.reserve_trial_connection(grant), 'VOICE_TRIAL_LIMIT')
+        first_store.atomic(lambda tx: tx.update(COLLECTION, FINAL_RELEASE_BUDGET, {'recording_open': True}))
+        second.reserve_trial_connection(grant)
+        code(lambda: first.reserve_trial_connection(grant), 'VOICE_TRIAL_LIMIT')
+
+        busy = issue(second, other)
+        code(lambda: first.consume(busy, origin), 'VOICE_RATE_LIMIT')
+        code(lambda: second.consume(busy, origin), 'VOICE_TICKET_INVALID')
+        expired_ticket = issue(first)
+        current[0] += timedelta(seconds=181)
+        code(lambda: second.consume(expired_ticket, origin), 'VOICE_TICKET_INVALID')
+        new_grant = second.consume(issue(first), origin)
+        first.release(grant)
+        code(lambda: first.consume(issue(second, other), origin), 'VOICE_RATE_LIMIT')
+        first.release(new_grant)
+        second.release(first.consume(issue(second, other), origin))
+    finally:
+        if second_store is not first_store:
+            second_store.close()
+
+
 def test_native_voice_gateway_ticket_guard_and_pcm(harness):
     import asyncio
     from base64 import b64encode
@@ -760,6 +840,67 @@ def test_voice_action_evidence_quantity_and_ack_projection(harness):
         assert lookup.dispatch('get_request_status',{'record_id':facts['record_id']})['data']['records'][0]['status']=='active'
     finally:
         clock[0]=start_time
+
+
+def test_interrupted_voice_waits_for_independent_transcript(harness):
+    from base64 import b64encode
+    import jwt
+
+    client, services, tokens, _ = harness
+    origin = 'http://127.0.0.1:5173'
+    original_settings, original_verify = services.settings, services.identity.verify
+    services.settings = services.settings.model_copy(update={'voice_cloud_trial': 'admission'})
+    token = tokens[T]
+    if not isinstance(services.store, FirestoreStore):
+        token = jwt.encode({'exp': int(datetime.now(timezone.utc).timestamp()) + 120},
+                           'isolated-voice-probe-key-for-testing', algorithm='HS256')
+        services.identity.verify = lambda candidate: T if candidate == token else original_verify(candidate)
+    headers = {'Authorization': 'Bearer ' + token, 'Origin': origin}
+    try:
+        session_id = open_agent_context(harness)
+        old = propose(harness, session_id=session_id, context_version=0)
+        ticket = client.post(API + '/voice/tickets', headers=headers,
+                             json={'plant_id': 'plant-a', 'session_id': session_id, 'context_version': 0})
+        assert ticket.status_code == 201
+        with client.websocket_connect(API + '/ws/voice', headers={'Origin': origin}) as socket:
+            def send(kind, payload=None):
+                socket.send_json({'v': 1, 'type': kind, 'id': str(uuid4()), 'payload': payload or {}})
+
+            def receive(kind):
+                for _ in range(15):
+                    item = socket.receive_json()
+                    assert item['type'] != 'error', item['payload']['code'] if item['type'] == 'error' else ''
+                    if item['type'] == kind:
+                        return item['payload']
+                pytest.fail(f'Missing {kind}')
+
+            def audio():
+                send('audio.in', {'chunk_seq': 0, 'pcm_b64': b64encode(bytes(640)).decode()})
+                send('input.end')
+
+            send('session.start', {'ticket': ticket.json()['ticket'], 'locale': 'en-IN', 'mode': 'barge_in',
+                                   'correction_probe': {'asset_code': 'C-08', 'quantity': 2}})
+            assert receive('session.ready')['ai_provider'] == 'mock'
+            send('input.start', {'allow_proposal': True})
+            assert receive('input.ready')['generation'] == 1
+            audio()
+            assert receive('audio.out')['generation'] == 1
+            send('input.barge', {'generation': 1, 'playback_stop_ms': 0})
+            assert receive('playback.stop')['generation'] == 1
+            assert receive('input.ready')['generation'] == 2
+            audio()
+            change = receive('context.updated')['context']
+            assert change['equipment_id'] == 'a-c-08' and change['context_version'] == 1
+            assert change['invalidated_ids'] == [old['id']]
+            replacement = receive('action.updated')['action']
+            assert replacement['payload']['equipment_id'] == 'a-c-08'
+            assert receive('turn.completed')['status'] == 'completed'
+        assert services.store.get('voice_sessions', session_id)['agent_context']['quantity'] == 2
+        assert confirm(harness, old).json()['error']['code'] == 'STALE_CONTEXT'
+        assert get(harness, f'/actions/{replacement["id"]}').json()['status'] == 'proposed'
+        assert get(harness, f'/contexts/{session_id}').json()['context_version'] == 1
+    finally:
+        services.settings, services.identity.verify = original_settings, original_verify
 
 
 def test_barge_context_transaction(harness):

@@ -61,7 +61,7 @@ export function Shell() {
           <select aria-label="Plant" value={plant} onChange={event => setPlant(event.target.value)}>
             {profile.plant_ids.map(id => <option key={id} value={id}>{plantLabel(id)}</option>)}
           </select>
-          <Badge>Local Demo</Badge>
+          <Badge>{profile.mode === 'cloud' ? 'Cloud Demo' : 'Local Demo'}</Badge>
           <Link className="top-avatar avatar" to="/settings" aria-label="Employee settings">{initials}</Link>
         </div>
       </header>

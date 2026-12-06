@@ -7326,3 +7326,3579 @@ Do not merely provide commands and explanations.
 Minimize manual intervention while protecting credentials, existing source code and enterprise data.
 
 Begin execution now.
+
+
+---
+
+# P010.1 — Google Cloud Deployment Readiness Audit
+
+## Objective
+
+Perform a comprehensive cloud deployment readiness audit of the existing BhashaKarya application. All planned manual Google Cloud and Firebase foundation setup has been completed.
+
+The goal is to transition from our existing local emulator-based implementation to a secure, cost-efficient, publicly accessible Google Cloud deployment with minimum human coding intervention.
+
+## 1. Confirmed environment
+
+- Workspace: `C:\Users\asus\Downloads\BhashaKarya`
+- Operating system: Windows
+- Shell: PowerShell
+- GCP project name: BhashaKarya
+- GCP project ID: `bhashakarya-hackathon`
+- GCP project number: `13979720422`
+- Google Cloud CLI: 594.0.1
+- Firebase CLI: 15.38.1
+- Firebase web app: BhashaKarya-Web
+- Firebase App ID: `1:13979720422:web:00eadf9767bbb4f442b927`
+- Firebase Hosting site: `bhashakarya-hackathon`
+- Billing: Enabled
+- Application Default Credentials: Configured
+- ADC quota project: `bhashakarya-hackathon`
+- Last observed available GCP credits: ₹24,734.51
+- Monthly budget: ₹5,000, alerts only
+- Budget thresholds: 50%, 90%, 100%
+- Credit expiry: January 2, 2027
+- Git branch: main
+- Git tracking branch: public/main
+- Git working tree: Clean at handover
+- Existing local Firebase emulator project must be preserved.
+
+The hackathon submission is scheduled for December 6, 2026. Prioritize a stable, demonstrable cloud deployment over optional infrastructure complexity.
+
+## 2. Read existing project context
+
+Before implementing anything, inspect:
+
+- AGENTS.md
+- Prompt.md
+- README.md
+- docs/PROGRESS_TRACKER.md
+- Previous implementation reports
+- Application architecture documents
+- Backend source code
+- Frontend source code
+- Firebase configuration
+- Firestore security rules and indexes
+- Environment variable configuration
+- Dataset generation and seeding scripts
+- Gemini Live integration
+- Business action execution services
+- Authentication and authorization implementation
+- Existing automated tests
+- Git configuration and ignore rules
+
+Identify actual implemented functionality rather than assuming all previously planned features are complete.
+
+Preserve all verified local functionality.
+
+## 3. Verify cloud connectivity
+
+Execute read-only verification commands for:
+
+- Google Cloud CLI availability
+- Firebase CLI availability
+- Active authenticated accounts
+- Active GCP project
+- Billing linkage
+- ADC usability
+- Firebase project availability
+- Firebase web application registration
+- Existing Firebase Hosting sites
+- Enabled Google Cloud APIs
+- Existing cloud resources
+- Relevant IAM permissions
+- Git status
+
+Retrieve the Firebase web SDK configuration using the registered application ID.
+
+Never print access tokens, refresh tokens, private credentials, Gemini API keys or ADC file contents.
+
+If gcloud is not available in the Codex terminal, diagnose Windows PATH propagation. Do not reinstall it unnecessarily.
+
+## 4. Existing enabled services
+
+The following relevant APIs were already observed as enabled:
+
+- firebase.googleapis.com
+- firebasehosting.googleapis.com
+- firebaserules.googleapis.com
+- identitytoolkit.googleapis.com
+- securetoken.googleapis.com
+- storage.googleapis.com
+- logging.googleapis.com
+- monitoring.googleapis.com
+- cloudresourcemanager.googleapis.com
+- serviceusage.googleapis.com
+
+The following APIs were not present in the last enabled API listing and require evaluation:
+
+- firestore.googleapis.com
+- run.googleapis.com
+- cloudbuild.googleapis.com
+- artifactregistry.googleapis.com
+- secretmanager.googleapis.com
+- iam.googleapis.com
+- aiplatform.googleapis.com
+- discoveryengine.googleapis.com
+
+Reverify actual API states.
+
+Do not activate additional APIs during this audit.
+
+## 5. Target cloud architecture
+
+Evaluate and prepare the deployment plan for:
+
+1. Firebase Hosting for the React frontend.
+2. Cloud Run for the FastAPI backend.
+3. Firebase Authentication for authenticated employee access.
+4. Managed Cloud Firestore for enterprise business data.
+5. Secret Manager for backend-only Gemini credentials.
+6. Least-privilege runtime service accounts and IAM.
+7. Cloud Build and Artifact Registry for backend deployment.
+8. Cloud Storage for private enterprise knowledge documents.
+9. Managed enterprise search and RAG, subject to cost and compatibility.
+10. Gemini Live integration with real-time audio and interruption handling.
+11. Cloud Logging and Monitoring.
+12. Application-level authorization and transactional business workflows.
+
+Verify current service names, availability, quotas and regional compatibility against official Google documentation.
+
+## 6. Preserve existing application functionality
+
+Ensure the deployment plan preserves:
+
+- Hindi, English and Hinglish interactions.
+- Real-time Gemini Live voice communication.
+- WebSocket-based audio streaming.
+- Grounded enterprise knowledge retrieval.
+- Source citations.
+- Intelligent barge-in.
+- Context correction.
+- Stale pending-action invalidation.
+- Explicit confirmation before business actions.
+- Inventory availability evaluation.
+- Stock reservations.
+- Stock transfer requests.
+- Approved alternative parts.
+- Procurement requests.
+- Maintenance work orders.
+- Supervisor approvals.
+- Role-based and plant-based access controls.
+- Audit logs and actual agent activity.
+- Existing WOW Moment demonstration.
+
+Review the C-07 to C-08 context-correction demonstration and determine what must be preserved in the production deployment.
+
+Distinguish verified functionality from assumptions.
+
+## 7. Local and cloud configuration separation
+
+Design explicit local and cloud execution modes.
+
+Requirements:
+
+- Preserve the existing Firebase emulators.
+- Preserve the local synthetic dataset.
+- Prevent accidental writes to production from local tests.
+- Prevent production from connecting to localhost emulator services.
+- Use separate and validated environment configurations.
+- Use explicit project IDs in deployment commands.
+- Do not overwrite existing firebase.json or other local configuration without assessing the impact.
+- Ensure cloud dataset seeding is idempotent and non-destructive.
+- Identify the correct Firebase Authentication UID and employee mappings.
+
+## 8. Cost control requirements
+
+Treat ₹5,000 as the maximum intended monthly expenditure, not as an enforced spending cap.
+
+The project currently uses Google Cloud free trial credits.
+
+Evaluate:
+
+- Cloud Run minimum instances of zero.
+- A conservative maximum instance count.
+- Appropriate CPU and memory configuration.
+- Bounded Gemini Live session durations.
+- WebSocket timeout and reconnection requirements.
+- Limited synthetic demo data.
+- Small document collections.
+- Build and container image storage costs.
+- Firestore read and write costs.
+- Gemini API token and audio costs.
+- Managed enterprise search costs.
+- Logging volume.
+- Free trial restrictions.
+- Promotional credit eligibility for individual services.
+
+Determine whether the existing Gemini API key belongs to a different billing project without exposing its value.
+
+Do not upgrade the billing account or enable expensive services without explicit approval.
+
+## 9. Security requirements
+
+- Never expose Gemini API keys to the frontend.
+- Never commit ADC credentials or service account keys.
+- Prefer runtime service identities and Secret Manager.
+- Avoid downloading service account JSON keys.
+- Validate Firebase ID tokens on the backend.
+- Enforce employee authorization independently of Gemini.
+- Ensure business actions require validated and current confirmation.
+- Verify idempotency and transaction integrity.
+- Validate WebSocket authentication.
+- Prevent obsolete responses and stale actions after interruption.
+- Review CORS and allowed origins.
+- Check public repository exposure.
+- Scan source code, Git history, configuration, reports, debug logs and documentation for accidentally committed credentials.
+
+A clean Git working tree does not prove that the repository contains no secrets.
+
+Do not automatically rewrite Git history, force-push or publish credentials.
+
+## 10. Deployment priority
+
+Prepare the following implementation sequence:
+
+P010.1 — Readiness audit.
+
+P010.2 — Managed Firestore and Firebase Authentication.
+
+P010.7 — Secret Manager and IAM security.
+
+P011.1 — Deploy FastAPI backend to Cloud Run.
+
+P011.2 — Deploy React frontend to Firebase Hosting.
+
+Perform baseline cloud end-to-end verification.
+
+P010.3 — Private Cloud Storage knowledge integration.
+
+P010.4 — Managed enterprise search and RAG integration, if viable.
+
+P010.5 — Evaluate cloud-native Gemini integration while preserving the working Gemini Live implementation.
+
+P010.6 — External enterprise integrations only where authorized real interfaces and credentials are available.
+
+P011.3 — Complete production end-to-end verification.
+
+P011.4 — GitHub documentation, demo recording and hackathon submission.
+
+Do not allow optional integrations to block the minimum viable cloud deployment.
+
+## 11. Required deliverables
+
+Create or update:
+
+- docs/P010_1_IMPLEMENTATION_REPORT.md
+- docs/GCP_DEPLOYMENT_PLAN.md
+- docs/GCP_SERVICE_MATRIX.md
+- docs/GCP_COST_CONTROL_PLAN.md
+- docs/GCP_IAM_PLAN.md
+- docs/PROGRESS_TRACKER.md
+- Prompt.md
+
+Include:
+
+- Verified current implementation status.
+- Verified cloud resource status.
+- Existing and missing API dependencies.
+- Required configuration changes.
+- Proposed deployment regions and justification.
+- Estimated costs with documented assumptions.
+- Security findings.
+- Blocking issues.
+- Exact implementation sequence.
+- Proposed deployment and rollback commands.
+- Human approval requirements.
+- Acceptance criteria for every deployment phase.
+
+## 12. Execution boundaries
+
+This is a readiness audit, not production deployment.
+
+You may inspect files, execute read-only cloud commands, run appropriate non-destructive local tests and prepare documentation.
+
+Do not:
+
+- Create Firestore databases.
+- Provision additional cloud resources.
+- Enable additional APIs.
+- Modify IAM roles.
+- Deploy applications.
+- Upgrade billing.
+- Push changes to GitHub.
+- Delete or overwrite existing data.
+- Modify unrelated Google Cloud projects.
+
+Request explicit approval before irreversible region selection, billable infrastructure provisioning or security-sensitive changes.
+
+## 13. Final verdict
+
+Return exactly one readiness classification:
+
+- READY FOR P010.2
+- CONDITIONALLY READY FOR P010.2
+- GCP CONFIGURATION BLOCKED
+
+Provide evidence supporting the classification and identify the exact next implementation step.
+
+Complete the audit and documentation before stopping. Do not automatically begin P010.2.
+
+
+---
+
+# P010.2 — Managed Cloud Firestore and Firebase Authentication
+
+## Explicit approval
+
+I approve proceeding with P010.2 within the following boundaries:
+
+- Enable the required Firestore API.
+- Inspect existing Firestore databases before creating anything.
+- If no suitable database exists, create a Firestore Standard edition database in Native mode with database ID `(default)` and location `asia-south1` (Mumbai).
+- I acknowledge that the Firestore database location cannot be changed after creation.
+- Initialize Firebase Authentication with the required email/password provider.
+- Provision only authorized synthetic demonstration accounts.
+- Configure secure and repeatable cloud dataset seeding.
+- Deploy necessary Firestore security rules and indexes after reviewing them.
+- Preserve the existing local application and Firebase emulators.
+
+Do not upgrade billing, modify unrelated projects, grant broad IAM permissions or begin subsequent deployment phases.
+
+## 1. Review existing implementation
+
+Read AGENTS.md, Prompt.md, README.md, docs/PROGRESS_TRACKER.md, the P010.1 implementation report and associated deployment, IAM and cost-control plans.
+
+Inspect the existing:
+
+- Firebase emulator configuration.
+- Firestore data models and collection schemas.
+- Dataset generation scripts.
+- Firestore seeding scripts.
+- Authentication seeding scripts.
+- Firebase Admin SDK initialization.
+- Authentication middleware.
+- Employee UID mapping.
+- Role-based and plant-based authorization.
+- Firestore security rules and indexes.
+- Transactional business services.
+- Backend and frontend environment configuration.
+- Automated tests.
+
+Reuse existing functionality rather than rewriting working implementations unnecessarily.
+
+## 2. Verify target environment
+
+Use only the following cloud project:
+
+- Project ID: `bhashakarya-hackathon`
+- Project number: `13979720422`
+- Firebase web app: `BhashaKarya-Web`
+- Firebase App ID: `1:13979720422:web:00eadf9767bbb4f442b927`
+- Approved database region: `asia-south1`
+- Monthly budget: ₹5,000, alerts only
+- Billing: Existing free trial billing account
+- ADC: Already configured
+
+Verify the active project, billing status, authenticated account and API availability.
+
+Every cloud command must explicitly specify the target project where supported.
+
+Never print credentials or access tokens.
+
+## 3. Provision managed Firestore
+
+Enable the Firestore API:
+
+```powershell
+gcloud services enable firestore.googleapis.com --project=bhashakarya-hackathon
+```
+
+Inspect existing databases:
+
+```powershell
+gcloud firestore databases list --project=bhashakarya-hackathon
+```
+
+If a suitable database already exists, inspect and reuse it.
+
+If no suitable database exists, verify current CLI syntax, regional availability and compatibility before creating the approved database.
+
+The intended creation command is:
+
+```powershell
+gcloud firestore databases create --database="(default)" --location=asia-south1 --type=firestore-native --project=bhashakarya-hackathon
+```
+
+Ensure Standard edition is selected using the supported CLI options or verified defaults.
+
+Do not create another database if the default database already exists but has unexpected properties. Report the conflict and stop.
+
+Verify:
+
+- Database ID.
+- Database mode and edition.
+- Database region.
+- Database readiness.
+- Authentication through ADC.
+- Read and write functionality using a controlled verification record.
+- Appropriate deletion protection.
+
+Do not enable optional paid backup schedules, point-in-time recovery or other advanced services without approval.
+
+## 4. Configure Firebase Authentication
+
+Initialize Firebase Authentication for the existing project using supported official APIs or CLI workflows.
+
+Configure email/password authentication.
+
+Requirements:
+
+- Authorized synthetic demonstration users only.
+- No anonymous authentication.
+- No phone authentication.
+- No unnecessary social identity providers.
+- No public application registration workflow.
+- Strong, unique demo passwords stored securely.
+- No passwords in Git, reports, Prompt.md or terminal output.
+- No false email-verification claims.
+
+Verify whether server-side prevention of public account creation is available under the current Firebase Authentication configuration.
+
+If preventing public account creation requires an Identity Platform upgrade or another billable change, do not perform that upgrade automatically. Report the limitation.
+
+Regardless of account creation settings, enforce backend employee allowlisting so that an authenticated but unauthorized user cannot access enterprise information or business actions.
+
+Removing a frontend signup button alone is not sufficient access control.
+
+## 5. Configure cloud UID mappings
+
+Inspect the relationship between Firebase Authentication users and Firestore employee records.
+
+Ensure that:
+
+- Every authorized demonstration user has a valid cloud Firebase UID.
+- Employee records reference the correct UID.
+- Technician, supervisor and administrator roles are correctly assigned.
+- Plant access restrictions are preserved.
+- Disabled or unauthorized employees cannot execute business actions.
+- Unrecognized Firebase users cannot access enterprise data.
+- Repeated seeding does not create duplicate identities.
+- Existing user passwords are not silently reset.
+- The Gemini model cannot assign or modify user permissions.
+
+Use Firebase Admin SDK through ADC for authorized account provisioning.
+
+Preserve the existing local emulator UID mappings independently.
+
+## 6. Cloud dataset seeding
+
+Adapt existing dataset generation and seeding scripts for explicitly separated local and cloud execution modes.
+
+Inspect and seed the actual implemented collections, including where present:
+
+- Plants
+- Warehouses
+- Equipment
+- Parts
+- Inventory
+- Suppliers
+- Supplier-part relationships
+- Employees
+- Equipment-part relationships
+- Approved alternatives
+- Maintenance history
+- Knowledge document metadata
+- Work orders
+- Stock reservations
+- Transfer requests
+- Procurement requests
+- Approval records
+- Audit logs
+
+Reuse the existing synthetic dataset.
+
+Requirements:
+
+- Explicit cloud execution flag and project ID.
+- Dry-run capability.
+- Deterministic document IDs where appropriate.
+- Idempotent execution.
+- Non-destructive behavior.
+- Referential integrity.
+- No duplicate records.
+- No resetting existing inventory quantities or business transactions during repeated seeding.
+- No deletion of unrelated documents.
+- No production data generated from arbitrary test execution.
+
+Run controlled seeding and verify actual collection counts.
+
+Run the seeding process again to demonstrate that existing business state is not overwritten or duplicated.
+
+Preserve the C-07 and C-08 demonstration scenarios and all relevant inventory relationships.
+
+## 7. Firestore security
+
+Review existing security rules and indexes before deploying them.
+
+Requirements:
+
+- Deny unauthorized access.
+- Prevent direct browser writes to protected business collections.
+- Enforce authorized backend-mediated business operations.
+- Preserve employee role and plant-level restrictions.
+- Prevent users from assigning themselves administrative privileges.
+- Prevent users from altering audit records.
+- Preserve transaction integrity and idempotency.
+- Prevent access to other plants' restricted information.
+- Ensure protected actions remain subject to current user confirmation.
+
+Remember that Firebase Admin SDK server operations bypass Firestore Security Rules. Therefore, backend authorization and appropriate IAM permissions must also be enforced.
+
+Deploy only the necessary reviewed rules and indexes.
+
+Do not overwrite unrelated Firebase configuration.
+
+## 8. Local and cloud environment separation
+
+Implement or refine distinct local and cloud configurations.
+
+Local mode:
+
+- Existing Firebase emulators.
+- Existing local dataset.
+- Existing development project configuration.
+- Existing regression tests.
+
+Cloud mode:
+
+- Project ID `bhashakarya-hackathon`.
+- Managed Firestore.
+- Managed Firebase Authentication.
+- ADC for authorized local development.
+- Runtime service identity for future Cloud Run deployment.
+
+Ensure:
+
+- Cloud mode cannot silently connect to localhost emulator services.
+- Local tests cannot accidentally write to managed Firestore.
+- Production credentials are not stored in the repository.
+- Existing local configuration remains functional.
+- Firebase initialization is explicit and validated.
+- Environment examples contain placeholders instead of secrets.
+
+## 9. Verification and acceptance criteria
+
+Execute and document the following tests:
+
+1. Firestore API enabled.
+2. Correct database ID, region and mode.
+3. Managed Firestore connectivity.
+4. Controlled Firestore read/write verification.
+5. Firebase Authentication provider enabled.
+6. Authorized synthetic technician login.
+7. Authorized supervisor login.
+8. Authorized administrator login.
+9. Invalid credentials rejected.
+10. Unauthorized Firebase user denied enterprise access.
+11. Correct cloud UID-to-employee mappings.
+12. Role-based authorization.
+13. Plant-based authorization.
+14. Referential integrity across seeded collections.
+15. Repeatable and non-destructive seeding.
+16. Correct baseline inventory state.
+17. C-07 and C-08 demonstration data available.
+18. Firestore security rules verification.
+19. Local and cloud configuration isolation.
+20. Existing local regression suite passes.
+21. No sensitive credentials in Git changes.
+
+Do not claim successful verification unless supported by actual test output.
+
+Cloud Run deployment and full browser-based production verification belong to subsequent phases.
+
+## 10. Cost control
+
+Keep provisioning within the approved scope.
+
+- Use only the small existing synthetic dataset.
+- Minimize verification reads and writes.
+- Do not provision unnecessary databases.
+- Do not create paid backup schedules.
+- Do not enable unrelated APIs.
+- Do not upgrade the billing account.
+- Do not activate Vertex AI or Discovery Engine in this phase.
+- Do not deploy Cloud Run.
+- Do not create dedicated compute infrastructure.
+
+Document actual resources created and estimated cost implications.
+
+## 11. Required deliverables
+
+Create or update:
+
+- `docs/P010_2_IMPLEMENTATION_REPORT.md`
+- `docs/GCP_DEPLOYMENT_PLAN.md`
+- `docs/GCP_SERVICE_MATRIX.md`
+- `docs/GCP_COST_CONTROL_PLAN.md`
+- `docs/GCP_IAM_PLAN.md`
+- `docs/PROGRESS_TRACKER.md`
+- `Prompt.md`
+
+Update required source code, configuration templates, tests and seeding scripts.
+
+The implementation report must include:
+
+- Actual cloud resources created or reused.
+- Database configuration.
+- Authentication configuration.
+- UID mapping verification.
+- Collection counts.
+- Seeding verification.
+- Security rules and indexes.
+- Test results.
+- Modified and newly created files.
+- Commands executed.
+- Cost implications.
+- Remaining limitations.
+- Any additional manual approvals required.
+
+Do not include passwords, tokens or other sensitive credentials.
+
+## 12. Execution strategy
+
+Minimize human coding intervention.
+
+Inspect, implement, provision approved resources, execute tests, diagnose failures and correct implementation problems autonomously within the approved scope.
+
+Do not stop merely to provide suggested code when you can safely implement and verify it.
+
+Stop for human approval only when encountering:
+
+- Unexpected database location or configuration.
+- Billing upgrades.
+- Additional unapproved billable infrastructure.
+- Broad or security-sensitive IAM changes.
+- Destructive operations.
+- Unresolved account permissions.
+- Actions outside the approved project.
+
+Do not push changes to GitHub.
+
+## 13. Final verdict
+
+Return exactly one classification:
+
+- READY FOR P010.7
+- CONDITIONALLY READY FOR P010.7
+- P010.2 BLOCKED
+
+Provide actual evidence supporting the classification.
+
+Complete P010.2 and its documentation before stopping. Do not automatically begin P010.7.
+
+
+---
+
+# P010.7 — Secret Manager, Runtime Identity and IAM Security
+
+## Explicit approval
+
+I approve proceeding with P010.7 within the following boundaries:
+
+- Enable the Secret Manager API and IAM API as required.
+- Create or reuse a dedicated BhashaKarya backend runtime service account.
+- Configure narrowly scoped IAM permissions required by the existing backend.
+- Securely store the existing authorized Gemini API key in Google Cloud Secret Manager.
+- Configure the backend for future Cloud Run runtime identity authentication.
+- Verify secret access, runtime permissions and application security.
+- Complete the outstanding fresh-address Firebase signup restriction verification.
+
+Do not deploy Cloud Run or Firebase Hosting during this phase.
+
+Do not upgrade billing, create service account JSON keys, grant broad administrative roles, modify unrelated projects or push changes to GitHub.
+
+## 1. Verified previous implementation status
+
+P010.2 completed with verdict READY FOR P010.7.
+
+Confirmed environment:
+
+- GCP project ID: `bhashakarya-hackathon`
+- Project number: `13979720422`
+- Firestore database ID: `(default)`
+- Firestore region: `asia-south1`
+- Firestore edition: Standard
+- Firestore mode: Native
+- Firestore deletion protection: Enabled
+- Firestore indexes: 10 ready
+- Synthetic documents: 958 verified
+- Repeat seeding: Zero new documents and existing business state preserved
+- Firebase Authentication: Initialized
+- Firebase Auth subtype: IDENTITY_PLATFORM
+- Server-side signup restriction: Enabled
+- Technician, Supervisor and Administrator authentication: Passed
+- UID-to-employee mapping: Verified
+- Unauthorized Firebase user rejection: Passed
+- Direct Firebase client reads and writes: Denied
+- Python tests: 88 passed, 10 opt-in skips
+- Frontend tests: 11 passed
+- Production frontend build: Passed
+- Gitleaks scan of pending changes: Passed
+- Local emulators: Preserved
+- Monthly GCP budget: ₹5,000, alerts only
+- Google Cloud free trial credits: Available
+- GitHub push: Not performed
+
+Reverify relevant facts rather than relying exclusively on this summary.
+
+## 2. Read project context
+
+Inspect:
+
+- AGENTS.md
+- Prompt.md
+- README.md
+- docs/PROGRESS_TRACKER.md
+- docs/P010_1_IMPLEMENTATION_REPORT.md
+- docs/P010_2_IMPLEMENTATION_REPORT.md
+- docs/GCP_DEPLOYMENT_PLAN.md
+- docs/GCP_IAM_PLAN.md
+- docs/GCP_SERVICE_MATRIX.md
+- docs/GCP_COST_CONTROL_PLAN.md
+- Backend Firebase initialization.
+- Gemini Live gateway implementation.
+- Existing environment configuration.
+- Authentication and authorization middleware.
+- Business action execution services.
+- WebSocket authentication.
+- Existing tests.
+- Git ignore rules and repository history.
+
+Preserve verified application functionality.
+
+Do not unnecessarily rewrite working business logic.
+
+## 3. Verify project and existing IAM state
+
+Use only `bhashakarya-hackathon`.
+
+Verify:
+
+- Active authenticated Google account.
+- Active Google Cloud project.
+- Billing linkage.
+- ADC usability.
+- Enabled APIs.
+- Existing service accounts.
+- Existing IAM bindings.
+- Existing Secret Manager resources.
+- Applicable organization policies.
+- Existing backend permission requirements.
+
+Record a sanitized baseline of relevant IAM bindings before making changes.
+
+Do not change unrelated IAM bindings or existing service agent permissions.
+
+## 4. Enable required APIs
+
+Enable only APIs necessary for this phase, after checking current state.
+
+Intended command:
+
+```powershell
+gcloud services enable secretmanager.googleapis.com iam.googleapis.com --project=bhashakarya-hackathon
+```
+
+Do not enable Cloud Run, Cloud Build, Artifact Registry, Vertex AI or Discovery Engine merely in anticipation of later phases.
+
+Verify API activation.
+
+## 5. Dedicated backend runtime identity
+
+Inspect existing service accounts before creating another.
+
+Proposed service account ID:
+
+`bhashakarya-backend`
+
+Expected service account email:
+
+`bhashakarya-backend@bhashakarya-hackathon.iam.gserviceaccount.com`
+
+If an appropriate identity does not exist, create it using supported Google Cloud CLI commands.
+
+Intended command:
+
+```powershell
+gcloud iam service-accounts create bhashakarya-backend --display-name="BhashaKarya Backend Runtime" --project=bhashakarya-hackathon
+```
+
+Requirements:
+
+- Dedicated application runtime identity.
+- No Owner role.
+- No Editor role.
+- No project-wide Firebase Admin role.
+- No Secret Manager Admin role.
+- No IAM Admin role.
+- No downloaded service account keys.
+- No unnecessary impersonation permissions.
+- No public access to service account credentials.
+- No long-lived credentials.
+
+Use the Cloud Run attached service identity in the future production deployment.
+
+Do not create or deploy Cloud Run during this phase.
+
+## 6. Least-privilege IAM configuration
+
+Inspect actual backend operations before granting permissions.
+
+Evaluate the following proposed permissions.
+
+### Managed Firestore
+
+Use `roles/datastore.user` if required for existing application document reads, writes and transactions.
+
+Apply database-scoped IAM where supported and compatible.
+
+If broader project-level binding is necessary, document why and identify its security implications.
+
+The runtime account must not be able to administer, delete or recreate Firestore databases or indexes.
+
+### Firebase Authentication
+
+Evaluate whether the backend requires Firebase Authentication user lookups or revocation checks.
+
+Use `roles/firebaseauth.viewer` or a narrower supported permission set only if required.
+
+Do not grant Firebase Authentication Admin solely for validating ID tokens.
+
+Do not allow the runtime identity to create users, change authentication configuration or assign custom claims unless an existing required business feature demonstrably needs this.
+
+Administrative synthetic user provisioning must remain separate from normal application runtime access.
+
+### Secret Manager
+
+Grant `roles/secretmanager.secretAccessor` only on the specific Gemini API secret used by the backend.
+
+Do not grant project-wide secret access.
+
+### Deployment identity
+
+Prepare the minimum permissions needed to attach the runtime service account to Cloud Run in P011.1.
+
+If necessary, grant the approved deployment principal `roles/iam.serviceAccountUser` on this specific service account.
+
+Do not grant project-wide Service Account User or Service Account Token Creator permissions.
+
+If runtime impersonation testing requires additional privileges, report the requirement and request approval before granting it.
+
+### Logging
+
+Assess whether explicit logging permissions are necessary.
+
+Prefer normal Cloud Run stdout/stderr logging where sufficient.
+
+Do not grant additional logging permissions without a demonstrated application requirement.
+
+Document the final permissions matrix, resource scopes, justification and associated risks.
+
+## 7. Secure Gemini API key management
+
+Identify the actual existing Gemini configuration used by the working BhashaKarya backend.
+
+Determine:
+
+- Actual environment variable name.
+- Gemini SDK initialization method.
+- Existing Gemini Live model configuration.
+- Existing API key source.
+- Whether its owning project and billing association can be verified safely.
+- Whether the current credential remains valid.
+
+Do not print or expose the key.
+
+Do not assume that the Gemini API key belongs to `bhashakarya-hackathon`.
+
+Do not assume that Google Cloud free trial credits cover Gemini Developer API usage.
+
+If the key belongs to another project, preserve the working authorized key only if that use is permitted and document the billing implications.
+
+Do not automatically create a replacement API key or switch Gemini providers.
+
+Proposed Secret Manager secret ID:
+
+`bhashakarya-gemini-api-key`
+
+Check whether the secret already exists.
+
+Create or update it securely only when required.
+
+Requirements:
+
+- Never include the key in command-line arguments.
+- Never expose the key in PowerShell history.
+- Never print the secret payload.
+- Never paste the key into Prompt.md.
+- Never include the key in generated documentation.
+- Never store the key in frontend Vite variables.
+- Never place credentials in container images.
+- Never upload credential-containing files to GitHub.
+- Preserve the existing working local credential configuration.
+- Avoid plaintext temporary files where secure in-memory handling is supported.
+
+Use a secure SDK-based or stdin-based transfer mechanism from the existing authorized local secret source.
+
+If a temporary file is unavoidable, obtain approval before creating it and use a protected location outside the repository.
+
+Do not alter the local source credential unnecessarily.
+
+Grant the backend runtime service account access to this specific secret.
+
+Record only:
+
+- Secret resource ID.
+- Secret version number.
+- Secret replication configuration.
+- Secret enabled status.
+- Authorized runtime identity.
+- Verification result.
+
+Never record the secret value.
+
+## 8. Backend credential configuration
+
+Implement or refine secure local and cloud credential loading.
+
+### Local mode
+
+- Existing `.env` or authorized local secret configuration.
+- Existing Firebase emulators.
+- Existing Gemini Live functionality.
+- Local development ADC where required.
+- Existing tests remain operational.
+
+### Cloud mode
+
+- Attached runtime service account.
+- Managed Firestore.
+- Managed Firebase Authentication.
+- Gemini secret supplied through Cloud Run Secret Manager integration.
+- No developer ADC file copied into the runtime environment.
+- No service account JSON key.
+- No production secrets inside the source repository or image.
+
+For future Cloud Run deployment, prepare the required secret environment variable mapping using the actual backend environment variable name and a verified secret version.
+
+Prefer an explicitly selected secret version for reproducible deployment.
+
+Do not deploy the service yet.
+
+Ensure the backend fails securely if required credentials are unavailable.
+
+Ensure errors and diagnostic logging do not expose credentials.
+
+## 9. Close outstanding P010.2 verification gap
+
+P010.2 verified the server-side signup restriction configuration but tested a previously existing email address.
+
+Use a fresh synthetic email address to test direct public signup through the Firebase client authentication interface.
+
+Acceptance criteria:
+
+- Public account creation is rejected because signup is disabled.
+- Rejection is not merely caused by an existing email address.
+- No unauthorized account is created.
+- The rejection reason is documented.
+- Existing authorized demo users remain functional.
+- Backend employee allowlisting remains mandatory.
+
+Use an isolated synthetic test identity.
+
+If signup unexpectedly succeeds, verify that the unenrolled account cannot access enterprise data, and clean up only the test identity under this approval.
+
+Do not modify existing demo user accounts.
+
+Review Identity Platform pricing and document the current authentication configuration.
+
+Do not disable the verified signup restriction or downgrade authentication solely for speculative cost savings.
+
+## 10. Security and runtime permission verification
+
+Execute safe verification tests for:
+
+1. Required APIs enabled.
+2. Dedicated service account exists.
+3. Service account identity is correct.
+4. No user-managed service account keys created.
+5. Intended Firestore permissions configured.
+6. Unnecessary administrative roles absent.
+7. Firebase Authentication permissions appropriately restricted.
+8. Gemini secret exists and has an enabled version.
+9. Secret access scoped to the intended runtime service account.
+10. Secret value absent from terminal output and repository.
+11. Correct cloud credential-loading configuration.
+12. Local credential-loading configuration preserved.
+13. Firebase token validation.
+14. Employee authorization.
+15. Role and plant authorization.
+16. Unauthorized account rejection.
+17. Fresh-address public signup rejection.
+18. Local regression tests.
+19. Production frontend build.
+20. Secret scanning of changed files and relevant repository history.
+
+Use read-only IAM policy inspection and supported permission-analysis tools where possible.
+
+Do not claim successful runtime service account authentication merely because an IAM binding exists.
+
+If actual runtime access cannot be exercised without deploying Cloud Run or granting additional impersonation privileges, explicitly mark that test as pending for P011.1.
+
+Do not create a temporary paid compute service to perform this test.
+
+## 11. Preserve application behavior
+
+Verify that security changes do not break:
+
+- Gemini Live voice communication.
+- Hindi, English and Hinglish interactions.
+- Intelligent barge-in.
+- Context correction.
+- Pending action invalidation.
+- Explicit business action confirmation.
+- Inventory reservations.
+- Stock transfer requests.
+- Procurement requests.
+- Maintenance work orders.
+- Supervisor approval workflows.
+- Audit logs.
+- Live agent activity.
+- C-07 to C-08 WOW Moment.
+
+Do not initiate uncontrolled business transactions against cloud demo fixtures during security testing.
+
+Preserve production dataset integrity.
+
+## 12. Cost control
+
+Stay within the approved ₹5,000 intended monthly budget.
+
+Use:
+
+- One dedicated runtime service account.
+- One required Gemini API secret unless additional existing secrets are essential.
+- Minimal secret versions.
+- Minimal verification requests.
+- No additional compute infrastructure.
+- No unnecessary secret rotation schedules.
+- No unrelated paid features.
+- No billing upgrades.
+
+Verify current Secret Manager pricing and free allowances against official Google documentation.
+
+Report potential charges without claiming that budget alerts enforce a spending cap.
+
+## 13. Prepare P011.1 deployment inputs
+
+Prepare, but do not execute, the Cloud Run deployment configuration.
+
+Include:
+
+- Proposed Cloud Run service name.
+- Proposed Mumbai region `asia-south1`, subject to availability.
+- Runtime service account.
+- Secret environment variable mapping.
+- Managed Firestore project and database configuration.
+- Firebase Authentication project configuration.
+- Production environment variables.
+- CORS configuration.
+- Health and readiness endpoints.
+- WebSocket support requirements.
+- Session duration and timeout requirements.
+- Minimum instances: 0.
+- Conservative maximum instances.
+- CPU and memory recommendations.
+- Build context and Dockerfile requirements.
+- Proposed deployment command.
+- Public invocation and application authentication requirements.
+- Deployment and rollback strategy.
+
+Do not enable public invocation in this phase.
+
+Do not deploy any service.
+
+## 14. Required deliverables
+
+Create or update:
+
+- `docs/P010_7_IMPLEMENTATION_REPORT.md`
+- `docs/GCP_IAM_PLAN.md`
+- `docs/GCP_DEPLOYMENT_PLAN.md`
+- `docs/GCP_SERVICE_MATRIX.md`
+- `docs/GCP_COST_CONTROL_PLAN.md`
+- `docs/PROGRESS_TRACKER.md`
+- `Prompt.md`
+
+Create or update source files, deployment configuration templates and automated tests as necessary.
+
+Include:
+
+- Verified previous implementation state.
+- Resources created or reused.
+- APIs enabled.
+- Service account identity.
+- Exact IAM roles and resource scopes.
+- Security justification for every permission.
+- Secret metadata without secret values.
+- Secret verification methodology.
+- Gemini credential billing-project findings.
+- Fresh-address signup test results.
+- Regression results.
+- Secret scanning results.
+- Files modified.
+- Actual commands executed, sanitized.
+- Costs and limitations.
+- Rollback instructions for newly created IAM bindings and resources.
+- P011.1 deployment prerequisites.
+
+## 15. Execution boundaries
+
+Minimize human coding intervention.
+
+Implement, configure, verify and correct errors autonomously within the approved scope.
+
+Stop for explicit human approval if encountering:
+
+- Unapproved IAM privilege escalation.
+- Billing upgrade.
+- Additional billable infrastructure.
+- Cross-project credential migration.
+- API key rotation or replacement.
+- Unexpected service account permissions.
+- Destructive operations.
+- Credential exposure.
+- Organization policy restrictions.
+- Unresolved security failures.
+
+Do not push changes to GitHub.
+
+Do not deploy Cloud Run or Firebase Hosting.
+
+Do not automatically begin the next implementation phase.
+
+## 16. Final verdict
+
+Return exactly one classification:
+
+- READY FOR P011.1
+- CONDITIONALLY READY FOR P011.1
+- P010.7 BLOCKED
+
+Provide actual verification evidence, remaining limitations, required approvals and the exact next deployment step.
+
+Complete P010.7 and its documentation before stopping.
+
+
+---
+
+# P011.1 — Secure FastAPI Backend Deployment to Google Cloud Run
+
+## Explicit approval
+
+I approve proceeding with P011.1 within the following scope:
+
+- Enable Cloud Run, Cloud Build and Artifact Registry APIs as required.
+- Create or reuse the necessary regional container repository.
+- Build the existing BhashaKarya FastAPI application into a secure container.
+- Deploy a private, mock-first Cloud Run service named `bhashakarya-api` in Mumbai (`asia-south1`).
+- Attach the dedicated keyless runtime service account created in P010.7.
+- Configure managed Firestore and Firebase Authentication connectivity.
+- Configure Secret Manager integration using `bhashakarya-gemini-api-key:1`.
+- Verify actual runtime identity access.
+- Execute controlled authenticated backend smoke tests.
+- Diagnose and correct deployment issues within the approved scope.
+- Prepare the backend for subsequent real Gemini Live and Firebase Hosting integration.
+
+I approve the limited Cloud Build, Artifact Registry and Cloud Run resource consumption necessary for this private deployment.
+
+Public invocation, unrestricted Gemini API traffic, billing upgrades, credential migration, broad IAM changes, Firebase Hosting deployment and GitHub pushes are not approved during this phase.
+
+## 1. Confirmed implementation baseline
+
+P010.7 returned CONDITIONALLY READY FOR P011.1.
+
+Verified previous implementation summary:
+
+- GCP project: `bhashakarya-hackathon`
+- Project number: `13979720422`
+- Firebase web app: BhashaKarya-Web
+- Firebase App ID: `1:13979720422:web:00eadf9767bbb4f442b927`
+- Managed Firestore database: `(default)`
+- Firestore region: `asia-south1`
+- Firestore Standard Native mode
+- Database deletion protection enabled
+- 10 Firestore indexes ready
+- 958 synthetic documents verified
+- Repeat seeding non-destructive
+- Firebase Authentication initialized
+- Identity Platform subtype
+- Technician, Supervisor and Administrator authentication verified
+- UID-to-employee mapping verified
+- Role-based and plant-based access verified
+- Fresh-address public signup rejected with ADMIN_ONLY_OPERATION
+- Dedicated keyless backend runtime service account created
+- Firestore access scoped to the default database
+- Firebase Authentication access restricted to required user lookup
+- Gemini API key stored in enabled Secret Manager version `bhashakarya-gemini-api-key:1`
+- Secret direct access binding restricted to the backend runtime account
+- 92 Python tests passed
+- 11 frontend tests passed
+- Production frontend build passed
+- Live Edge C-07 to C-08 correction and WOW receipt test passed
+- Gitleaks scan of pending changes and Git history passed
+- Local emulators preserved
+- Monthly intended spending budget: ₹5,000
+- No Cloud Run deployment performed yet
+- No Firebase Hosting deployment performed yet
+- No GitHub push performed
+
+Remaining conditions:
+
+1. Actual runtime service account access must be verified inside Cloud Run.
+2. Gemini API key ownership and billing attribution remain unverified.
+3. Public Cloud Run invocation remains unapproved.
+4. Paid Gemini API traffic remains unapproved.
+
+Reverify the relevant implementation and infrastructure facts.
+
+## 2. Inspect project context
+
+Before making changes, read:
+
+- AGENTS.md
+- Prompt.md
+- README.md
+- docs/PROGRESS_TRACKER.md
+- docs/P010_1_IMPLEMENTATION_REPORT.md
+- docs/P010_2_IMPLEMENTATION_REPORT.md
+- docs/P010_7_IMPLEMENTATION_REPORT.md
+- docs/GCP_DEPLOYMENT_PLAN.md
+- docs/GCP_IAM_PLAN.md
+- docs/GCP_COST_CONTROL_PLAN.md
+- docs/GCP_SERVICE_MATRIX.md
+
+Inspect actual backend source files, application entry point, dependencies, environment configuration, Firebase initialization, Gemini Live gateway, WebSocket handlers, business services and test infrastructure.
+
+Identify the actual Docker build requirements.
+
+Do not assume filenames, Python module paths, environment variable names or API routes.
+
+Preserve existing verified application functionality.
+
+## 3. Verify deployment prerequisites
+
+Verify:
+
+- Google Cloud CLI availability.
+- Correct authenticated account.
+- Correct GCP project.
+- Billing enabled.
+- Existing free trial status.
+- API availability.
+- Existing Cloud Run services.
+- Existing Artifact Registry repositories.
+- Existing Cloud Build configuration.
+- Runtime service account identity.
+- IAM permissions.
+- Secret Manager metadata.
+- Secret version status.
+- Existing managed Firestore database.
+- Firebase Authentication connectivity.
+- Organization and project policies.
+- Git status.
+
+Use explicit project IDs for every supported cloud command.
+
+Do not print secret values, OAuth tokens or credential files.
+
+## 4. Enable required APIs
+
+Check existing enabled services and enable only required missing APIs.
+
+Expected APIs:
+
+- run.googleapis.com
+- cloudbuild.googleapis.com
+- artifactregistry.googleapis.com
+
+Enable these using explicit project-scoped commands.
+
+Do not automatically enable Vertex AI, Discovery Engine or unrelated services.
+
+If additional APIs are required, document the actual dependency before enabling them and obtain approval for any significant expansion of scope.
+
+## 5. Cloud Build and Artifact Registry
+
+Inspect whether appropriate regional repositories already exist.
+
+Use an existing suitable repository where possible.
+
+Otherwise, create or allow Cloud Run source deployment to create the required regional Artifact Registry repository in Mumbai.
+
+Verify the actual Cloud Build execution identity and required permissions.
+
+Use the minimum supported build permissions.
+
+Do not grant broad Editor or Owner roles to build identities.
+
+Do not grant unnecessary project-wide Service Account Token Creator roles.
+
+If the current deployment principal or Cloud Build identity lacks permissions, identify the exact required permissions and propose the narrowest suitable binding.
+
+Any previously unapproved IAM changes must be presented for approval before application.
+
+Keep container image retention and build storage costs controlled.
+
+## 6. Prepare production backend container
+
+Inspect existing Dockerfiles and deployment files.
+
+Create or refine the backend Dockerfile as necessary.
+
+Requirements:
+
+- Use the project's compatible Python version.
+- Install only required runtime dependencies.
+- Use reproducible dependency versions where practical.
+- Start the actual FastAPI application.
+- Bind to `0.0.0.0`.
+- Respect the Cloud Run `PORT` environment variable.
+- Support HTTP and WebSocket connections.
+- Avoid unnecessary development dependencies.
+- Prefer a non-root runtime user where compatible.
+- Preserve application health and readiness endpoints.
+- Support clean shutdown.
+- Avoid logging sensitive credentials.
+
+Create appropriate `.dockerignore` and `.gcloudignore` configuration.
+
+Exclude:
+
+- `.env` files containing credentials.
+- ADC credential files.
+- Service account JSON keys.
+- Gemini API keys.
+- Virtual environments.
+- node_modules.
+- Git history.
+- Debug logs.
+- Local Firebase emulator data.
+- Temporary files.
+- Development credentials.
+- Unnecessary archives and test artifacts.
+
+Include only the runtime source files, dependency definitions and required sanitized knowledge assets.
+
+Do not upload secret-containing source files into Cloud Build.
+
+Inspect the actual upload manifest before the first build.
+
+## 7. Production configuration
+
+Implement or refine explicit cloud backend configuration.
+
+Cloud environment:
+
+- Google Cloud project: `bhashakarya-hackathon`
+- Firestore database: `(default)`
+- Firebase Authentication project: `bhashakarya-hackathon`
+- Runtime authentication: Attached Cloud Run service account
+- Deployment region: `asia-south1`
+- AI provider mode: Mock initially
+- Gemini secret version: `bhashakarya-gemini-api-key:1`
+
+Use actual existing configuration variable names.
+
+Do not invent environment variable names that the application does not consume.
+
+Ensure cloud execution cannot connect to localhost Firebase emulators.
+
+Do not set GOOGLE_APPLICATION_CREDENTIALS to a local credentials file.
+
+Do not copy developer ADC files into the container.
+
+Preserve local emulator configuration and working local Gemini Live behavior.
+
+## 8. Private mock-first deployment
+
+Deploy the existing FastAPI application as:
+
+- Service name: `bhashakarya-api`
+- Region: `asia-south1`
+- Project: `bhashakarya-hackathon`
+- Authentication: Cloud Run IAM authentication required
+- Runtime service account: Actual dedicated identity from P010.7
+- Minimum instances: 0
+- Maximum instances: 2
+- CPU: 1 vCPU initially
+- Memory: 512 MiB initially
+- Concurrency: 10 initially
+- Request timeout: 900 seconds initially
+- Billing mode: Request-based where supported and compatible
+- Gemini provider: Mock
+- Secret mapping: Existing backend secret environment variable mapped to `bhashakarya-gemini-api-key:1`
+
+Validate current Google Cloud CLI syntax before executing deployment.
+
+Use `--no-allow-unauthenticated` or the supported equivalent configuration.
+
+Do not disable Cloud Run's invoker IAM check.
+
+Do not grant allUsers or allAuthenticatedUsers access.
+
+Use the verified dedicated service account rather than an unrelated default service account.
+
+If resource settings are insufficient, use the smallest justified adjustment and document the expected cost impact.
+
+Never silently deploy a real Gemini provider configuration.
+
+Mock mode must be explicit and fail safely if configuration is invalid.
+
+## 9. Verify actual Cloud Run runtime identity
+
+After deployment, verify the actual running revision.
+
+Record:
+
+- Cloud Run service URL.
+- Region.
+- Service revision.
+- Container image digest.
+- Runtime service account.
+- CPU and memory.
+- Scaling configuration.
+- Request timeout.
+- Concurrency.
+- Authentication configuration.
+- Secret version mapping.
+- Deployment readiness.
+- Build status.
+
+Use supported authenticated private-service testing methods.
+
+Do not print identity tokens.
+
+Where supported, use the existing authorized deployer account or an approved narrowly scoped invoker identity.
+
+Prove that the running application can:
+
+1. Initialize using the attached runtime identity.
+2. Connect to managed Firestore.
+3. Read known synthetic records.
+4. Perform an isolated and controlled Firestore write if necessary.
+5. Verify Firebase ID tokens.
+6. Perform required Firebase Authentication user lookups.
+7. Access the configured Gemini secret without exposing its value.
+8. Reject unauthorized operations.
+
+Do not treat IAM policy inspection alone as proof of actual runtime access.
+
+Do not create a permanent public diagnostic endpoint for accessing secret or credential information.
+
+Do not return secret values, hashes, token contents or service account access tokens from diagnostic endpoints.
+
+If a temporary diagnostic implementation is required, keep it private, protect it with appropriate authorization and remove or disable it before finalizing the revision.
+
+## 10. Private API verification
+
+Inspect the actual API routes.
+
+Test applicable endpoints for:
+
+- Health.
+- Readiness.
+- Authenticated current-user lookup.
+- Dashboard.
+- Equipment details.
+- Maintenance history.
+- Inventory availability.
+- Enterprise knowledge retrieval.
+- Approved alternative parts.
+- Work-order and request retrieval.
+- Supervisor authorization.
+- Unauthorized employee rejection.
+- Cross-plant access rejection.
+
+Use existing synthetic demonstration accounts.
+
+Verify that both Cloud Run infrastructure authentication and application-level Firebase Authentication are handled correctly during private testing.
+
+Never bypass application authentication merely because Cloud Run is private.
+
+Use supported separate authentication headers where necessary.
+
+Verify:
+
+- Unauthenticated requests are denied at the Cloud Run boundary.
+- Infrastructure-authenticated but application-unauthenticated requests cannot access protected business data.
+- Authorized application users receive the correct data.
+- Invalid Firebase ID tokens are rejected.
+- Unenrolled Firebase users are rejected.
+- Incorrect roles and plant permissions are rejected.
+
+Health endpoints may expose only minimal operational status.
+
+## 11. Mock-first agent verification
+
+Verify the application starts and operates with the mock AI provider.
+
+Test the applicable agent and WebSocket protocols without issuing paid Gemini API requests.
+
+Preserve:
+
+- Authenticated session initialization.
+- Audio and text message handling.
+- Agent event delivery.
+- Pending action preparation.
+- Explicit confirmation requirements.
+- Context correction.
+- Stale pending-action invalidation.
+- Idempotency.
+- Business authorization.
+- Session cleanup.
+- Reconnection behavior.
+
+Use controlled test fixtures.
+
+Do not mutate baseline C-07 or C-08 demonstration inventory.
+
+Prefer dry-run action verification or isolated synthetic verification records.
+
+If a test requires a real business transaction, ensure it cannot disrupt the existing demonstration scenario and document the resulting state.
+
+Do not claim mock-agent results as real Gemini Live results.
+
+## 12. WebSocket and session deployment readiness
+
+Cloud Run must support the existing real-time voice architecture.
+
+Inspect:
+
+- WebSocket connection implementation.
+- Authentication flow.
+- Session lifetime.
+- Audio buffering.
+- Concurrent connection handling.
+- Context storage.
+- Barge-in implementation.
+- Pending-action state.
+- Reconnection behavior.
+- Request timeout compatibility.
+- Multi-instance behavior.
+
+Ensure correctness does not depend on every reconnect reaching the same instance.
+
+Document which session state is persisted and which is process-local.
+
+Ensure stale context and pending actions cannot become valid again after reconnecting.
+
+Use bounded session durations and idle-session cleanup.
+
+Do not introduce expensive always-running instances merely to simplify session management.
+
+Identify any remaining limitations that must be resolved before public voice deployment.
+
+## 13. Gemini API ownership and billing investigation
+
+Investigate the existing Gemini API key ownership and billing attribution without revealing the credential.
+
+Identify, where safely possible:
+
+- Owning Google Cloud project.
+- Existing API key identifier.
+- Authorized application usage.
+- Gemini Developer API billing tier.
+- Associated billing account.
+- Applicable credit eligibility.
+- Existing usage limits.
+- Actual Gemini Live model pricing.
+- Whether the current credential can legally and operationally be used from Cloud Run.
+
+Use official Google documentation and supported metadata lookup methods.
+
+Never print the API key.
+
+Do not put the key into command-line arguments or application logs.
+
+Do not modify other projects.
+
+Do not rotate the key.
+
+Do not create replacement credentials.
+
+Do not change its restrictions or billing configuration.
+
+Do not initiate paid Gemini traffic.
+
+If ownership or billing attribution cannot be determined automatically, prepare exact manual Google AI Studio verification instructions.
+
+Explicitly distinguish:
+
+- Existing successful local Gemini usage.
+- Verified cloud secret access.
+- Verified Gemini billing attribution.
+- Actual cloud Gemini Live functionality.
+
+These are separate verification items.
+
+## 14. Prepare controlled real Gemini activation
+
+Prepare, but do not execute, the configuration change required to switch the backend from mock mode to the existing real Gemini Live provider.
+
+Determine:
+
+- Actual Gemini provider configuration flag.
+- Required model configuration.
+- Secret environment variable mapping.
+- Required network connectivity.
+- Session limits.
+- Audio usage constraints.
+- Estimated cost of a short live test.
+- Rollback to mock mode.
+- A bounded live smoke-test plan.
+
+Do not automatically activate real Gemini traffic.
+
+Request separate approval after the billing implications are understood.
+
+## 15. Cost control
+
+Use the existing ₹5,000 monthly budget as an intended spending target, not a hard cap.
+
+Minimize:
+
+- Cloud Build executions.
+- Container image size.
+- Artifact Registry storage.
+- Cloud Run instance duration.
+- Concurrent sessions.
+- Verification requests.
+- Firestore operations.
+- Logging volume.
+
+Keep minimum instances at zero.
+
+Avoid:
+
+- Dedicated virtual machines.
+- GPU resources.
+- VPC connectors unless essential.
+- Load balancers.
+- Unnecessary Cloud Run services.
+- Dedicated always-running compute.
+- Additional databases.
+- Paid backup schedules.
+- Vertex AI provisioning.
+- Discovery Engine provisioning.
+- Billing upgrades.
+
+Document actual provisioned resources, estimated costs and any free-trial limitations.
+
+## 16. Regression and security verification
+
+Run appropriate non-destructive regression tests.
+
+Acceptance criteria:
+
+1. Backend production container builds successfully.
+2. Private Cloud Run deployment succeeds.
+3. Service revision is ready.
+4. Correct runtime service account is attached.
+5. Managed Firestore access is exercised from Cloud Run.
+6. Firebase Authentication integration is exercised from Cloud Run.
+7. Secret Manager version access is verified from the runtime.
+8. No credential payload is exposed.
+9. Unauthenticated Cloud Run invocation is rejected.
+10. Protected API routes reject unauthorized users.
+11. Authorized demo accounts function correctly.
+12. Role and plant restrictions remain intact.
+13. Mock agent operates successfully.
+14. WebSocket readiness is assessed and tested where supported.
+15. Local emulators remain operational.
+16. Existing application regression tests pass.
+17. Frontend production build remains successful.
+18. No unexpected business data mutation occurs.
+19. Secret scanning passes.
+20. No unnecessary IAM privileges are granted.
+21. No real Gemini API traffic is initiated without approval.
+22. Public invocation remains disabled.
+
+Distinguish actual verified cloud results from local-only test results and pending checks.
+
+## 17. Deployment rollback preparation
+
+Document:
+
+- Current Cloud Run revision.
+- Previous revision, if any.
+- Container image digest.
+- Environment configuration.
+- Secret version mapping.
+- Commands required to restore a known-good revision.
+- Commands required to switch back to mock mode.
+- Procedure for disabling public access in a later phase.
+- Procedure for limiting or stopping resource consumption.
+- Procedure for safely deleting only newly created resources if separately approved.
+
+Do not delete managed Firestore, existing authentication accounts or production business data.
+
+Do not execute destructive cleanup without approval.
+
+## 18. Prepare P011.2
+
+Prepare the frontend deployment inputs:
+
+- Verified Cloud Run service URL.
+- Firebase web SDK configuration.
+- Firebase Hosting site.
+- Proposed frontend production API base URL.
+- Proposed WebSocket URL.
+- Required CORS origins.
+- Firebase token propagation.
+- Cloud Run public invocation requirements.
+- Application authorization requirements.
+- HTTPS/WSS configuration.
+- Frontend production environment variables.
+- Firebase Hosting deployment approach.
+- SPA routing configuration.
+
+Remember that a public Firebase-hosted browser application cannot automatically invoke an IAM-private Cloud Run backend using ordinary Firebase ID tokens.
+
+Do not weaken Cloud Run security merely to make the frontend connect.
+
+Prepare the appropriate architecture and separate approval requirements for P011.2.
+
+Do not deploy Firebase Hosting in this phase.
+
+## 19. Required deliverables
+
+Create or update:
+
+- `docs/P011_1_IMPLEMENTATION_REPORT.md`
+- `docs/GCP_DEPLOYMENT_PLAN.md`
+- `docs/GCP_SERVICE_MATRIX.md`
+- `docs/GCP_COST_CONTROL_PLAN.md`
+- `docs/GCP_IAM_PLAN.md`
+- `docs/PROGRESS_TRACKER.md`
+- `Prompt.md`
+
+Create or refine as required:
+
+- Backend Dockerfile.
+- `.dockerignore`.
+- `.gcloudignore`.
+- Production configuration templates.
+- Repeatable PowerShell deployment scripts.
+- Verification scripts.
+- Deployment rollback documentation.
+- Runtime configuration tests.
+
+The implementation report must contain:
+
+- Resources created or reused.
+- APIs enabled.
+- Actual build and deployment results.
+- Cloud Run URL.
+- Revision name.
+- Container digest.
+- Runtime identity.
+- IAM configuration.
+- Runtime connectivity evidence.
+- Private invocation verification.
+- Mock-agent test results.
+- Firestore verification.
+- Authentication verification.
+- Secret access verification.
+- Gemini billing investigation.
+- Cost implications.
+- Security findings.
+- Regression results.
+- Outstanding issues.
+- Modified files.
+- Sanitized commands executed.
+- P011.2 prerequisites.
+- Exact remaining approval requirements.
+
+Do not include credentials.
+
+## 20. Execution boundaries
+
+Minimize human coding intervention.
+
+Perform inspection, implementation, approved resource provisioning, deployment, testing, debugging and documentation autonomously within the defined boundaries.
+
+Stop and request approval for:
+
+- Unexpected billable services.
+- Additional significant IAM changes.
+- Public Cloud Run invocation.
+- Paid Gemini API traffic.
+- API key replacement or migration.
+- Billing upgrades.
+- Cross-project modifications.
+- Destructive operations.
+- Security policy exceptions.
+- Unresolved credential or authorization failures.
+
+Do not push to GitHub.
+
+Do not deploy Firebase Hosting.
+
+Do not automatically begin P011.2.
+
+## 21. Final verdict
+
+Return exactly one classification:
+
+- READY FOR P011.2
+- CONDITIONALLY READY FOR P011.2
+- P011.1 BLOCKED
+
+Support the verdict with actual deployment and test evidence.
+
+Explicitly report:
+
+- Private backend deployment URL.
+- Actual runtime identity verification.
+- Managed Firestore connectivity.
+- Firebase Authentication connectivity.
+- Secret Manager access.
+- Mock-agent operation.
+- Gemini billing attribution status.
+- Public invocation status.
+- Remaining approvals required.
+
+Complete P011.1 and its documentation before stopping.
+
+
+---
+
+# P011.2 — Firebase Hosting Deployment and Secure Public Application Integration
+
+## Explicit approval
+
+I approve proceeding with P011.2 using the following architecture:
+
+**Public Cloud Run invocation with mandatory Firebase Authentication and application-level authorization.**
+
+I approve:
+
+- Enabling public invocation for the existing `bhashakarya-api` Cloud Run service, only after security preflight checks pass.
+- Configuring narrowly scoped CORS and WebSocket origin validation.
+- Preparing the existing React frontend for production.
+- Deploying the frontend to the existing Firebase Hosting site.
+- Connecting the frontend to managed Firebase Authentication and Cloud Run.
+- Performing controlled browser-based cloud end-to-end tests using the mock AI provider.
+- Correcting implementation and deployment problems autonomously within this scope.
+- Limited infrastructure consumption required for deployment and testing.
+
+I do not approve:
+
+- Paid Gemini API traffic until billing attribution is resolved.
+- A separate API gateway, load balancer or additional compute service.
+- Broad IAM privilege escalation.
+- Billing upgrades.
+- API key replacement or migration.
+- Public Firestore access.
+- Public self-registration.
+- GitHub pushes.
+- Destructive database operations.
+
+The hackathon submission is today, December 6, 2026. Prioritize a secure, stable, demonstrable application.
+
+## 1. Existing verified deployment baseline
+
+P011.1 returned CONDITIONALLY READY FOR P011.2.
+
+Current deployment:
+
+- Project ID: `bhashakarya-hackathon`
+- Project number: `13979720422`
+- Cloud Run service: `bhashakarya-api`
+- Region: `asia-south1`
+- Current ready revision: `bhashakarya-api-00001-l8z`
+- Current traffic: 100% to the ready revision
+- Cloud Run URL: `https://bhashakarya-api-5nxaxf5zsa-el.a.run.app`
+- Current invocation: Private
+- AI provider: Mock
+- Runtime identity: Dedicated keyless backend account
+- Managed Firestore: `(default)`, Mumbai
+- Secret Manager version: `bhashakarya-gemini-api-key:1`
+- Firebase web app: BhashaKarya-Web
+- Firebase App ID: `1:13979720422:web:00eadf9767bbb4f442b927`
+- Firebase Hosting site: `bhashakarya-hackathon`
+- Expected production frontend: `https://bhashakarya-hackathon.web.app`
+- Monthly intended budget: ₹5,000
+
+Previous verification results:
+
+- Managed Firestore access from Cloud Run passed.
+- Firebase Authentication user lookup from Cloud Run passed.
+- Secret Manager runtime integration passed.
+- Unauthenticated Cloud Run requests were denied.
+- All three demonstration roles authenticated.
+- Role and plant authorization passed.
+- Mock C-07 to C-08 context correction passed.
+- Original pending draft was invalidated.
+- Replay created no duplicate business transaction.
+- Demonstration inventory remained unchanged.
+- 92 Python tests passed.
+- 11 frontend tests passed.
+- Production build passed.
+- Secret scanning passed.
+
+Outstanding conditions:
+
+- Frontend not deployed.
+- Cloud Run public invocation not yet enabled.
+- Gemini API key ownership and billing attribution unverified.
+- Real cloud Gemini Live not yet tested.
+
+Reverify actual current state before implementation.
+
+## 2. Read repository context
+
+Inspect:
+
+- AGENTS.md
+- Prompt.md
+- README.md
+- docs/PROGRESS_TRACKER.md
+- docs/P010_1_IMPLEMENTATION_REPORT.md
+- docs/P010_2_IMPLEMENTATION_REPORT.md
+- docs/P010_7_IMPLEMENTATION_REPORT.md
+- docs/P011_1_IMPLEMENTATION_REPORT.md
+- docs/GCP_DEPLOYMENT_PLAN.md
+- docs/GCP_IAM_PLAN.md
+- docs/GCP_COST_CONTROL_PLAN.md
+- docs/GCP_SERVICE_MATRIX.md
+
+Inspect actual frontend and backend source code, Firebase configuration, Vite configuration, WebSocket implementation, authentication middleware and deployment scripts.
+
+Preserve all verified functionality and the existing local emulator workflow.
+
+## 3. Security preflight before public invocation
+
+Public Cloud Run invocation must not be enabled until the following are verified:
+
+- Every protected REST API endpoint validates Firebase ID tokens.
+- Employee enrollment is mandatory.
+- Disabled or unauthorized employees cannot access protected data.
+- Role-based authorization is enforced by the backend.
+- Plant-based authorization is enforced by the backend.
+- Business actions require current explicit confirmation.
+- Pending actions are protected against stale context.
+- Idempotency prevents duplicate transactions.
+- Direct Firebase client reads and writes remain denied.
+- Public signup remains disabled.
+- Protected WebSocket functionality requires valid authentication.
+- Unauthenticated WebSocket clients cannot initiate Gemini sessions, receive enterprise information or execute actions.
+- Debug endpoints cannot expose secrets or credentials.
+- Mock provider configuration is explicit.
+- Real Gemini traffic cannot start accidentally.
+- Request body and audio message sizes are bounded.
+- Authentication timeouts and idle connection limits are enforced.
+- Session creation and business operations have reasonable abuse controls.
+
+Review all routes, including routes not linked from the frontend.
+
+Health endpoints may remain public if they return minimal non-sensitive status.
+
+Restrict or disable unnecessary API documentation, debug endpoints and detailed readiness information.
+
+Do not rely on CORS as an authorization mechanism.
+
+Run preflight tests and correct security gaps before making the backend public.
+
+## 4. Production Firebase frontend configuration
+
+Retrieve the actual Firebase web SDK configuration for the existing registered web application.
+
+Use supported Firebase CLI commands and the explicit target project.
+
+Configure the actual frontend environment variable names for:
+
+- Firebase API key.
+- Firebase Auth domain.
+- Firebase project ID.
+- Firebase app ID.
+- Messaging sender ID, where required.
+- Storage bucket, where required.
+- Production API base URL.
+- Production WebSocket URL.
+
+Use the verified Cloud Run service URL.
+
+Derive the WSS URL using the actual WebSocket endpoint implemented in the backend.
+
+Do not invent API or WebSocket route names.
+
+Firebase web SDK configuration is distinct from private Gemini credentials.
+
+Never include:
+
+- Gemini API key.
+- Firebase Admin SDK credentials.
+- Service account JSON keys.
+- ADC credentials.
+- Demo passwords.
+- Refresh tokens.
+- Private backend environment variables.
+
+Ensure production builds do not reference localhost or Firebase emulators.
+
+Preserve local development configuration.
+
+## 5. Cloud Run CORS configuration
+
+Configure the production backend to accept only the intended browser origins:
+
+- `https://bhashakarya-hackathon.web.app`
+- `https://bhashakarya-hackathon.firebaseapp.com` if used.
+
+Keep local development origins in local mode only.
+
+Requirements:
+
+- Explicit allowed origins.
+- Necessary HTTP methods only.
+- Necessary request headers only.
+- Correct OPTIONS preflight handling.
+- Firebase Authorization header support.
+- No unrestricted wildcard configuration for credentialed requests.
+- Correct error response behavior.
+
+Implement WebSocket origin validation separately from HTTP CORS.
+
+Allow only intended production browser origins for browser WebSocket connections.
+
+Do not treat Origin validation alone as authentication.
+
+## 6. Enable public Cloud Run invocation
+
+After the security preflight passes, use a currently supported Cloud Run public-access configuration.
+
+Scope the change to the existing service:
+
+- Project: `bhashakarya-hackathon`
+- Service: `bhashakarya-api`
+- Region: `asia-south1`
+
+Use the supported service-level public invocation method consistent with existing project policies.
+
+If using an allUsers binding, grant only the Cloud Run Invoker role on this specific service.
+
+Alternatively, use the supported invoker IAM check configuration if appropriate and permitted.
+
+Do not modify unrelated project IAM policies.
+
+Do not bypass organization policies.
+
+Do not grant public access to Firestore, Secret Manager, Artifact Registry or the runtime service account.
+
+Preserve:
+
+- Dedicated runtime identity.
+- Existing secret version mapping.
+- Managed Firestore configuration.
+- Existing CPU and memory limits.
+- Minimum instances of zero.
+- Conservative maximum instances.
+- Existing request timeout.
+- Mock AI provider.
+
+Record the exact public-access configuration applied.
+
+Immediately verify:
+
+1. The Cloud Run service is reachable.
+2. Public health checks expose no sensitive data.
+3. Protected API requests without Firebase tokens are rejected.
+4. Invalid tokens are rejected.
+5. Valid tokens belonging to unenrolled users are rejected.
+6. Incorrect roles and plant permissions are rejected.
+7. Unauthenticated WebSockets cannot perform protected operations.
+8. Real Gemini API traffic remains disabled.
+
+If any mandatory security control fails, immediately restore private invocation and resolve the issue before retrying.
+
+## 7. Frontend production preparation
+
+Inspect the existing React application and actual build process.
+
+Preserve the implemented design and functionality:
+
+- Login.
+- Overview dashboard.
+- Bhasha Live.
+- Inventory.
+- Work orders.
+- Stock transfers.
+- Procurement.
+- Enterprise knowledge.
+- Supervisor approvals.
+- Settings, where implemented.
+- Actual agent activity.
+- WOW Moment demonstration.
+
+Ensure:
+
+- Production Firebase Authentication is used.
+- Firebase ID tokens are attached to protected REST requests.
+- Token expiration and refresh are handled.
+- Logout terminates protected application sessions.
+- WebSocket authentication uses a supported secure mechanism.
+- Long-lived authentication tokens are not placed in URLs.
+- Authorization failures are handled clearly.
+- Browser microphone access works over HTTPS.
+- Audio streaming uses WSS.
+- No hardcoded localhost endpoints remain.
+- No demo passwords are embedded in the frontend bundle.
+- Mock AI mode is clearly distinguishable from real Gemini Live mode.
+
+Do not change the design unnecessarily.
+
+## 8. Build production frontend
+
+Run the actual project frontend dependency installation and production build commands.
+
+Use existing lock files and reproducible installation where practical.
+
+Run frontend automated tests.
+
+Inspect the resulting production build directory.
+
+Verify the compiled assets contain:
+
+- Correct Firebase project configuration.
+- Correct Cloud Run API endpoint.
+- Correct production WebSocket endpoint.
+
+Verify compiled assets do not contain:
+
+- Gemini API keys.
+- Service account credentials.
+- ADC credentials.
+- Demo passwords.
+- Developer access tokens.
+- Local emulator endpoints.
+- Unnecessary test fixtures.
+- Sensitive internal documentation.
+
+Perform secret scanning of generated artifacts.
+
+## 9. Configure Firebase Hosting
+
+Reuse the existing Firebase Hosting site:
+
+`bhashakarya-hackathon`
+
+Inspect current firebase.json, .firebaserc and local emulator settings.
+
+Do not execute a blind firebase init that overwrites existing configuration.
+
+Configure Hosting for the actual frontend production build directory.
+
+Requirements:
+
+- Single-page application routing.
+- Correct index.html rewrites for frontend routes.
+- Appropriate static asset caching.
+- Appropriate security headers.
+- Compatible Content Security Policy.
+- Required HTTPS and WSS connectivity to Cloud Run.
+- Firebase Authentication compatibility.
+- No sensitive source files served publicly.
+- No deployment of unrelated Firebase resources.
+
+Preserve local emulator settings.
+
+Use explicit project selection.
+
+Deploy only Hosting using a supported command equivalent to:
+
+```powershell
+firebase deploy --only hosting --project bhashakarya-hackathon
+```
+
+Use the actual Hosting configuration file if the project maintains a separate production configuration.
+
+Do not deploy Firestore rules, Functions, Storage rules or unrelated resources through this command.
+
+Verify the resulting Hosting release and actual URLs.
+
+## 10. Production browser verification
+
+Use automated browser testing where available, preferably the existing Edge testing workflow.
+
+Test the deployed frontend, not localhost.
+
+Verify:
+
+1. Public Hosting URL loads.
+2. HTTPS works.
+3. Login page renders correctly.
+4. Invalid login is rejected.
+5. Technician login succeeds.
+6. Supervisor login succeeds.
+7. Administrator login succeeds.
+8. Dashboard loads managed cloud data.
+9. Equipment records load correctly.
+10. Inventory data matches Firestore fixtures.
+11. Maintenance history loads.
+12. Knowledge retrieval works.
+13. Role-specific navigation works.
+14. Restricted operations are denied.
+15. Plant restrictions remain enforced.
+16. Browser refresh preserves appropriate authentication state.
+17. Logout removes access to protected resources.
+18. Direct navigation to SPA routes works.
+19. No unexpected browser console errors occur.
+20. No CORS failures occur.
+21. Production WSS connectivity works.
+22. No localhost connections are attempted.
+
+Use actual existing demo credentials securely without printing or publishing passwords.
+
+## 11. Verify mock-first cloud agent workflow
+
+Use the existing mock provider only.
+
+Verify the deployed frontend and deployed backend together.
+
+Test:
+
+- Authenticated agent connection.
+- Agent status events.
+- Knowledge retrieval.
+- Equipment lookup.
+- Inventory availability.
+- Business action preparation.
+- Explicit confirmation.
+- Context correction.
+- Original pending-action invalidation.
+- Duplicate request prevention.
+- Audit and WOW Moment event delivery.
+- Connection closure.
+- Reconnection behavior.
+- Session cleanup.
+
+Run the C-07 to C-08 correction scenario using an isolated test fixture, dry-run behavior or another verified non-destructive method.
+
+Preserve the baseline demonstration inventory.
+
+Do not claim mock AI behavior is real Gemini Live.
+
+Do not generate fake production receipts or fabricated latency measurements.
+
+## 12. Cloud Run WebSocket robustness
+
+Verify the current deployment supports the actual voice streaming protocol.
+
+Inspect and test:
+
+- Secure WSS connection establishment.
+- Authentication before protected operations.
+- Origin validation.
+- Authentication timeout.
+- Token expiration handling.
+- Idle session cleanup.
+- Maximum session duration.
+- Audio message size limits.
+- Session reconnection.
+- Request timeout handling.
+- Multi-instance correctness.
+- Stale context invalidation after reconnect.
+- Duplicate business action protection.
+
+Do not rely on session affinity as the only mechanism for correctness.
+
+Persist critical confirmation, context and idempotency state appropriately.
+
+Document any process-local conversational state that is lost when a connection moves to another instance.
+
+Fix blocking issues before declaring production voice readiness.
+
+## 13. Resolve Gemini billing uncertainty separately
+
+Cloud Gemini remains in mock mode.
+
+Investigate the existing Gemini API key billing association using authorized read-only methods.
+
+Determine:
+
+- Owning project.
+- Current Gemini Developer API pricing tier.
+- Billing account association.
+- Promotional credit eligibility.
+- Model availability.
+- Relevant quotas.
+- Expected short-duration live test cost.
+
+The reported credit upgrade does not establish the existing key's billing project.
+
+If the owning project cannot be verified automatically, provide exact Google AI Studio manual verification steps.
+
+Do not reveal the API key.
+
+Do not create a replacement key.
+
+Do not activate paid Gemini API traffic.
+
+Do not change another project's billing configuration.
+
+Prepare a narrowly bounded subsequent Gemini Live activation plan, including:
+
+- Actual configuration flag.
+- Actual model.
+- Existing pinned secret version.
+- Maximum session duration.
+- Maximum concurrent sessions.
+- Test count.
+- Estimated test cost.
+- Cost monitoring.
+- Immediate rollback to mock mode.
+
+Request separate approval for live activation.
+
+## 14. Cost controls
+
+Preserve the ₹5,000 intended monthly budget.
+
+Keep:
+
+- Cloud Run minimum instances: zero.
+- Conservative maximum instance count.
+- Request-based billing where appropriate.
+- Bounded WebSocket sessions.
+- Low verification traffic.
+- Limited log volume.
+- Mock AI provider until separate approval.
+
+Do not provision an additional gateway, load balancer, VPC connector, VM, GPU or separate Cloud Run service unless separately approved.
+
+Remember that public invocation creates potential infrastructure consumption even if business data remains protected.
+
+Assess resource-exhaustion risks and implement reasonable application-level controls.
+
+Budget alerts are not a hard spending cap.
+
+## 15. Regression and security testing
+
+Run relevant local and cloud regression tests.
+
+Required checks:
+
+- Python regression suite.
+- Frontend regression suite.
+- Frontend production build.
+- Cloud smoke tests.
+- Firebase authentication and authorization.
+- Fresh-address signup rejection, where appropriate.
+- Public API authentication checks.
+- Direct protected WebSocket access rejection.
+- Cross-plant access rejection.
+- Role escalation rejection.
+- CORS and WebSocket origin checks.
+- Mock agent workflow verification.
+- Duplicate action prevention.
+- Stale confirmation rejection.
+- Local emulator isolation.
+- Secret scanning of pending changes.
+- Secret scanning of production frontend assets.
+- Verification that the cloud revision still uses mock mode.
+
+Do not report skipped or unexecuted tests as passed.
+
+## 16. Deployment rollback
+
+Document and verify rollback procedures for:
+
+- Restoring private Cloud Run invocation.
+- Restoring the previous Cloud Run revision.
+- Restoring the previous Firebase Hosting release, if available.
+- Disabling an unsafe frontend release.
+- Reverting production configuration.
+- Preserving mock AI mode.
+- Limiting unnecessary resource consumption.
+
+Retain the known-good P011.1 revision where possible.
+
+Do not delete databases, existing demo users or business records.
+
+If any public deployment introduces an unresolved security issue, restore private access before stopping.
+
+## 17. Required deliverables
+
+Create or update:
+
+- `docs/P011_2_IMPLEMENTATION_REPORT.md`
+- `docs/GCP_DEPLOYMENT_PLAN.md`
+- `docs/GCP_SERVICE_MATRIX.md`
+- `docs/GCP_COST_CONTROL_PLAN.md`
+- `docs/GCP_IAM_PLAN.md`
+- `docs/PROGRESS_TRACKER.md`
+- `Prompt.md`
+
+Update necessary frontend source code, production configuration, Firebase Hosting configuration, backend CORS configuration, security controls, verification scripts and deployment scripts.
+
+The report must include:
+
+- Actual public Hosting URL.
+- Actual backend URL.
+- Cloud Run revision and traffic.
+- Hosting release information.
+- Exact public invocation configuration.
+- Security preflight results.
+- Browser end-to-end results.
+- Actual Firebase Authentication results.
+- WebSocket results.
+- Mock workflow results.
+- Regression results.
+- Secret scan results.
+- Cost implications.
+- Gemini billing attribution status.
+- Remaining limitations.
+- Rollback commands.
+- Exact next approval requirements.
+
+Do not include passwords or secret values.
+
+## 18. Execution boundaries
+
+Minimize human coding intervention.
+
+Perform inspection, implementation, approved cloud configuration, deployment, testing and debugging autonomously.
+
+Stop for separate approval only when encountering:
+
+- Paid Gemini activation.
+- Billing changes.
+- Unapproved IAM privilege expansion.
+- Organization policy restrictions.
+- Additional billable infrastructure.
+- Destructive operations.
+- Credential migration.
+- Unresolved security issues.
+- Actions outside the approved project.
+
+Do not push to GitHub.
+
+Do not automatically begin managed RAG provisioning or other subsequent phases.
+
+## 19. Final verdict
+
+Return exactly one classification:
+
+- READY FOR BASELINE CLOUD E2E
+- CONDITIONALLY READY FOR BASELINE CLOUD E2E
+- P011.2 BLOCKED
+
+Provide actual deployment evidence.
+
+Explicitly identify whether the deployed application is:
+
+- Publicly accessible.
+- Securely authenticated.
+- Connected to managed Firestore.
+- Connected to managed Firebase Authentication.
+- Operational with mock AI.
+- Ready for real Gemini Live activation.
+- Fully verified or subject to remaining limitations.
+
+Complete P011.2 before stopping.
+
+
+---
+
+# P011.2.2 — Controlled Real Gemini Live Cloud Activation
+
+## Objective
+
+Complete cloud-side shared voice admission verification, activate the existing real Gemini Live provider using the verified free-tier API key, and demonstrate BhashaKarya's complete voice-driven enterprise workflow through the hosted application.
+
+The hackathon submission is today, December 6, 2026.
+
+Prioritize a stable, secure and demonstrable application over optional infrastructure enhancements.
+
+## 1. Explicit approval
+
+I approve:
+
+- Deploying the locally verified shared voice admission implementation to the existing Cloud Run service.
+- Creating a new revision of the existing backend service where necessary.
+- Controlled cloud verification of Firestore-backed voice tickets and leases.
+- Controlled real Gemini Live inference using the existing free-tier API key.
+- Switching the existing backend from mock mode to the verified real Gemini Live provider after cloud security checks pass.
+- Limited Cloud Run, Cloud Build, Artifact Registry and Firestore consumption required for these activities.
+- Necessary frontend compatibility fixes and Firebase Hosting redeployment only if required.
+- Controlled end-to-end testing using isolated synthetic fixtures.
+
+I do not approve:
+
+- Paid Gemini API traffic.
+- Gemini billing upgrades.
+- API key replacement or migration.
+- Additional infrastructure services.
+- Broad IAM privilege escalation.
+- Modifications to the Default Gemini Project.
+- Public self-registration.
+- Destructive database operations.
+- GitHub pushes.
+
+## 2. Verified implementation baseline
+
+Current deployment:
+
+- Project: bhashakarya-hackathon
+- Cloud Run service: bhashakarya-api
+- Region: asia-south1
+- Frontend: https://bhashakarya-hackathon.web.app
+- Backend: https://bhashakarya-api-5nxaxf5zsa-el.a.run.app
+- Last reported deployed revision: bhashakarya-api-00003-4q6
+- Last reported Hosting release: 1796522711873000
+- Current hosted AI mode: Mock
+- Managed Firestore: (default)
+- Managed Firebase Authentication
+- Dedicated keyless runtime service account
+- Secret Manager: bhashakarya-gemini-api-key:1
+
+Latest P011.2.1 verification:
+
+- 100 Python tests passed.
+- 10 real-provider tests skipped.
+- Local Gemini API key matched the authorized masked suffix.
+- Secret Manager version 1 matched the local key byte for byte.
+- Gemini model metadata request returned HTTP 200.
+- Configured model: gemini-4-live.
+- Bidirectional streaming support confirmed.
+- Shared Firestore tickets and leases implemented.
+- Replay prevention across independent gateway clients passed locally.
+- One active cloud voice connection enforced by the locally tested admission implementation.
+- Two independent emulator clients verified shared behavior.
+- No real Gemini inference was executed.
+- No cloud configuration changes were made during P011.2.1.
+
+Reverify actual current deployment state before modifying anything.
+
+## 3. Gemini billing and model configuration
+
+User-verified Google AI Studio configuration:
+
+- API key name: Bhasakarya 2
+- Masked suffix: ot5g
+- Associated project: Default Gemini Project
+- Project ID: gen-lang-client-0921516341
+- Billing tier: Free tier
+- Model: gemini-4-live
+- Displayed input TPM limit: 65,000
+- Historical peak input TPM: 9,380
+- Displayed RPM limit: Unlimited
+- Displayed RPD limit: Unlimited
+
+The independent key ownership lookup returned HTTP 403. Therefore, ownership and billing attribution are based on the user's AI Studio verification combined with secure key matching.
+
+Do not claim independent ownership verification.
+
+The free-tier quota dashboard does not guarantee effective concurrency or uninterrupted availability.
+
+Use the existing authorized API key and model only.
+
+Do not silently fall back to another model, credential, paid provider or billing project.
+
+Stop real inference on unexpected quota, authentication or billing-related failures.
+
+Never expose the API key.
+
+## 4. Inspect existing implementation
+
+Read:
+
+- AGENTS.md
+- Prompt.md
+- README.md
+- docs/PROGRESS_TRACKER.md
+- docs/P011_1_IMPLEMENTATION_REPORT.md
+- docs/P011_2_IMPLEMENTATION_REPORT.md
+- docs/P011_2_1_VOICE_VERIFICATION.md
+- Existing Gemini Live activation checklist
+- Existing deployment and rollback scripts
+
+Inspect actual shared voice admission implementation, Firestore ticket and lease handling, WebSocket authentication, Gemini Live gateway, frontend audio handling, pending actions and business authorization.
+
+Reuse the locally verified implementation.
+
+Do not unnecessarily rewrite working code.
+
+## 5. Stage A — Deploy shared admission in mock mode
+
+Before enabling real Gemini, deploy the latest verified shared voice admission implementation to the existing Cloud Run backend.
+
+Requirements:
+
+- Keep the provider explicitly in mock mode.
+- Preserve the existing runtime service account.
+- Preserve the pinned Secret Manager version.
+- Preserve managed Firestore and Firebase Auth configuration.
+- Preserve public invocation configuration and application authorization.
+- Preserve production CORS and WebSocket origin restrictions.
+- Preserve minimum instances of zero.
+- Preserve conservative resource limits.
+- Preserve the existing frontend unless compatibility changes are necessary.
+
+Review build context and upload exclusions.
+
+Perform secret scanning before deployment.
+
+Record the current known-good revision and exact rollback procedure.
+
+Verify the new mock revision is ready before proceeding.
+
+## 6. Cloud shared voice admission acceptance tests
+
+Exercise the actual deployed backend using controlled authenticated clients.
+
+Verify:
+
+1. Authorized voice ticket issuance.
+2. Ticket expiration.
+3. One-time ticket consumption.
+4. Replay rejection.
+5. Session ownership verification.
+6. Cross-user ticket rejection.
+7. Concurrent voice admission rejection.
+8. Shared Firestore lease acquisition.
+9. Atomic lease acquisition under concurrent requests.
+10. Lease renewal.
+11. Session termination and lease release.
+12. Recovery after abnormal connection closure.
+13. Expired lease recovery.
+14. Unauthorized WebSocket rejection.
+15. Stale context and pending-action invalidation.
+16. Application role and plant restrictions.
+17. Reconnection behavior.
+18. Preservation of the baseline demonstration inventory.
+
+Where possible, exercise separate gateway instances and verify their instance identity through non-sensitive diagnostics.
+
+Do not describe two clients connected to the same instance as proven multi-instance verification.
+
+If separate Cloud Run instances cannot be reliably exercised, document that limitation and verify the atomic shared-state mechanism using the strongest available evidence.
+
+Do not provision permanent additional compute resources merely to force a multi-instance test.
+
+Do not enable real Gemini if shared admission, authentication or business action safety checks fail.
+
+## 7. Stage B — Controlled real Gemini activation
+
+Proceed only after mandatory cloud security and session admission checks pass.
+
+Identify the actual provider configuration variable from the application source.
+
+Use the exact supported configuration change to activate gemini-4-live.
+
+Preserve the pinned Secret Manager version and existing runtime identity.
+
+Do not invent environment variable names.
+
+Prepare and document the exact rollback command before activation.
+
+Initial enforced restrictions:
+
+- One active live voice connection service-wide.
+- Maximum session duration: 3 minutes.
+- Initial maximum of five controlled live test sessions.
+- Authorized synthetic demonstration employees only.
+- Bounded audio frame sizes.
+- Authentication timeout.
+- Idle session timeout.
+- Reliable lease cleanup.
+- No uncontrolled retry loops.
+- No paid fallback.
+
+Verify these restrictions are enforced in code and runtime configuration, rather than merely documented.
+
+Stop after the bounded test allowance is exhausted.
+
+Do not leave unrestricted real-provider admission active.
+
+## 8. Native Gemini Live verification
+
+Verify the actual deployed application using the Firebase Hosting URL and production WSS connection.
+
+Test:
+
+- Native Gemini Live session initialization.
+- Real audio input.
+- Real audio output.
+- English interaction.
+- Hindi interaction.
+- Hinglish interaction.
+- Equipment identification.
+- Knowledge retrieval.
+- Accurate source citations.
+- Inventory availability lookup.
+- Real Gemini function/tool calls.
+- Backend authorization.
+- Business action preparation.
+- Explicit confirmation.
+- Agent activity events.
+
+Distinguish model metadata success from actual inference success.
+
+Distinguish generated microphone input from physical microphone testing.
+
+Do not claim physical speaker or microphone performance from an automated browser test.
+
+If a physical test requires human participation, provide exact instructions for the remaining manual verification.
+
+## 9. Signature WOW Moment
+
+Verify the complete real Gemini Live C-07 to C-08 workflow.
+
+Use an authorized technician account and an isolated synthetic test fixture or safe equivalent.
+
+Scenario:
+
+1. Establish a real Gemini Live voice session.
+2. Ask about Conveyor C-07 overheating.
+3. Retrieve grounded maintenance guidance and citations.
+4. Query the appropriate replacement part and inventory availability.
+5. Prepare the original C-07 business action.
+6. Interrupt the agent while its response is being delivered.
+7. Correct the equipment identity to C-08 and request two units.
+8. Stop obsolete audio playback.
+9. Reject obsolete model responses and tool results.
+10. Invalidate the original C-07 pending action.
+11. Reject any stale confirmation.
+12. Resolve the correct C-08 inventory context.
+13. Prepare the corrected business action.
+14. Require fresh explicit confirmation.
+15. Execute the authorized transaction.
+16. Produce an actual backend receipt.
+17. Verify the Firestore business record.
+18. Verify that replay cannot create a duplicate.
+19. Verify the WOW Moment timeline and actual agent activity.
+
+Inspect the existing fixture data instead of inventing part IDs, warehouse IDs or expected stock values.
+
+Preserve the main demonstration fixtures for the final recording.
+
+Use a clearly identified verification transaction rather than fabricating receipts.
+
+Never silently undo a committed business transaction.
+
+## 10. Performance evidence
+
+Record actual timestamps where instrumentation supports them:
+
+- Voice session establishment.
+- First audio input frame.
+- First model audio output.
+- User interruption detection.
+- Playback-stop command.
+- Native Gemini interruption event, if observed.
+- Corrected context establishment.
+- Pending-action invalidation.
+- New confirmation request.
+- Transaction completion.
+
+Distinguish:
+
+- Model interruption latency.
+- Application playback-stop latency.
+- Browser audio handling latency.
+- Physical acoustic latency.
+
+Do not present a playback-stop command timestamp as measured physical acoustic interruption latency.
+
+Do not fabricate latency values.
+
+Document sample counts and test conditions.
+
+## 11. Security and cost verification
+
+Verify:
+
+- Firebase ID token validation.
+- Employee enrollment.
+- Role and plant restrictions.
+- No public signup.
+- No direct Firestore client access.
+- WebSocket authorization.
+- One active voice lease.
+- Session isolation.
+- Secret Manager integration.
+- Keyless runtime identity.
+- No sensitive data in logs.
+- No paid provider fallback.
+- No additional Gemini billing activation.
+- No unexpected infrastructure changes.
+
+Use synthetic data only.
+
+The ₹5,000 Google Cloud budget remains an alerts-only target and not an enforced spending cap.
+
+Keep resource usage bounded.
+
+## 12. Regression
+
+Run relevant automated tests.
+
+Reverify:
+
+- Existing Python regression suite.
+- Existing frontend tests.
+- Production build.
+- Cloud smoke tests.
+- Shared voice admission tests.
+- Real-provider opt-in tests within the approved session allowance.
+- Secret scans of pending changes and deployment artifacts.
+- Local emulator compatibility.
+
+Report actual passed, failed, skipped and unexecuted tests separately.
+
+## 13. Failure handling
+
+Restore the known-good mock revision if:
+
+- Real Gemini connection fails persistently.
+- Unexpected billing requirements appear.
+- Quota exhaustion prevents stable testing.
+- Session isolation fails.
+- Concurrent admission controls fail.
+- Unauthorized business actions become possible.
+- Obsolete actions can execute after correction.
+- Credentials are exposed.
+- Production stability becomes unacceptable.
+
+Do not change billing or create replacement keys as an automatic recovery mechanism.
+
+Document the exact failure and rollback result.
+
+## 14. Required deliverables
+
+Create or update:
+
+- docs/P011_2_2_IMPLEMENTATION_REPORT.md
+- docs/P011_2_1_VOICE_VERIFICATION.md
+- docs/GEMINI_LIVE_ACTIVATION_PLAN.md
+- docs/CLOUD_E2E_TEST_REPORT.md
+- docs/PROGRESS_TRACKER.md
+- docs/GCP_COST_CONTROL_PLAN.md
+- Prompt.md
+
+Include:
+
+- Actual deployed revisions.
+- Cloud shared-session verification.
+- Actual Gemini model ID.
+- Actual provider configuration.
+- Free-tier verification evidence and limitations.
+- Real audio test results.
+- Language test results.
+- Barge-in test results.
+- Context correction test results.
+- Actual business receipts, sanitized.
+- Measured performance evidence.
+- Regression results.
+- Remaining physical microphone verification.
+- Remaining limitations.
+- Exact rollback commands.
+- Final demonstration instructions.
+
+Never include passwords, credentials or access tokens.
+
+## 15. Final verdict
+
+Return exactly one classification:
+
+- READY FOR FINAL HACKATHON DEMONSTRATION
+- CONDITIONALLY READY FOR FINAL HACKATHON DEMONSTRATION
+- GEMINI LIVE ACTIVATION BLOCKED
+
+Explicitly state whether the publicly hosted application is operating in real Gemini Live mode or mock mode.
+
+State how many live test sessions were actually executed and whether the remaining demo allowance permits the final recording.
+
+Identify any remaining manual verification required.
+
+Complete the approved implementation autonomously with minimum human coding intervention.
+
+Do not start optional managed RAG integrations, migrate to another Gemini provider or push changes to GitHub.
+
+
+---
+
+# P011.2.3 — Gemini Live Interruption and Context-Correction Recovery
+
+## Objective
+
+Diagnose and fix the real Gemini Live cloud context-correction failure observed during P011.2.2.
+
+The hackathon submission is today, December 6, 2026.
+
+Do not settle for mock-only functionality without attempting a focused, evidence-driven recovery of the existing real Gemini Live implementation.
+
+## 1. Current verified deployment state
+
+- Project: bhashakarya-hackathon
+- Region: asia-south1
+- Cloud Run service: bhashakarya-api
+- Current stable revision: bhashakarya-api-00006-naw
+- Frontend: https://bhashakarya-hackathon.web.app
+- Backend: https://bhashakarya-api-5nxaxf5zsa-el.a.run.app
+- Current deployed provider: Mock
+- Gemini model: gemini-4-live
+- Secret Manager: bhashakarya-gemini-api-key:1
+- Gemini API tier: Free tier, based on user-verified AI Studio information
+- Managed Firestore: Existing default database
+- Firebase Authentication: Existing managed implementation
+
+P011.2.2 returned GEMINI LIVE ACTIVATION BLOCKED.
+
+All five previously approved real Gemini connection attempts were consumed.
+
+Do not initiate additional real Gemini sessions during the initial debugging stages.
+
+## 2. Confirmed successes
+
+The previous deployment successfully demonstrated:
+
+- Real Gemini Live connection from Cloud Run.
+- Native Gemini audio output.
+- Native audio playback through hosted Edge.
+- C-07 SOP knowledge retrieval.
+- Grounded source citations.
+- Work-order draft preparation.
+- Managed Firestore shared voice admission.
+- Concurrent lease claim protection.
+- Ticket replay rejection.
+- Lease renewal.
+- Disconnect recovery.
+- Hosted sign-in, inventory, procurement and supervisor approval functionality after rollback.
+
+Preserve all these working features.
+
+## 3. Confirmed failure
+
+During the signature scenario:
+
+- C-07 context was established.
+- C-07 SOP citations were returned.
+- A work-order draft was prepared.
+- The correction never advanced to C-08.
+- No work order was committed.
+- No receipt was generated.
+- Baseline inventory remained unchanged at five units.
+
+Do not assume the root cause.
+
+Determine exactly where the expected event sequence stopped.
+
+## 4. Read all relevant evidence
+
+Inspect:
+
+- AGENTS.md
+- Prompt.md
+- docs/PROGRESS_TRACKER.md
+- docs/P011_2_1_VOICE_VERIFICATION.md
+- docs/P011_2_2_IMPLEMENTATION_REPORT.md
+- docs/CLOUD_E2E_TEST_REPORT.md
+- docs/GEMINI_LIVE_ACTIVATION_PLAN.md
+- Existing live browser test artifacts
+- Existing Cloud Run logs
+- Existing backend diagnostic logs
+- Gemini Live gateway implementation
+- Browser audio and playback implementation
+- Shared Firestore ticket and lease implementation
+- Context versioning implementation
+- Pending-action lifecycle
+- Tool dispatch and cancellation logic
+- Existing local successful C-07 to C-08 live test
+
+Compare the previously successful local live workflow with the failed hosted live workflow.
+
+Identify differences in code, configuration, event ordering, timing and runtime environment.
+
+## 5. Reconstruct the failed event timeline
+
+Determine which of the following events actually occurred:
+
+1. Browser voice session initialization.
+2. Voice admission ticket issuance.
+3. Shared lease acquisition.
+4. Gemini Live connection establishment.
+5. C-07 audio input.
+6. C-07 recognition.
+7. Knowledge tool invocation.
+8. SOP citation retrieval.
+9. Work-order draft preparation.
+10. Original pending-action creation.
+11. Gemini audio output.
+12. User interruption audio captured by browser.
+13. Interruption audio transmitted over WebSocket.
+14. Interruption audio received by backend.
+15. Interruption detection.
+16. Playback-stop command.
+17. Native Gemini interrupted event, if present.
+18. Outstanding response cancellation or invalidation.
+19. Correction audio or text submitted to Gemini.
+20. C-08 recognition.
+21. Context version increment.
+22. Original pending-action invalidation.
+23. Corrected business-action preparation.
+24. Fresh confirmation.
+25. Transaction execution.
+
+Identify the first missing or incorrect event.
+
+Use actual timestamps and logs.
+
+If evidence is insufficient to establish a root cause, add narrowly scoped diagnostic instrumentation that does not expose secrets or sensitive audio content.
+
+## 6. Investigate probable defects
+
+Check whether:
+
+- Synthetic interruption audio was actually transmitted.
+- Browser playback prevented microphone input.
+- Voice activity detection failed to recognize interruption.
+- Audio frames were dropped during an active model response.
+- The gateway remained blocked while waiting for tool completion.
+- A tool response was not returned to the model.
+- A pending-action state prevented subsequent user input.
+- Native Gemini interruption handling was incomplete.
+- Obsolete audio or tool events survived context invalidation.
+- The new Gemini turn was never opened.
+- Context version checks incorrectly rejected the corrected turn.
+- A shared Firestore lease prevented legitimate continuation.
+- Session cleanup prematurely closed the connection.
+- A browser automation timing assumption caused the failure.
+- Cloud latency exposed a race condition not reproduced locally.
+- Model transcription failed to distinguish C-07 from C-08.
+
+Treat these as hypotheses and test them against evidence.
+
+## 7. Implement the minimum reliable fix
+
+Fix the demonstrated root cause without rewriting unrelated application functionality.
+
+Preserve:
+
+- Native Gemini Live voice input and output.
+- Existing knowledge retrieval and source citations.
+- Explicit business-action confirmation.
+- Employee authorization.
+- Role and plant restrictions.
+- Context versioning.
+- Pending-action invalidation.
+- Idempotency.
+- Shared Firestore voice admission.
+- One-active-session enforcement.
+- Session cleanup.
+- Existing frontend design.
+- Local emulator compatibility.
+
+Do not weaken authorization to make the test pass.
+
+Do not hardcode C-08, equipment IDs, expected tool responses or demonstration receipts.
+
+The correction must work generically for supported equipment and business actions.
+
+## 8. Add deterministic regression tests
+
+Before using additional Gemini sessions, implement tests for the identified failure.
+
+Verify:
+
+- User interruption during active audio playback.
+- Correction input accepted while an original action is pending.
+- Original pending-action invalidation.
+- Stale confirmation rejection.
+- Late audio event rejection.
+- Late tool response rejection.
+- Corrected context version acceptance.
+- Fresh business-action preparation.
+- Corrected equipment and quantity selection.
+- Fresh explicit confirmation.
+- Duplicate transaction prevention.
+- Shared session admission and lease correctness.
+- Reconnection without stale action restoration.
+
+Use deterministic provider mocks and controlled event sequences.
+
+Where useful, replay sanitized event structures from the failed cloud session.
+
+Do not use actual provider inference during this stage.
+
+## 9. Cloud mock verification
+
+Once local regression tests pass, deploy the corrected implementation to the existing Cloud Run service in mock mode.
+
+I approve limited deployment and verification consumption within the existing infrastructure.
+
+Preserve:
+
+- Existing runtime service account.
+- Existing Secret Manager version.
+- Existing authentication.
+- Existing managed Firestore.
+- Existing public invocation configuration.
+- Existing frontend deployment unless compatibility fixes are required.
+- Existing scaling and cost controls.
+
+Verify the full correction scenario through the hosted application.
+
+Test both automated interruption and corrected text or audio event handling as supported.
+
+Verify that the correction advances from C-07 to C-08.
+
+Do not claim mock verification proves native Gemini behavior.
+
+Record the new stable mock revision and rollback commands.
+
+## 10. Prepare focused live retest
+
+After the actual defect is identified, corrected and verified locally and in cloud mock mode, prepare a new bounded live activation proposal.
+
+Proposed allowance:
+
+- Maximum three additional Gemini connection attempts.
+- One active session at a time.
+- Maximum three minutes per session.
+- Existing free-tier API key only.
+- Existing gemini-4-live model only.
+- Authorized demonstration employees only.
+- Synthetic enterprise data only.
+- No paid fallback.
+- No uncontrolled retries.
+
+Attempt 1: Focused native voice interruption and context correction.
+
+Attempt 2: Complete real C-07 to C-08 signature workflow with an isolated authorized transaction.
+
+Attempt 3: Reserve for physical microphone demonstration or final recording.
+
+Do not consume these proposed attempts automatically.
+
+Present the actual root cause, implemented fix, regression evidence and exact live activation procedure for separate approval.
+
+## 11. Preserve a submission fallback
+
+Keep the currently functional hosted application available in stable mock mode until live activation is approved.
+
+If the signature live workflow remains unstable, prepare an honest alternative demonstration covering:
+
+- Real Gemini Live native audio, using verified existing evidence.
+- Grounded knowledge retrieval and source citations.
+- Secure enterprise business workflows.
+- Separately demonstrated context correction.
+- Actual authorized transactions where verified.
+- Clear disclosure of which features use mock mode and which were exercised through real Gemini.
+
+Do not misrepresent mock functionality as live inference.
+
+## 12. Regression and security
+
+Run relevant existing tests.
+
+Verify:
+
+- Python regression.
+- Frontend regression.
+- Production build.
+- Cloud smoke tests.
+- New interruption regression tests.
+- Authorization.
+- Session admission.
+- Pending-action safety.
+- Idempotency.
+- Secret scanning.
+
+Preserve baseline demonstration inventory.
+
+Never fabricate test results or receipts.
+
+## 13. Required deliverables
+
+Create or update:
+
+- docs/P011_2_3_RECOVERY_REPORT.md
+- docs/CLOUD_E2E_TEST_REPORT.md
+- docs/GEMINI_LIVE_ACTIVATION_PLAN.md
+- docs/PROGRESS_TRACKER.md
+- Prompt.md
+
+Include:
+
+- Failed event timeline.
+- Exact root cause or clearly identified remaining uncertainty.
+- Relevant source files and functions.
+- Code changes.
+- Regression evidence.
+- Cloud mock verification.
+- Actual current Cloud Run revision.
+- Proposed live retest allowance.
+- Remaining manual tests.
+- Rollback commands.
+- Final recording instructions.
+
+## 14. Execution boundaries
+
+Do not:
+
+- Initiate additional real Gemini inference without separate approval.
+- Upgrade billing.
+- Replace the API key.
+- Change Gemini projects.
+- Create additional infrastructure.
+- Weaken security.
+- Reset the database.
+- Modify baseline inventory destructively.
+- Push changes to GitHub.
+
+Minimize human coding intervention.
+
+## 15. Final verdict
+
+Return exactly one:
+
+- READY FOR FOCUSED LIVE RETEST
+- CONDITIONALLY READY FOR FOCUSED LIVE RETEST
+- CONTEXT CORRECTION RECOVERY BLOCKED
+
+Provide actual evidence supporting the verdict.
+
+Stop at the live retest approval gate.
+
+
+---
+
+# FINAL RELEASE — BhashaKarya Hackathon Deployment
+
+## Mission
+
+Today, December 6, 2026, is the final hackathon submission deadline.
+
+I do not have time for further optional development or repeated implementation planning.
+
+My required final deliverables are:
+
+1. A fully working publicly hosted BhashaKarya application using real Gemini Live.
+2. A stable production backend with managed Firestore and Firebase Authentication.
+3. A verified voice-driven enterprise workflow.
+4. An updated GitHub repository.
+5. A concise professional README.
+6. Exact instructions and demo credentials for recording the three-minute demonstration.
+7. Submission-ready project documentation.
+
+I will record the demonstration video myself.
+
+Complete P011.2.4, P011.3 and P011.4 as one consolidated release workflow, subject to the security and approval boundaries below.
+
+## 1. Current verified baseline
+
+- GCP project: bhashakarya-hackathon
+- Cloud Run service: bhashakarya-api
+- Region: asia-south1
+- Current stable mock revision: bhashakarya-api-00020-bub
+- Frontend: https://bhashakarya-hackathon.web.app
+- Backend: https://bhashakarya-api-5nxaxf5zsa-el.a.run.app
+- Gemini model: gemini-4-live
+- Existing Gemini API key: Bhasakarya 2
+- Gemini project: gen-lang-client-0921516341
+- Gemini tier: Free tier, based on user-verified AI Studio evidence
+- Secret Manager: bhashakarya-gemini-api-key:1
+- Managed Firestore and Firebase Authentication: Operational
+- Shared Firestore voice admission: Verified
+- Python tests: 105 passed
+- Frontend tests: 11 passed
+- Hosted Edge checks: 5 passed
+- Context-correction ordering defect: Corrected
+- Hosted mock C-07 to C-08 workflow: Passed
+- Stale confirmation rejection: Passed
+- Actual synthetic work-order receipt: Verified
+- Duplicate transaction prevention: Verified
+- Baseline stock: Preserved at five units
+- Real Gemini cloud audio: Previously verified
+- Real Gemini context correction after the latest fix: Pending
+
+Read AGENTS.md, Prompt.md, docs/PROGRESS_TRACKER.md and the latest implementation reports.
+
+Do not repeat completed infrastructure setup.
+
+## 2. P011.2.4 — Final real Gemini activation
+
+I approve up to three additional Gemini connection attempts using the existing free-tier API key and gemini-4-live model.
+
+Use the corrected context-correction implementation.
+
+Enforce:
+
+- One active voice connection service-wide.
+- Maximum three minutes per session.
+- Authorized demonstration accounts only.
+- Existing shared admission controls.
+- No uncontrolled retries.
+- No paid fallback.
+- No API key replacement.
+- No billing upgrades.
+
+Use the first attempt to verify native voice interruption and C-07 to C-08 correction.
+
+If successful, use the second attempt to verify the complete authorized business workflow, actual receipt and WOW Moment timeline.
+
+Reserve the third attempt for my physical microphone demonstration and video recording.
+
+Do not automatically consume the recording attempt.
+
+Verify actual native Gemini audio, knowledge citations, interruption, corrected context, stale-action invalidation, fresh confirmation, real business execution and duplicate prevention.
+
+Use isolated synthetic verification fixtures and preserve the main demo inventory.
+
+If a test fails, diagnose the actual failure before consuming another attempt.
+
+Do not perform repeated speculative deployments.
+
+If successful, keep the verified real Gemini revision deployed with bounded admission and clearly report the remaining recording allowance.
+
+Prepare safe instructions for enabling additional authorized judge sessions if needed, without unrestricted usage.
+
+## 3. P011.3 — Final production verification
+
+Run a focused final verification against the deployed application.
+
+Check:
+
+- Public frontend URL.
+- Backend health.
+- Technician, Supervisor and Administrator login.
+- Dashboard.
+- Bhasha Live.
+- Native voice communication.
+- Inventory.
+- Work orders.
+- Procurement.
+- Stock transfers.
+- Knowledge retrieval.
+- Supervisor approvals.
+- Role and plant restrictions.
+- Explicit action confirmation.
+- Context correction.
+- WOW Moment.
+- Audit records.
+- HTTPS and WSS connectivity.
+- Session cleanup.
+- No unexpected browser errors.
+- No credential leakage.
+
+Run relevant automated regression tests.
+
+Avoid repeating expensive tests already supported by recent evidence unless the implementation changed.
+
+Clearly distinguish local tests, cloud mock tests, real Gemini tests and pending physical microphone verification.
+
+Do not claim all functionality passed if any test remains incomplete.
+
+## 4. P011.4 — GitHub release preparation
+
+Inspect the existing Git configuration and verify the intended authorized BhashaKarya repository.
+
+Do not create another repository unnecessarily.
+
+Prepare the final source release, including all implemented cloud deployment configuration, application source code, tests, relevant documentation and synthetic dataset generation scripts.
+
+Before committing or pushing, perform a comprehensive secret scan covering:
+
+- Current source files.
+- Pending changes.
+- Git history.
+- Environment files.
+- Generated frontend assets.
+- API keys.
+- Demo passwords.
+- Google credentials.
+- Debug logs.
+- Documentation.
+
+Ensure the public repository does not contain sensitive credentials or unauthorized private documents.
+
+Update .gitignore where necessary.
+
+Prepare a final release commit.
+
+Verify the intended remote, branch, repository ownership and current visibility.
+
+Request one consolidated approval for the final GitHub push if it has not already been explicitly authorized.
+
+Never force-push or overwrite unrelated repository history.
+
+## 5. Final README
+
+Create or update a concise, professional, hackathon-ready README containing:
+
+- Project name and tagline.
+- Problem statement.
+- Proposed solution.
+- Live deployment link.
+- Key features.
+- Hindi, English and Hinglish voice capabilities, with actual verification status.
+- Google technology stack.
+- Architecture diagram.
+- Real Gemini Live integration.
+- Enterprise knowledge retrieval and citations.
+- Intelligent barge-in and context correction.
+- Maintenance and inventory business workflows.
+- Firebase Authentication.
+- Managed Firestore.
+- Cloud Run and Firebase Hosting.
+- Security architecture.
+- Local setup instructions.
+- Actual repository structure.
+- Test results.
+- Synthetic dataset disclosure.
+- Known limitations.
+- Future scope.
+- Demo video placeholder for the link I will provide.
+
+Keep it professional and easy for hackathon judges to understand.
+
+Do not include passwords, API keys or fabricated performance metrics.
+
+Do not claim optional Vertex AI, managed enterprise search, Cloud Storage knowledge integration or real external CMMS integrations are implemented unless actual evidence confirms them.
+
+## 6. Prepare my final video recording
+
+Create docs/FINAL_DEMO_SCRIPT.md.
+
+Provide a complete three-minute recording sequence with:
+
+- Opening problem statement.
+- Application introduction.
+- Correct login role.
+- Exact voice commands based on verified fixtures.
+- When to interrupt Gemini.
+- Exact C-07 to C-08 correction command.
+- Fresh confirmation procedure.
+- Actual transaction receipt verification.
+- Supervisor workflow, if time permits.
+- WOW Moment dashboard.
+- Closing explanation of the Google Cloud architecture.
+
+Provide a secure method for me to retrieve the existing demo login credentials locally.
+
+Do not publish the passwords in GitHub or submission documents.
+
+Preserve the remaining Gemini recording attempt.
+
+Tell me exactly how to start and stop the live recording session.
+
+Do not record the video yourself.
+
+## 7. Prepare submission material
+
+Create docs/HACKATHON_SUBMISSION.md containing:
+
+- Final project title.
+- Short project description.
+- Detailed solution description.
+- Problem addressed.
+- Innovation.
+- Google technologies used.
+- Verified features.
+- Architecture overview.
+- Deployment URL.
+- Verified GitHub repository URL.
+- Demo video placeholder.
+- Expected business impact.
+- Synthetic pilot assumptions and limitations.
+- Future scope.
+
+Do not fabricate measured ROI, production usage, real plant validation or noisy shop-floor performance.
+
+## 8. Do not implement optional phases
+
+Defer:
+
+- P010.3 managed Cloud Storage integration.
+- P010.4 managed enterprise search.
+- P010.5 Vertex AI migration.
+- P010.6 real external enterprise integration.
+
+Do not redesign the application.
+
+Do not introduce new frameworks.
+
+Do not add infrastructure unless essential to resolve an existing approved deployment defect.
+
+## 9. Final release deliverables
+
+Update:
+
+- docs/FINAL_RELEASE_REPORT.md
+- docs/FINAL_DEMO_SCRIPT.md
+- docs/HACKATHON_SUBMISSION.md
+- docs/CLOUD_E2E_TEST_REPORT.md
+- docs/PROGRESS_TRACKER.md
+- README.md
+- Prompt.md
+
+Include actual deployment state, test evidence, Git status, remaining limitations and rollback instructions.
+
+## 10. Failure strategy
+
+If the real Gemini context-correction workflow remains blocked:
+
+- Preserve the working hosted application.
+- Preserve previously verified real Gemini audio and knowledge capabilities.
+- Determine whether a simpler real Gemini workflow can operate reliably without the failing correction.
+- Maintain all authorization and confirmation controls.
+- Clearly disclose which features use real Gemini and which use mock mode.
+- Prepare an honest fallback demonstration rather than missing the submission deadline.
+
+Do not represent mock responses as real Gemini inference.
+
+## 11. Final response
+
+Return one of:
+
+- READY FOR HACKATHON SUBMISSION
+- CONDITIONALLY READY FOR HACKATHON SUBMISSION
+- FINAL RELEASE BLOCKED
+
+Your final response must contain:
+
+1. Working frontend URL.
+2. Working backend health URL.
+3. Actual deployed Gemini provider mode.
+4. Actual model ID.
+5. Cloud Run revision.
+6. Real voice test results.
+7. Context-correction test results.
+8. Actual transaction receipt verification.
+9. Remaining live session allowance.
+10. Final GitHub repository status.
+11. Final test summary.
+12. Exact video recording instructions.
+13. Remaining limitations.
+14. Any outstanding human approval.
+
+Execute autonomously within the approved scope.
+
+Do not stop after producing another implementation plan.
+
+Prioritize delivering the working application and submission materials today.

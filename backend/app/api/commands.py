@@ -17,6 +17,8 @@ Key = Annotated[str | None, Header(alias="Idempotency-Key")]
 @router.post('/actions/{action_id}/voice-ack', response_class=Response,
              responses={200: {'content': {'audio/wav': {'schema': {'type':'string','format':'binary'}}}}})
 async def voice_ack(action_id: Id, actor: ActorDep, services: ServicesDep, locale: Locale = 'en-IN'):
+    if services.settings.voice_cloud_trial == 'live':
+        raise Problem(503, 'VOICE_UNAVAILABLE', 'Use the confirmed receipt in the workspace.')
     return Response(await render(services, actor, action_id, locale), media_type='audio/wav',
                     headers={'Cache-Control':'no-store'})
 
@@ -39,11 +41,14 @@ def revise_context(session_id: Id, command: ReviseContext, actor: ActorDep, serv
 
 @router.get("/agent/config", response_model=AgentConfiguration)
 def agent_config(actor: ActorDep, services: ServicesDep):
-    return {"provider": services.agent.name, "voice_enabled": services.agent.name == 'gemini_live'}
+    return {"provider": services.agent.name,
+            "voice_enabled": services.agent.name == 'gemini_live' and services.settings.voice_allowed(actor.uid)}
 
 
 @router.post("/contexts/{session_id}/agent-turns", response_model=AgentResult, response_model_exclude_none=True)
 async def agent_turn(session_id: Id, command: AgentInput, request: Request, actor: ActorDep, services: ServicesDep):
+    if services.settings.voice_cloud_trial == 'live':
+        raise Problem(503, 'VOICE_UNAVAILABLE', 'Use the voice connection for the bounded Gemini trial.')
     return await services.agent.turn(services, actor, session_id, command, request.state.request_id)
 
 

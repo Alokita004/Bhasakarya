@@ -34,7 +34,7 @@ class Services:
         self.contexts = Contexts(self.store,self.clock)
         self.knowledge = Knowledge(self.settings.knowledge_path,self.store)
         self.agent = EnterpriseAgent(self.settings)
-        self.voice_tickets = VoiceTickets()
+        self.voice_tickets = VoiceTickets(self.store, max_active=1 if self.settings.mode == 'cloud' else 6)
 
     @classmethod
     def open(cls, settings):
@@ -60,7 +60,8 @@ ServicesDep = Annotated[Services, Depends(get_services)]
 bearer = HTTPBearer(auto_error=False)
 
 
-def authenticate(services: ServicesDep, credential: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)]):
+def authenticate(request: Request, services: ServicesDep,
+                 credential: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)]):
     if not credential:
         raise Problem(401,"AUTH_REQUIRED","A Firebase bearer token is required.")
     if len(credential.credentials) > 8192:
@@ -68,6 +69,9 @@ def authenticate(services: ServicesDep, credential: Annotated[HTTPAuthorizationC
     uid = services.identity.verify(credential.credentials)
     if not isinstance(uid,str) or not KEY.fullmatch(uid):
         raise Problem(401,"INVALID_TOKEN","The token identity is invalid.")
+    limits = getattr(request.app.state, "public_limits", None)
+    if limits and not limits.accept(uid, mutation=request.method in {"POST", "PATCH"}):
+        raise Problem(429, "RATE_LIMITED", "Too many requests. Try again in a minute.")
     return load_actor(services.store,uid)
 
 
